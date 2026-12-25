@@ -12,6 +12,12 @@
 
 </div>
 
+<div align="center">
+
+<b><a href="docs/en/README.md">📚 Full documentation in this repository, by category</a></b>
+
+</div>
+
 **IRNoti** (Iran Notification) is a communication platform for businesses and developers in Iran. Send a verification code, run a call center, host company email, notify app users or call an AI model, all through one API and one panel.
 
 ## What you can build

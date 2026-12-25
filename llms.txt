@@ -1,0 +1,25 @@
+# IRNoti
+
+> API reference and guides for IRNoti: SMS, OTP verification, voice and VoIP, email, push, bots and AI.
+
+API base: https://api.irnoti.com/v1. MCP (docs only, no sign-in): https://irnoti.com/mcp/public
+
+## فارسی
+- [Index](https://github.com/irnoti/irnoti/blob/HEAD/docs/fa/README.md)
+- [Full documentation in one file](https://github.com/irnoti/irnoti/blob/HEAD/docs/fa/llms-full.txt)
+
+## English
+- [Index](https://github.com/irnoti/irnoti/blob/HEAD/docs/en/README.md)
+- [Full documentation in one file](https://github.com/irnoti/irnoti/blob/HEAD/docs/en/llms-full.txt)
+
+## العربية
+- [Index](https://github.com/irnoti/irnoti/blob/HEAD/docs/ar/README.md)
+- [Full documentation in one file](https://github.com/irnoti/irnoti/blob/HEAD/docs/ar/llms-full.txt)
+
+## Türkçe
+- [Index](https://github.com/irnoti/irnoti/blob/HEAD/docs/tr/README.md)
+- [Full documentation in one file](https://github.com/irnoti/irnoti/blob/HEAD/docs/tr/llms-full.txt)
+
+## Русский
+- [Index](https://github.com/irnoti/irnoti/blob/HEAD/docs/ru/README.md)
+- [Full documentation in one file](https://github.com/irnoti/irnoti/blob/HEAD/docs/ru/llms-full.txt)

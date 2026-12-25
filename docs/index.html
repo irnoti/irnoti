@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IRNoti documentation</title>
+<meta name="description" content="Searchable IRNoti API documentation in Persian, English, Arabic, Turkish and Russian.">
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--mut:#666;--line:#e3e3e3;--soft:#f6f6f6;--acc:#f30}
+@media(prefers-color-scheme:dark){:root{--bg:#121212;--fg:#eee;--mut:#aaa;--line:#333;--soft:#1d1d1d}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 system-ui,Tahoma,sans-serif}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 16px}
+.bar,main{max-width:960px;margin:auto}.bar{display:flex;flex-wrap:wrap;gap:8px}main{padding:16px}
+input,select{font:inherit;color:var(--fg);background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:7px 10px}
+input{flex:1;min-width:200px}a{color:var(--acc)}h1{font-size:1.3rem}h2{font-size:1.1rem;margin:22px 0 8px}
+details{border:1px solid var(--line);border-radius:8px;margin:6px 0;min-width:0}summary{cursor:pointer;padding:8px 12px}
+details details{margin:6px 10px}.body{padding:0 14px 8px;overflow-wrap:anywhere}
+pre{direction:ltr;text-align:left;background:var(--soft);padding:10px;border-radius:6px;overflow:auto}
+code{direction:ltr;unicode-bidi:isolate;background:var(--soft);border-radius:4px;padding:0 4px}pre code{padding:0}
+.tw{overflow:auto}table{border-collapse:collapse;width:100%}td,th{border:1px solid var(--line);padding:4px 8px;text-align:start}
+.m{font:700 12px monospace;color:var(--acc);margin-inline-end:8px}.p{color:var(--mut);font:12px monospace;direction:ltr;unicode-bidi:isolate;margin-inline-start:8px}.n{color:var(--mut)}
+</style></head><body>
+<header><div class="bar">
+<select id="lang" aria-label="Language"><option value="fa">فارسی</option><option value="en">English</option><option value="ar">العربية</option><option value="tr">Türkçe</option><option value="ru">Русский</option></select>
+<input id="q" type="search" autofocus>
+<select id="sec" aria-label="Section"></select>
+</div></header>
+<main><h1 id="h"></h1><p class="n" id="n"></p><div id="list"></div>
+<noscript>This search page needs JavaScript. Read the documentation as text: <a href="https://github.com/irnoti/irnoti/tree/main/docs">github.com/irnoti/irnoti/tree/main/docs</a></noscript></main>
+<script>
+const $=i=>document.getElementById(i),qs=new URLSearchParams(location.search);
+let D,L=qs.get('lang')||(navigator.language||'en').slice(0,2);if(!['fa','en','ar','tr','ru'].includes(L))L='en';
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>s.toLowerCase().replace(/[يى]/g,'ی').replace(/ك/g,'ک').replace(/[أإآ]/g,'ا').replace(/ё/g,'е').replace(/\u200c/g,' ').replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d));
+function inline(s){const c=[];s=s.replace(/`([^`]+)`/g,(_,x)=>'\u0001'+(c.push(x)-1)+'\u0001');
+ s=esc(s).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,'<a href="$2" rel="noopener">$1</a>').replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/&lt;br&gt;/g,'<br>');
+ return s.replace(/\u0001(\d+)\u0001/g,(_,i)=>'<code>'+esc(c[i].replace(/\\\|/g,'|'))+'</code>')}
+const cells=r=>r.trim().replace(/^\||\|$/g,'').split(/(?<!\\)\|/).map(x=>inline(x.trim().replace(/\\\|/g,'|')));
+function md(t){const a=t.split('\n');let o='',i=0;
+ while(i<a.length){let l=a[i];
+  if(/^\s*```/.test(l)){const b=[];for(i++;i<a.length&&!/^\s*```/.test(a[i]);i++)b.push(a[i]);i++;o+='<pre><code>'+esc(b.join('\n'))+'</code></pre>';continue}
+  if(/^\s*\|/.test(l)){const r=[];for(;i<a.length&&/^\s*\|/.test(a[i]);i++)if(!/^[\s|:-]+$/.test(a[i]))r.push(cells(a[i]));o+='<div class="tw"><table>'+r.map((c,n)=>'<tr>'+c.map(x=>n?'<td>'+x+'</td>':'<th>'+x+'</th>').join('')+'</tr>').join('')+'</table></div>';continue}
+  const m=l.match(/^\s*([-*]|\d+\.)\s+(.*)/);
+  if(m){const tag=/\d/.test(m[1])?'ol':'ul';o+='<'+tag+(tag=='ol'?' start="'+parseInt(m[1])+'"':'')+'>';for(let x;i<a.length&&(x=a[i].match(/^\s*([-*]|\d+\.)\s+(.*)/));i++)o+='<li>'+inline(x[2])+'</li>';o+='</'+tag+'>';continue}
+  const h=l.match(/^(#{1,6})\s+(.*)/);if(h)o+='<h'+Math.min(6,h[1].length+2)+'>'+inline(h[2])+'</h'+Math.min(6,h[1].length+2)+'>';else if(l.trim())o+='<p>'+inline(l.replace(/^>\s?/,''))+'</p>';i++}
+ return o}
+function item(x){const d=document.createElement('details');d.id=x.id;
+ d.innerHTML='<summary>'+(x.m?'<span class="m">'+x.m+'</span>':'📘 ')+esc(x.t)+(x.p?'<span class="p">'+esc(x.p)+'</span>':'')+'</summary><div class="body"></div>';
+ d.ontoggle=()=>{const b=d.lastChild;if(d.open&&!b.innerHTML){b.innerHTML=md(x.b);history.replaceState(0,'','?lang='+L+'#'+x.id)}};return d}
+function group(title,open){const d=document.createElement('details');d.open=open;d.innerHTML='<summary><b>'+esc(title)+'</b></summary>';return d}
+function render(){const words=norm($('q').value).split(/\s+/).filter(Boolean),s=$('sec').value,list=$('list');list.textContent='';
+ const hit=D.items.filter(x=>(!s||x.s==s)&&words.every(w=>x.k.includes(w)));
+ if(words.length)hit.sort((a,b)=>words.filter(w=>b.h.includes(w)).length-words.filter(w=>a.h.includes(w)).length);
+ $('n').textContent=hit.length?hit.length+' '+D.ui.results:D.ui.none;
+ if(words.length){hit.slice(0,80).forEach(x=>list.append(item(x)));return}
+ for(const k of D.sections){const h=hit.filter(x=>x.s==k);if(!h.length)continue;const t=document.createElement('h2');t.textContent=D.ui.sec[k];list.append(t);
+  const cats={};for(const x of h){if(!cats[x.c]){cats[x.c]=group(x.ct+' ('+h.filter(y=>y.c==x.c).length+')',false);list.append(cats[x.c])}cats[x.c].append(item(x))}}}
+async function load(){D=await(await fetch('search/'+L+'.json')).json();
+ document.documentElement.lang=L;document.documentElement.dir=L=='fa'||L=='ar'?'rtl':'ltr';$('lang').value=L;
+ document.title=$('h').textContent=D.ui.title;$('q').placeholder=D.ui.placeholder;
+ for(const x of D.items){x.h=norm(x.t+' '+x.p+' '+x.ct);x.k=x.h+' '+norm(x.b)}
+ const s=$('sec').value;$('sec').innerHTML='<option value="">'+esc(D.ui.allsec)+'</option>'+D.sections.map(k=>'<option value="'+k+'">'+esc(D.ui.sec[k])+'</option>').join('');$('sec').value=s;render();
+ const el=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)));if(el){for(let p=el;p&&p.tagName=='DETAILS';p=p.parentElement)p.open=true;el.scrollIntoView()}}
+$('q').value=qs.get('q')||'';$('q').oninput=render;$('sec').onchange=render;$('lang').onchange=e=>{L=e.target.value;history.replaceState(0,'','?lang='+L+location.hash);load()};load();
+</script></body></html>
