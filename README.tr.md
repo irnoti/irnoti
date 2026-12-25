@@ -12,6 +12,12 @@
 
 </div>
 
+<div align="center">
+
+<b><a href="docs/tr/README.md">📚 Bu depoda kategorilere ayrılmış tüm belgeler</a></b>
+
+</div>
+
 **IRNoti** (Iran Notification), İran’daki işletmeler ve geliştiriciler için bir iletişim platformudur. Doğrulama kodu gönderin, çağrı merkezi kurun, kurumsal e-posta barındırın, uygulama kullanıcılarına bildirim iletin veya yapay zekâ modellerini kullanın. Hepsi tek API ve tek panelden.
 
 ## Neler yapabilirsiniz
