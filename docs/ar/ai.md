@@ -143,7 +143,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
 
 | المعامل | الموضع | النوع | إلزامي | الوصف |
 |---|---|---|---|---|
-| `model` | body | `string` | نعم | رمز النموذج من `GET /ai/models` (بحد أقصى ۶۰ محرفًا). |
+| `model` | body | `string` | لا | رمز النموذج من `GET /ai/models` (بحد أقصى ۶۰ محرفًا). إذا لم ترسله، يُستخدم النموذج الافتراضي للمنصة ويظهر اسمه في `model` في الاستجابة. |
 | `messages` | body | `{role, content}[]` | نعم | الرسائل؛ `role` إحدى `system` أو `user` أو `assistant`. |
 | `max_tokens` | body | `integer` | لا | سقف رموز (tokens) الإخراج (من ۱ إلى ۲۰۰٬۰۰۰). |
 | `temperature` | body | `number` | لا | الإبداع، من ۰ إلى ۲. |
