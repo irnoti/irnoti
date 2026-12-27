@@ -143,7 +143,7 @@ OpenAI uyumlu herhangi bir SDK'yı yalnızca `base_url` değerini `https://api.i
 
 | Parametre | Konum | Tür | Zorunlu | Açıklama |
 |---|---|---|---|---|
-| `model` | body | `string` | Evet | `GET /ai/models` yanıtındaki model kodu (en fazla 60 karakter). |
+| `model` | body | `string` | Hayır | `GET /ai/models` yanıtındaki model kodu (en fazla 60 karakter). Göndermezseniz platformun varsayılan modeli kullanılır ve adı yanıttaki `model` alanında döner. |
 | `messages` | body | `{role, content}[]` | Evet | Mesajlar; `role` değeri `system`, `user`, `assistant` olur. |
 | `max_tokens` | body | `integer` | Hayır | Çıktı token sınırı (1 ile 200.000 arası). |
 | `temperature` | body | `number` | Hayır | Yaratıcılık, 0 ile 2 arası. |

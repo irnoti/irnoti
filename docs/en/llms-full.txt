@@ -13593,7 +13593,7 @@ Use any OpenAI-compatible SDK just by changing `base_url` to `https://api.irnoti
 
 | Parameter | In | Type | Required | Description |
 |---|---|---|---|---|
-| `model` | body | `string` | Yes | Model code from `GET /ai/models` (maximum 60 characters). |
+| `model` | body | `string` | No | Model code from `GET /ai/models` (maximum 60 characters). If omitted, the platform default model is used and its name is returned in the response `model` field. |
 | `messages` | body | `{role, content}[]` | Yes | Messages; `role` is one of `system`, `user`, `assistant`. |
 | `max_tokens` | body | `integer` | No | Output token limit (1 to 200,000). |
 | `temperature` | body | `number` | No | Creativity, 0 to 2. |

@@ -143,7 +143,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
 
 | پارامتر | محل | نوع | الزامی | توضیح |
 |---|---|---|---|---|
-| `model` | body | `string` | بله | کد مدل از `GET /ai/models` (حداکثر ۶۰ نویسه). |
+| `model` | body | `string` | خیر | کد مدل از `GET /ai/models` (حداکثر ۶۰ نویسه). اگر نفرستید، مدل پیش‌فرض پلتفرم استفاده می‌شود و نام آن در `model` پاسخ می‌آید. |
 | `messages` | body | `{role, content}[]` | بله | پیام‌ها؛ `role` یکی از `system`، `user`، `assistant`. |
 | `max_tokens` | body | `integer` | خیر | سقف توکن خروجی (۱ تا ۲۰۰٬۰۰۰). |
 | `temperature` | body | `number` | خیر | خلاقیت، ۰ تا ۲. |

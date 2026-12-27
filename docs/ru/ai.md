@@ -143,7 +143,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
 
 | Параметр | Где | Тип | Обязательный | Описание |
 |---|---|---|---|---|
-| `model` | body | `string` | Да | Код модели из `GET /ai/models` (не более 60 символов). |
+| `model` | body | `string` | Нет | Код модели из `GET /ai/models` (не более 60 символов). Если не передать, используется модель платформы по умолчанию, а её название возвращается в поле `model` ответа. |
 | `messages` | body | `{role, content}[]` | Да | Сообщения; `role` — одно из значений `system`, `user`, `assistant`. |
 | `max_tokens` | body | `integer` | Нет | Лимит выходных токенов (от 1 до 200 000). |
 | `temperature` | body | `number` | Нет | Креативность, от 0 до 2. |
