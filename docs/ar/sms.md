@@ -1,6 +1,6 @@
 # الرسائل القصيرة (SMS)
 
-[← جميع الفئات](README.md) · [فارسی](../fa/sms.md) · [English](../en/sms.md) · **العربية** · [Türkçe](../tr/sms.md) · [Русский](../ru/sms.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/sms.md) · [English](../en/sms.md) · **العربية** · [Türkçe](../tr/sms.md) · [Русский](../ru/sms.md)
 
 <div dir="rtl">
 
@@ -196,7 +196,7 @@
   "to": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 
@@ -343,7 +343,7 @@
     "id": "5521",
     "kind": "normal",
     "to": "09121234567",
-    "body": "سلام",
+    "body": "درود",
     "parts": 1,
     "totalPrice": "980",
     "status": "delivered",
@@ -417,7 +417,7 @@
   "id": "5521",
   "kind": "normal",
   "to": "09121234567",
-  "body": "سلام",
+  "body": "درود",
   "parts": 1,
   "totalPrice": "980",
   "status": "delivered",

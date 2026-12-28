@@ -1,6 +1,6 @@
 # VoIP: входящий маршрут, группа вызова, IVR, временное условие и внутренний номер
 
-[← Все категории](README.md) · [فارسی](../fa/voip-routing.md) · [English](../en/voip-routing.md) · [العربية](../ar/voip-routing.md) · [Türkçe](../tr/voip-routing.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/voip-routing.md) · [English](../en/voip-routing.md) · [العربية](../ar/voip-routing.md) · [Türkçe](../tr/voip-routing.md) · **Русский**
 
 <div>
 

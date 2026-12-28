@@ -1,6 +1,6 @@
 # SMS
 
-[← All categories](README.md) · [فارسی](../fa/sms.md) · **English** · [العربية](../ar/sms.md) · [Türkçe](../tr/sms.md) · [Русский](../ru/sms.md)
+[← All categories](README.md) · [پارسی](../fa/sms.md) · **English** · [العربية](../ar/sms.md) · [Türkçe](../tr/sms.md) · [Русский](../ru/sms.md)
 
 <div>
 
@@ -196,7 +196,7 @@ Performs the same calculation as `POST /sms/send` (number of parts, operator tar
   "to": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 
@@ -343,7 +343,7 @@ Normal path: `queued` → `sent` → `delivered` or `failed`. In test (sandbox) 
     "id": "5521",
     "kind": "normal",
     "to": "09121234567",
-    "body": "سلام",
+    "body": "درود",
     "parts": 1,
     "totalPrice": "980",
     "status": "delivered",
@@ -417,7 +417,7 @@ Normal path: `queued` → `sent` → `delivered` or `failed`. In test (sandbox) 
   "id": "5521",
   "kind": "normal",
   "to": "09121234567",
-  "body": "سلام",
+  "body": "درود",
   "parts": 1,
   "totalPrice": "980",
   "status": "delivered",

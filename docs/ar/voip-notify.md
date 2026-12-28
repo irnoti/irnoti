@@ -1,6 +1,6 @@
 # VoIP: إشعار المكالمة ورموز الاتصال
 
-[← جميع الفئات](README.md) · [فارسی](../fa/voip-notify.md) · [English](../en/voip-notify.md) · **العربية** · [Türkçe](../tr/voip-notify.md) · [Русский](../ru/voip-notify.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/voip-notify.md) · [English](../en/voip-notify.md) · **العربية** · [Türkçe](../tr/voip-notify.md) · [Русский](../ru/voip-notify.md)
 
 <div dir="rtl">
 

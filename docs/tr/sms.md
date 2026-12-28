@@ -1,6 +1,6 @@
 # SMS
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/sms.md) · [English](../en/sms.md) · [العربية](../ar/sms.md) · **Türkçe** · [Русский](../ru/sms.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/sms.md) · [English](../en/sms.md) · [العربية](../ar/sms.md) · **Türkçe** · [Русский](../ru/sms.md)
 
 <div>
 
@@ -196,7 +196,7 @@ Bir gönderimin kesin ücretini, gönderim yapmadan ve bakiye kesmeden döndür�
   "to": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 
@@ -343,7 +343,7 @@ Normal akış: `queued` → `sent` → `delivered` veya `failed`. Test modunda (
     "id": "5521",
     "kind": "normal",
     "to": "09121234567",
-    "body": "سلام",
+    "body": "درود",
     "parts": 1,
     "totalPrice": "980",
     "status": "delivered",
@@ -417,7 +417,7 @@ Normal akış: `queued` → `sent` → `delivered` veya `failed`. Test modunda (
   "id": "5521",
   "kind": "normal",
   "to": "09121234567",
-  "body": "سلام",
+  "body": "درود",
   "parts": 1,
   "totalPrice": "980",
   "status": "delivered",

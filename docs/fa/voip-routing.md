@@ -1,6 +1,6 @@
 # VoIP: مسیر ورودی، گروه زنگ، IVR، شرط زمانی و داخلی
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/voip-routing.md) · [العربية](../ar/voip-routing.md) · [Türkçe](../tr/voip-routing.md) · [Русский](../ru/voip-routing.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/voip-routing.md) · [العربية](../ar/voip-routing.md) · [Türkçe](../tr/voip-routing.md) · [Русский](../ru/voip-routing.md)
 
 <div dir="rtl">
 

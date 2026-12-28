@@ -1,6 +1,6 @@
 # آموزش VoIP: راه‌اندازی کامل با Issabel / FreePBX (گام‌به‌گام)
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/voip-guide-issabel.md) · [العربية](../ar/voip-guide-issabel.md) · [Türkçe](../tr/voip-guide-issabel.md) · [Русский](../ru/voip-guide-issabel.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/voip-guide-issabel.md) · [العربية](../ar/voip-guide-issabel.md) · [Türkçe](../tr/voip-guide-issabel.md) · [Русский](../ru/voip-guide-issabel.md)
 
 <div dir="rtl">
 

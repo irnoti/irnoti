@@ -1,6 +1,6 @@
 # سفارش سرویس‌ها (منطقه‌ای، هدفمند، پیام‌رسان، صوتی، بین‌المللی)
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/services.md) · [العربية](../ar/services.md) · [Türkçe](../tr/services.md) · [Русский](../ru/services.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/services.md) · [العربية](../ar/services.md) · [Türkçe](../tr/services.md) · [Русский](../ru/services.md)
 
 <div dir="rtl">
 
@@ -338,7 +338,7 @@
   "recipients": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 

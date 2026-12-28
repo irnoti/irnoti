@@ -1,6 +1,6 @@
 # VoIP tutorial: Call troubleshooting
 
-[← All categories](README.md) · [فارسی](../fa/voip-guide-troubleshooting.md) · **English** · [العربية](../ar/voip-guide-troubleshooting.md) · [Türkçe](../tr/voip-guide-troubleshooting.md) · [Русский](../ru/voip-guide-troubleshooting.md)
+[← All categories](README.md) · [پارسی](../fa/voip-guide-troubleshooting.md) · **English** · [العربية](../ar/voip-guide-troubleshooting.md) · [Türkçe](../tr/voip-guide-troubleshooting.md) · [Русский](../ru/voip-guide-troubleshooting.md)
 
 <div>
 

@@ -1,6 +1,6 @@
 # دفترچه تلفن
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/phonebook.md) · [العربية](../ar/phonebook.md) · [Türkçe](../tr/phonebook.md) · [Русский](../ru/phonebook.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/phonebook.md) · [العربية](../ar/phonebook.md) · [Türkçe](../tr/phonebook.md) · [Русский](../ru/phonebook.md)
 
 <div dir="rtl">
 

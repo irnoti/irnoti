@@ -1,6 +1,6 @@
 # VoIP: call recording and voice messages
 
-[← All categories](README.md) · [فارسی](../fa/voip-records.md) · **English** · [العربية](../ar/voip-records.md) · [Türkçe](../tr/voip-records.md) · [Русский](../ru/voip-records.md)
+[← All categories](README.md) · [پارسی](../fa/voip-records.md) · **English** · [العربية](../ar/voip-records.md) · [Türkçe](../tr/voip-records.md) · [Русский](../ru/voip-records.md)
 
 <div>
 
@@ -200,7 +200,7 @@ The cost is deducted from AI credit. Limit: 20 per minute.
 ```json
 {
   "id": "33",
-  "transcript": "سلام، لطفاً با من تماس بگیرید."
+  "transcript": "درود، با من تماس بگیرید."
 }
 ```
 

@@ -1,6 +1,6 @@
 # VoIP: ضبط مکالمه و پیام صوتی
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/voip-records.md) · [العربية](../ar/voip-records.md) · [Türkçe](../tr/voip-records.md) · [Русский](../ru/voip-records.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/voip-records.md) · [العربية](../ar/voip-records.md) · [Türkçe](../tr/voip-records.md) · [Русский](../ru/voip-records.md)
 
 <div dir="rtl">
 
@@ -200,7 +200,7 @@
 ```json
 {
   "id": "33",
-  "transcript": "سلام، لطفاً با من تماس بگیرید."
+  "transcript": "درود، با من تماس بگیرید."
 }
 ```
 

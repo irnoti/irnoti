@@ -1,6 +1,6 @@
 # VoIP: SIP-аккаунты (софтфон)
 
-[← Все категории](README.md) · [فارسی](../fa/voip-sip.md) · [English](../en/voip-sip.md) · [العربية](../ar/voip-sip.md) · [Türkçe](../tr/voip-sip.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/voip-sip.md) · [English](../en/voip-sip.md) · [العربية](../ar/voip-sip.md) · [Türkçe](../tr/voip-sip.md) · **Русский**
 
 <div>
 

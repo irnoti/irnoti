@@ -1,6 +1,6 @@
 # Olay aracısı (broker)
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/broker.md) · [English](../en/broker.md) · [العربية](../ar/broker.md) · **Türkçe** · [Русский](../ru/broker.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/broker.md) · [English](../en/broker.md) · [العربية](../ar/broker.md) · **Türkçe** · [Русский](../ru/broker.md)
 
 <div>
 
@@ -394,7 +394,7 @@ Herhangi bir Bot API metodunu (sendMessage, sendPhoto, getChat, …) aracı üze
   "method": "sendMessage",
   "params": {
     "chat_id": 123456789,
-    "text": "سلام از ایران 👋"
+    "text": "درود از ایران 👋"
   }
 }
 ```
@@ -411,7 +411,7 @@ Herhangi bir Bot API metodunu (sendMessage, sendPhoto, getChat, …) aracı üze
       "chat": {
         "id": 123456789
       },
-      "text": "سلام از ایران 👋"
+      "text": "درود از ایران 👋"
     }
   }
 }
@@ -484,7 +484,7 @@ Yalnızca webhook ayarlı değilken çalışır (Telegram kuralı). Alındığı
         "update_id": 801,
         "message": {
           "message_id": 5,
-          "text": "سلام",
+          "text": "درود",
           "chat": {
             "id": 123456789
           }

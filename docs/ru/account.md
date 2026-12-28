@@ -1,6 +1,6 @@
 # Аккаунт и баланс
 
-[← Все категории](README.md) · [فارسی](../fa/account.md) · [English](../en/account.md) · [العربية](../ar/account.md) · [Türkçe](../tr/account.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/account.md) · [English](../en/account.md) · [العربية](../ar/account.md) · [Türkçe](../tr/account.md) · **Русский**
 
 <div>
 

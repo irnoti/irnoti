@@ -1,6 +1,6 @@
 # تأیید هویت و کد یک‌بارمصرف
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/verify.md) · [العربية](../ar/verify.md) · [Türkçe](../tr/verify.md) · [Русский](../ru/verify.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/verify.md) · [العربية](../ar/verify.md) · [Türkçe](../tr/verify.md) · [Русский](../ru/verify.md)
 
 <div dir="rtl">
 

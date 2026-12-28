@@ -1,6 +1,6 @@
 # Обучение VoIP: голосовая почта и запись
 
-[← Все категории](README.md) · [فارسی](../fa/voip-guide-recordings.md) · [English](../en/voip-guide-recordings.md) · [العربية](../ar/voip-guide-recordings.md) · [Türkçe](../tr/voip-guide-recordings.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/voip-guide-recordings.md) · [English](../en/voip-guide-recordings.md) · [العربية](../ar/voip-guide-recordings.md) · [Türkçe](../tr/voip-guide-recordings.md) · **Русский**
 
 <div>
 

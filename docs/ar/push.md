@@ -1,6 +1,6 @@
 # SDK الإشعارات الفورية: التطبيق والويب والنماذج والأتمتة
 
-[← جميع الفئات](README.md) · [فارسی](../fa/push.md) · [English](../en/push.md) · **العربية** · [Türkçe](../tr/push.md) · [Русский](../ru/push.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/push.md) · [English](../en/push.md) · **العربية** · [Türkçe](../tr/push.md) · [Русский](../ru/push.md)
 
 <div dir="rtl">
 

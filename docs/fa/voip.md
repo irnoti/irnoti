@@ -1,6 +1,6 @@
 # تماس و VoIP
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/voip.md) · [العربية](../ar/voip.md) · [Türkçe](../tr/voip.md) · [Русский](../ru/voip.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/voip.md) · [العربية](../ar/voip.md) · [Türkçe](../tr/voip.md) · [Русский](../ru/voip.md)
 
 <div dir="rtl">
 

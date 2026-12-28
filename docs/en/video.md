@@ -1,6 +1,6 @@
 # AI video generation
 
-[← All categories](README.md) · [فارسی](../fa/video.md) · **English** · [العربية](../ar/video.md) · [Türkçe](../tr/video.md) · [Русский](../ru/video.md)
+[← All categories](README.md) · [پارسی](../fa/video.md) · **English** · [العربية](../ar/video.md) · [Türkçe](../tr/video.md) · [Русский](../ru/video.md)
 
 <div>
 

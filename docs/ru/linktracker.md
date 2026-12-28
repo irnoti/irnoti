@@ -1,6 +1,6 @@
 # Конструктор ссылок, отслеживание кликов и A/B-тестирование
 
-[← Все категории](README.md) · [فارسی](../fa/linktracker.md) · [English](../en/linktracker.md) · [العربية](../ar/linktracker.md) · [Türkçe](../tr/linktracker.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/linktracker.md) · [English](../en/linktracker.md) · [العربية](../ar/linktracker.md) · [Türkçe](../tr/linktracker.md) · **Русский**
 
 <div>
 

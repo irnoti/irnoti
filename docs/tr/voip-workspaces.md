@@ -1,6 +1,6 @@
 # VoIP: projeler (dört mod), trunk ve sunucu
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/voip-workspaces.md) · [English](../en/voip-workspaces.md) · [العربية](../ar/voip-workspaces.md) · **Türkçe** · [Русский](../ru/voip-workspaces.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/voip-workspaces.md) · [English](../en/voip-workspaces.md) · [العربية](../ar/voip-workspaces.md) · **Türkçe** · [Русский](../ru/voip-workspaces.md)
 
 <div>
 

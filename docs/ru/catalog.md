@@ -1,6 +1,6 @@
 # Полный список услуг и возможностей
 
-[← Все категории](README.md) · [فارسی](../fa/catalog.md) · [English](../en/catalog.md) · [العربية](../ar/catalog.md) · [Türkçe](../tr/catalog.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/catalog.md) · [English](../en/catalog.md) · [العربية](../ar/catalog.md) · [Türkçe](../tr/catalog.md) · **Русский**
 
 <div>
 

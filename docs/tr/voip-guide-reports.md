@@ -1,6 +1,6 @@
 # VoIP eğitimi: Raporlar ve entegrasyon
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/voip-guide-reports.md) · [English](../en/voip-guide-reports.md) · [العربية](../ar/voip-guide-reports.md) · **Türkçe** · [Русский](../ru/voip-guide-reports.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/voip-guide-reports.md) · [English](../en/voip-guide-reports.md) · [العربية](../ar/voip-guide-reports.md) · **Türkçe** · [Русский](../ru/voip-guide-reports.md)
 
 <div>
 

@@ -1,6 +1,6 @@
 # Text-to-speech (TTS)
 
-[← All categories](README.md) · [فارسی](../fa/tts.md) · **English** · [العربية](../ar/tts.md) · [Türkçe](../tr/tts.md) · [Русский](../ru/tts.md)
+[← All categories](README.md) · [پارسی](../fa/tts.md) · **English** · [العربية](../ar/tts.md) · [Türkçe](../tr/tts.md) · [Русский](../ru/tts.md)
 
 <div>
 
@@ -100,7 +100,7 @@ Converts Persian text into a mono audio file ready for a PBX and returns **the f
 
 ```json
 {
-  "text": "سلام، به شرکت ما خوش آمدید",
+  "text": "درود، به شرکت ما خوش آمدید",
   "voice": "char_teacher_lady",
   "format": "wav8k"
 }

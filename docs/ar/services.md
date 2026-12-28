@@ -1,6 +1,6 @@
 # طلب الخدمات (إقليمية، موجَّهة، تطبيقات مراسلة، صوتية، دولية)
 
-[← جميع الفئات](README.md) · [فارسی](../fa/services.md) · [English](../en/services.md) · **العربية** · [Türkçe](../tr/services.md) · [Русский](../ru/services.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/services.md) · [English](../en/services.md) · **العربية** · [Türkçe](../tr/services.md) · [Русский](../ru/services.md)
 
 <div dir="rtl">
 
@@ -338,7 +338,7 @@
   "recipients": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 

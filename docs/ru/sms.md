@@ -1,6 +1,6 @@
 # SMS
 
-[← Все категории](README.md) · [فارسی](../fa/sms.md) · [English](../en/sms.md) · [العربية](../ar/sms.md) · [Türkçe](../tr/sms.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/sms.md) · [English](../en/sms.md) · [العربية](../ar/sms.md) · [Türkçe](../tr/sms.md) · **Русский**
 
 <div>
 
@@ -196,7 +196,7 @@
   "to": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 
@@ -343,7 +343,7 @@
     "id": "5521",
     "kind": "normal",
     "to": "09121234567",
-    "body": "سلام",
+    "body": "درود",
     "parts": 1,
     "totalPrice": "980",
     "status": "delivered",
@@ -417,7 +417,7 @@
   "id": "5521",
   "kind": "normal",
   "to": "09121234567",
-  "body": "سلام",
+  "body": "درود",
   "parts": 1,
   "totalPrice": "980",
   "status": "delivered",

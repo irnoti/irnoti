@@ -1,6 +1,6 @@
 # Обучение VoIP: ваша собственная АТС Asterisk
 
-[← Все категории](README.md) · [فارسی](../fa/voip-guide-asterisk.md) · [English](../en/voip-guide-asterisk.md) · [العربية](../ar/voip-guide-asterisk.md) · [Türkçe](../tr/voip-guide-asterisk.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/voip-guide-asterisk.md) · [English](../en/voip-guide-asterisk.md) · [العربية](../ar/voip-guide-asterisk.md) · [Türkçe](../tr/voip-guide-asterisk.md) · **Русский**
 
 <div>
 

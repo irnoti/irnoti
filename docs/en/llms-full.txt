@@ -176,7 +176,7 @@ Performs the same calculation as `POST /sms/send` (number of parts, operator tar
   "to": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 
@@ -307,7 +307,7 @@ Normal path: `queued` → `sent` → `delivered` or `failed`. In test (sandbox) 
     "id": "5521",
     "kind": "normal",
     "to": "09121234567",
-    "body": "سلام",
+    "body": "درود",
     "parts": 1,
     "totalPrice": "980",
     "status": "delivered",
@@ -373,7 +373,7 @@ Normal path: `queued` → `sent` → `delivered` or `failed`. In test (sandbox) 
   "id": "5521",
   "kind": "normal",
   "to": "09121234567",
-  "body": "سلام",
+  "body": "درود",
   "parts": 1,
   "totalPrice": "980",
   "status": "delivered",
@@ -982,7 +982,7 @@ Calculates the cost of sending to `count` filtered numbers without sending.
     "province": "تهران"
   },
   "lineId": "1",
-  "text": "سلام، تخفیف ویژه!"
+  "text": "درود، تخفیف ویژه!"
 }
 ```
 
@@ -1049,7 +1049,7 @@ If the send is rejected after the fee has been deducted, the fee is refunded. Re
     "operator": "mci"
   },
   "lineId": "1",
-  "text": "سلام، تخفیف ویژه!"
+  "text": "درود، تخفیف ویژه!"
 }
 ```
 
@@ -1213,7 +1213,7 @@ Input is the same as `POST /project-sms/send`.
   "to": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 
@@ -2368,7 +2368,7 @@ Run any Bot API method (sendMessage, sendPhoto, getChat, …) through the broker
   "method": "sendMessage",
   "params": {
     "chat_id": 123456789,
-    "text": "سلام از ایران 👋"
+    "text": "درود از ایران 👋"
   }
 }
 ```
@@ -2385,7 +2385,7 @@ Run any Bot API method (sendMessage, sendPhoto, getChat, …) through the broker
       "chat": {
         "id": 123456789
       },
-      "text": "سلام از ایران 👋"
+      "text": "درود از ایران 👋"
     }
   }
 }
@@ -2450,7 +2450,7 @@ Works only when no webhook is set (a Telegram rule). To acknowledge receipt, set
         "update_id": 801,
         "message": {
           "message_id": 5,
-          "text": "سلام",
+          "text": "درود",
           "chat": {
             "id": 123456789
           }
@@ -3277,7 +3277,7 @@ Converts Persian text into a mono audio file ready for a PBX and returns **the f
 
 ```json
 {
-  "text": "سلام، به شرکت ما خوش آمدید",
+  "text": "درود، به شرکت ما خوش آمدید",
   "voice": "char_teacher_lady",
   "format": "wav8k"
 }
@@ -5524,7 +5524,7 @@ Pass the `code` value in the `voice` field of `POST /voip/otp`; without it, the 
 [
   {
     "code": "fa-female",
-    "nameFa": "فارسی - خانم",
+    "nameFa": "پارسی - خانم",
     "description": null,
     "isDefault": true
   }
@@ -5704,7 +5704,7 @@ The cost is deducted from AI credit. Limit: 20 per minute.
 ```json
 {
   "id": "33",
-  "transcript": "سلام، لطفاً با من تماس بگیرید."
+  "transcript": "درود، با من تماس بگیرید."
 }
 ```
 
@@ -7950,7 +7950,7 @@ With the `template` field you can provide a template name and variable values (`
     "customer@gmail.com"
   ],
   "subject": "سفارش شما ثبت شد",
-  "html": "<p>سلام! سفارش <b>۱۰۴۲</b> ثبت شد.</p>",
+  "html": "<p>درود! سفارش <b>۱۰۴۲</b> ثبت شد.</p>",
   "tags": [
     "order"
   ]
@@ -8635,7 +8635,7 @@ Variable values are escaped in HTML. When sending: `"template": {"name":"welcome
 {
   "name": "welcome",
   "subject": "خوش آمدید {{name}}",
-  "html": "<p>سلام {{name}}!</p>"
+  "html": "<p>درود {{name}}!</p>"
 }
 ```
 
@@ -8972,7 +8972,7 @@ It is advisory only and sends nothing. `from` is required and must be your sende
   "to": [
     "ali@example.net"
   ],
-  "subject": "سلام",
+  "subject": "درود",
   "text": "متن نامه"
 }
 ```
@@ -9071,7 +9071,7 @@ The draft is saved in the `drafts` folder of the same mailbox. To send it, pass 
     "customer@gmail.com"
   ],
   "subject": "پیشنهاد همکاری",
-  "html": "<p>سلام</p>"
+  "html": "<p>درود</p>"
 }
 ```
 
@@ -10440,7 +10440,7 @@ Used with `template: {name, variables}` in `POST /email/send`.
     "id": "8",
     "name": "welcome",
     "subject": "خوش آمدید {{name}}",
-    "html": "<p>سلام {{name}}</p>",
+    "html": "<p>درود {{name}}</p>",
     "text": null
   }
 ]
@@ -13609,11 +13609,11 @@ Use any OpenAI-compatible SDK just by changing `base_url` to `https://api.irnoti
   "messages": [
     {
       "role": "system",
-      "content": "به فارسی کوتاه پاسخ بده."
+      "content": "به پارسی کوتاه پاسخ بده."
     },
     {
       "role": "user",
-      "content": "سلام!"
+      "content": "درود!"
     }
   ],
   "max_tokens": 200
@@ -13633,7 +13633,7 @@ Use any OpenAI-compatible SDK just by changing `base_url` to `https://api.irnoti
       "index": 0,
       "message": {
         "role": "assistant",
-        "content": "سلام! چطور کمکتان کنم؟"
+        "content": "درود! چطور کمکتان کنم؟"
       },
       "finish_reason": "stop"
     }
@@ -13741,7 +13741,7 @@ Convert text to vectors, OpenAI-compatible.
 ```json
 {
   "input": [
-    "سلام دنیا"
+    "درود دنیا"
   ]
 }
 ```
@@ -13862,7 +13862,7 @@ A `multipart/form-data` request with a `file` field (mp3, mp4, m4a, mpeg, mpga, 
 
 ```json
 {
-  "text": "سلام، این یک آزمایش است.",
+  "text": "درود، این یک آزمایش است.",
   "language": "fa",
   "duration": 4.2,
   "irnoti": {
@@ -14695,7 +14695,7 @@ Body fields depend on the product: `regional` (`province`, `city?`, `count`, `te
   "recipients": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 

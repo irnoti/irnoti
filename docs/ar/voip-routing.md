@@ -1,6 +1,6 @@
 # VoIP: مسار الوارد ومجموعة الرنين وIVR والشرط الزمني والتحويل الداخلي
 
-[← جميع الفئات](README.md) · [فارسی](../fa/voip-routing.md) · [English](../en/voip-routing.md) · **العربية** · [Türkçe](../tr/voip-routing.md) · [Русский](../ru/voip-routing.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/voip-routing.md) · [English](../en/voip-routing.md) · **العربية** · [Türkçe](../tr/voip-routing.md) · [Русский](../ru/voip-routing.md)
 
 <div dir="rtl">
 

@@ -1,6 +1,6 @@
 # Kurumsal SMS (proje)
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/project-sms.md) · [English](../en/project-sms.md) · [العربية](../ar/project-sms.md) · **Türkçe** · [Русский](../ru/project-sms.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/project-sms.md) · [English](../en/project-sms.md) · [العربية](../ar/project-sms.md) · **Türkçe** · [Русский](../ru/project-sms.md)
 
 <div>
 
@@ -164,7 +164,7 @@ Girdi `POST /project-sms/send` ile aynıdır.
   "to": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 

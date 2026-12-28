@@ -1,6 +1,6 @@
 # آموزش VoIP: شروع
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/voip-guide-start.md) · [العربية](../ar/voip-guide-start.md) · [Türkçe](../tr/voip-guide-start.md) · [Русский](../ru/voip-guide-start.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/voip-guide-start.md) · [العربية](../ar/voip-guide-start.md) · [Türkçe](../tr/voip-guide-start.md) · [Русский](../ru/voip-guide-start.md)
 
 <div dir="rtl">
 

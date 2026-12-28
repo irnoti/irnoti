@@ -1,6 +1,6 @@
 # Telefon rehberi
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/phonebook.md) · [English](../en/phonebook.md) · [العربية](../ar/phonebook.md) · **Türkçe** · [Русский](../ru/phonebook.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/phonebook.md) · [English](../en/phonebook.md) · [العربية](../ar/phonebook.md) · **Türkçe** · [Русский](../ru/phonebook.md)
 
 <div>
 

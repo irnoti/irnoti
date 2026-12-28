@@ -1,6 +1,6 @@
 # Hizmet siparişi (bölgesel, hedefli, mesajlaşma uygulaması, sesli, uluslararası)
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/services.md) · [English](../en/services.md) · [العربية](../ar/services.md) · **Türkçe** · [Русский](../ru/services.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/services.md) · [English](../en/services.md) · [العربية](../ar/services.md) · **Türkçe** · [Русский](../ru/services.md)
 
 <div>
 
@@ -338,7 +338,7 @@ Gövde alanları ürüne bağlıdır: `regional` (`province`, `city?`, `count`, 
   "recipients": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 

@@ -4,7 +4,7 @@
 
 API base: https://api.irnoti.com/v1. MCP (docs only, no sign-in): https://irnoti.com/mcp/public
 
-## فارسی
+## پارسی
 - [Index](https://github.com/irnoti/irnoti/blob/HEAD/docs/fa/README.md)
 - [Full documentation in one file](https://github.com/irnoti/irnoti/blob/HEAD/docs/fa/llms-full.txt)
 

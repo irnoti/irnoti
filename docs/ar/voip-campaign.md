@@ -1,6 +1,6 @@
 # VoIP: حملة المكالمات والتحقق الصوتي
 
-[← جميع الفئات](README.md) · [فارسی](../fa/voip-campaign.md) · [English](../en/voip-campaign.md) · **العربية** · [Türkçe](../tr/voip-campaign.md) · [Русский](../ru/voip-campaign.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/voip-campaign.md) · [English](../en/voip-campaign.md) · **العربية** · [Türkçe](../tr/voip-campaign.md) · [Русский](../ru/voip-campaign.md)
 
 <div dir="rtl">
 
@@ -604,7 +604,7 @@
 [
   {
     "code": "fa-female",
-    "nameFa": "فارسی - خانم",
+    "nameFa": "پارسی - خانم",
     "description": null,
     "isDefault": true
   }

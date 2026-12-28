@@ -1,6 +1,6 @@
 # دليل VoIP: الحملات ورمز التحقق الصوتي
 
-[← جميع الفئات](README.md) · [فارسی](../fa/voip-guide-campaigns.md) · [English](../en/voip-guide-campaigns.md) · **العربية** · [Türkçe](../tr/voip-guide-campaigns.md) · [Русский](../ru/voip-guide-campaigns.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/voip-guide-campaigns.md) · [English](../en/voip-guide-campaigns.md) · **العربية** · [Türkçe](../tr/voip-guide-campaigns.md) · [Русский](../ru/voip-guide-campaigns.md)
 
 <div dir="rtl">
 

@@ -1,6 +1,6 @@
 # Number bank (targeted sending)
 
-[← All categories](README.md) · [فارسی](../fa/numberbank.md) · **English** · [العربية](../ar/numberbank.md) · [Türkçe](../tr/numberbank.md) · [Русский](../ru/numberbank.md)
+[← All categories](README.md) · [پارسی](../fa/numberbank.md) · **English** · [العربية](../ar/numberbank.md) · [Türkçe](../tr/numberbank.md) · [Русский](../ru/numberbank.md)
 
 <div>
 
@@ -147,7 +147,7 @@ Calculates the cost of sending to `count` filtered numbers without sending.
     "province": "تهران"
   },
   "lineId": "1",
-  "text": "سلام، تخفیف ویژه!"
+  "text": "درود، تخفیف ویژه!"
 }
 ```
 
@@ -222,7 +222,7 @@ If the send is rejected after the fee has been deducted, the fee is refunded. Re
     "operator": "mci"
   },
   "lineId": "1",
-  "text": "سلام، تخفیف ویژه!"
+  "text": "درود، تخفیف ویژه!"
 }
 ```
 

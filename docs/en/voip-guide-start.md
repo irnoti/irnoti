@@ -1,6 +1,6 @@
 # VoIP tutorial: Getting started
 
-[← All categories](README.md) · [فارسی](../fa/voip-guide-start.md) · **English** · [العربية](../ar/voip-guide-start.md) · [Türkçe](../tr/voip-guide-start.md) · [Русский](../ru/voip-guide-start.md)
+[← All categories](README.md) · [پارسی](../fa/voip-guide-start.md) · **English** · [العربية](../ar/voip-guide-start.md) · [Türkçe](../tr/voip-guide-start.md) · [Русский](../ru/voip-guide-start.md)
 
 <div>
 

@@ -1,6 +1,6 @@
 # دليل الهاتف
 
-[← جميع الفئات](README.md) · [فارسی](../fa/phonebook.md) · [English](../en/phonebook.md) · **العربية** · [Türkçe](../tr/phonebook.md) · [Русский](../ru/phonebook.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/phonebook.md) · [English](../en/phonebook.md) · **العربية** · [Türkçe](../tr/phonebook.md) · [Русский](../ru/phonebook.md)
 
 <div dir="rtl">
 

@@ -1,6 +1,6 @@
 # آموزش VoIP: کنترل زنده و سافت‌فون
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/voip-guide-live.md) · [العربية](../ar/voip-guide-live.md) · [Türkçe](../tr/voip-guide-live.md) · [Русский](../ru/voip-guide-live.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/voip-guide-live.md) · [العربية](../ar/voip-guide-live.md) · [Türkçe](../tr/voip-guide-live.md) · [Русский](../ru/voip-guide-live.md)
 
 <div dir="rtl">
 

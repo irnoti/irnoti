@@ -1,6 +1,6 @@
 # Преобразование текста в речь (TTS)
 
-[← Все категории](README.md) · [فارسی](../fa/tts.md) · [English](../en/tts.md) · [العربية](../ar/tts.md) · [Türkçe](../tr/tts.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/tts.md) · [English](../en/tts.md) · [العربية](../ar/tts.md) · [Türkçe](../tr/tts.md) · **Русский**
 
 <div>
 
@@ -99,7 +99,7 @@ Asterisk версии 16 и новее кэширует файл в медиак
 
 ```json
 {
-  "text": "سلام، به شرکت ما خوش آمدید",
+  "text": "درود، به شرکت ما خوش آمدید",
   "voice": "char_teacher_lady",
   "format": "wav8k"
 }

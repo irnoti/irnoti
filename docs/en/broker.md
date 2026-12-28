@@ -1,6 +1,6 @@
 # Event broker
 
-[← All categories](README.md) · [فارسی](../fa/broker.md) · **English** · [العربية](../ar/broker.md) · [Türkçe](../tr/broker.md) · [Русский](../ru/broker.md)
+[← All categories](README.md) · [پارسی](../fa/broker.md) · **English** · [العربية](../ar/broker.md) · [Türkçe](../tr/broker.md) · [Русский](../ru/broker.md)
 
 <div>
 
@@ -394,7 +394,7 @@ Run any Bot API method (sendMessage, sendPhoto, getChat, …) through the broker
   "method": "sendMessage",
   "params": {
     "chat_id": 123456789,
-    "text": "سلام از ایران 👋"
+    "text": "درود از ایران 👋"
   }
 }
 ```
@@ -411,7 +411,7 @@ Run any Bot API method (sendMessage, sendPhoto, getChat, …) through the broker
       "chat": {
         "id": 123456789
       },
-      "text": "سلام از ایران 👋"
+      "text": "درود از ایران 👋"
     }
   }
 }
@@ -484,7 +484,7 @@ Works only when no webhook is set (a Telegram rule). To acknowledge receipt, set
         "update_id": 801,
         "message": {
           "message_id": 5,
-          "text": "سلام",
+          "text": "درود",
           "chat": {
             "id": 123456789
           }

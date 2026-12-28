@@ -1,6 +1,6 @@
 # VoIP: кампании обзвона и голосовое подтверждение
 
-[← Все категории](README.md) · [فارسی](../fa/voip-campaign.md) · [English](../en/voip-campaign.md) · [العربية](../ar/voip-campaign.md) · [Türkçe](../tr/voip-campaign.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/voip-campaign.md) · [English](../en/voip-campaign.md) · [العربية](../ar/voip-campaign.md) · [Türkçe](../tr/voip-campaign.md) · **Русский**
 
 <div>
 
@@ -604,7 +604,7 @@
 [
   {
     "code": "fa-female",
-    "nameFa": "فارسی - خانم",
+    "nameFa": "پارسی - خانم",
     "description": null,
     "isDefault": true
   }

@@ -1,6 +1,6 @@
 # Numara bankası (hedefli gönderim)
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/numberbank.md) · [English](../en/numberbank.md) · [العربية](../ar/numberbank.md) · **Türkçe** · [Русский](../ru/numberbank.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/numberbank.md) · [English](../en/numberbank.md) · [العربية](../ar/numberbank.md) · **Türkçe** · [Русский](../ru/numberbank.md)
 
 <div>
 
@@ -147,7 +147,7 @@ Filtrelenmiş `count` numaraya gönderim ücretini, gönderim yapmadan hesaplar.
     "province": "تهران"
   },
   "lineId": "1",
-  "text": "سلام، تخفیف ویژه!"
+  "text": "درود، تخفیف ویژه!"
 }
 ```
 
@@ -222,7 +222,7 @@ Mesajı bankadan filtrelenen `count` numaraya gönderir; banka ücreti ve SMS ü
     "operator": "mci"
   },
   "lineId": "1",
-  "text": "سلام، تخفیف ویژه!"
+  "text": "درود، تخفیف ویژه!"
 }
 ```
 

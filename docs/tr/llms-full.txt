@@ -176,7 +176,7 @@ Bir gönderimin kesin ücretini, gönderim yapmadan ve bakiye kesmeden döndür�
   "to": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 
@@ -307,7 +307,7 @@ Normal akış: `queued` → `sent` → `delivered` veya `failed`. Test modunda (
     "id": "5521",
     "kind": "normal",
     "to": "09121234567",
-    "body": "سلام",
+    "body": "درود",
     "parts": 1,
     "totalPrice": "980",
     "status": "delivered",
@@ -373,7 +373,7 @@ Normal akış: `queued` → `sent` → `delivered` veya `failed`. Test modunda (
   "id": "5521",
   "kind": "normal",
   "to": "09121234567",
-  "body": "سلام",
+  "body": "درود",
   "parts": 1,
   "totalPrice": "980",
   "status": "delivered",
@@ -982,7 +982,7 @@ Filtrelenmiş `count` numaraya gönderim ücretini, gönderim yapmadan hesaplar.
     "province": "تهران"
   },
   "lineId": "1",
-  "text": "سلام، تخفیف ویژه!"
+  "text": "درود، تخفیف ویژه!"
 }
 ```
 
@@ -1049,7 +1049,7 @@ Mesajı bankadan filtrelenen `count` numaraya gönderir; banka ücreti ve SMS ü
     "operator": "mci"
   },
   "lineId": "1",
-  "text": "سلام، تخفیف ویژه!"
+  "text": "درود، تخفیف ویژه!"
 }
 ```
 
@@ -1213,7 +1213,7 @@ Girdi `POST /project-sms/send` ile aynıdır.
   "to": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 
@@ -2368,7 +2368,7 @@ Herhangi bir Bot API metodunu (sendMessage, sendPhoto, getChat, …) aracı üze
   "method": "sendMessage",
   "params": {
     "chat_id": 123456789,
-    "text": "سلام از ایران 👋"
+    "text": "درود از ایران 👋"
   }
 }
 ```
@@ -2385,7 +2385,7 @@ Herhangi bir Bot API metodunu (sendMessage, sendPhoto, getChat, …) aracı üze
       "chat": {
         "id": 123456789
       },
-      "text": "سلام از ایران 👋"
+      "text": "درود از ایران 👋"
     }
   }
 }
@@ -2450,7 +2450,7 @@ Yalnızca webhook ayarlı değilken çalışır (Telegram kuralı). Alındığı
         "update_id": 801,
         "message": {
           "message_id": 5,
-          "text": "سلام",
+          "text": "درود",
           "chat": {
             "id": 123456789
           }
@@ -3276,7 +3276,7 @@ Farsça metni santrale hazır tek kanallı ses dosyasına dönüştürür ve **d
 
 ```json
 {
-  "text": "سلام، به شرکت ما خوش آمدید",
+  "text": "درود، به شرکت ما خوش آمدید",
   "voice": "char_teacher_lady",
   "format": "wav8k"
 }
@@ -5523,7 +5523,7 @@ Sesli OTP için hazır seslerin listesi.
 [
   {
     "code": "fa-female",
-    "nameFa": "فارسی - خانم",
+    "nameFa": "پارسی - خانم",
     "description": null,
     "isDefault": true
   }
@@ -5703,7 +5703,7 @@ Kaydı metne dönüştürür.
 ```json
 {
   "id": "33",
-  "transcript": "سلام، لطفاً با من تماس بگیرید."
+  "transcript": "درود، با من تماس بگیرید."
 }
 ```
 
@@ -7949,7 +7949,7 @@ E-posta kuyruğa girer ve `202` yanıtı hemen döner; nihai durumu (gönderim, 
     "customer@gmail.com"
   ],
   "subject": "سفارش شما ثبت شد",
-  "html": "<p>سلام! سفارش <b>۱۰۴۲</b> ثبت شد.</p>",
+  "html": "<p>درود! سفارش <b>۱۰۴۲</b> ثبت شد.</p>",
   "tags": [
     "order"
   ]
@@ -8634,7 +8634,7 @@ Değişken değerleri HTML içinde güvenli hale getirilir. Gönderimde: `"templ
 {
   "name": "welcome",
   "subject": "خوش آمدید {{name}}",
-  "html": "<p>سلام {{name}}!</p>"
+  "html": "<p>درود {{name}}!</p>"
 }
 ```
 
@@ -8971,7 +8971,7 @@ Yalnızca tavsiye niteliğindedir ve hiçbir şey göndermez. `from` zorunludur 
   "to": [
     "ali@example.net"
   ],
-  "subject": "سلام",
+  "subject": "درود",
   "text": "متن نامه"
 }
 ```
@@ -9070,7 +9070,7 @@ Taslak aynı posta kutusunun `drafts` klasörüne kaydedilir. Göndermek için `
     "customer@gmail.com"
   ],
   "subject": "پیشنهاد همکاری",
-  "html": "<p>سلام</p>"
+  "html": "<p>درود</p>"
 }
 ```
 
@@ -10439,7 +10439,7 @@ Kayıtlı gönderim şablonları.
     "id": "8",
     "name": "welcome",
     "subject": "خوش آمدید {{name}}",
-    "html": "<p>سلام {{name}}</p>",
+    "html": "<p>درود {{name}}</p>",
     "text": null
   }
 ]
@@ -13608,11 +13608,11 @@ OpenAI uyumlu herhangi bir SDK'yı yalnızca `base_url` değerini `https://api.i
   "messages": [
     {
       "role": "system",
-      "content": "به فارسی کوتاه پاسخ بده."
+      "content": "به پارسی کوتاه پاسخ بده."
     },
     {
       "role": "user",
-      "content": "سلام!"
+      "content": "درود!"
     }
   ],
   "max_tokens": 200
@@ -13632,7 +13632,7 @@ OpenAI uyumlu herhangi bir SDK'yı yalnızca `base_url` değerini `https://api.i
       "index": 0,
       "message": {
         "role": "assistant",
-        "content": "سلام! چطور کمکتان کنم؟"
+        "content": "درود! چطور کمکتان کنم؟"
       },
       "finish_reason": "stop"
     }
@@ -13740,7 +13740,7 @@ Metni vektöre dönüştürme, OpenAI uyumlu.
 ```json
 {
   "input": [
-    "سلام دنیا"
+    "درود دنیا"
   ]
 }
 ```
@@ -13861,7 +13861,7 @@ Ses dosyasının yazıya dökülmesi, OpenAI uyumlu.
 
 ```json
 {
-  "text": "سلام، این یک آزمایش است.",
+  "text": "درود، این یک آزمایش است.",
   "language": "fa",
   "duration": 4.2,
   "irnoti": {
@@ -14694,7 +14694,7 @@ Gövde alanları ürüne bağlıdır: `regional` (`province`, `city?`, `count`, 
   "recipients": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 

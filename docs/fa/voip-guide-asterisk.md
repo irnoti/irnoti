@@ -1,6 +1,6 @@
 # آموزش VoIP: سانترال Asterisk خودتان
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/voip-guide-asterisk.md) · [العربية](../ar/voip-guide-asterisk.md) · [Türkçe](../tr/voip-guide-asterisk.md) · [Русский](../ru/voip-guide-asterisk.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/voip-guide-asterisk.md) · [العربية](../ar/voip-guide-asterisk.md) · [Türkçe](../tr/voip-guide-asterisk.md) · [Русский](../ru/voip-guide-asterisk.md)
 
 <div dir="rtl">
 

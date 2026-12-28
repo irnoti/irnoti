@@ -1,6 +1,6 @@
 # VoIP: arama bildirimi ve tuşlama kodları
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/voip-notify.md) · [English](../en/voip-notify.md) · [العربية](../ar/voip-notify.md) · **Türkçe** · [Русский](../ru/voip-notify.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/voip-notify.md) · [English](../en/voip-notify.md) · [العربية](../ar/voip-notify.md) · **Türkçe** · [Русский](../ru/voip-notify.md)
 
 <div>
 

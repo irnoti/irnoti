@@ -1,6 +1,6 @@
 # VoIP eğitimi: Telesekreter ve kayıt
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/voip-guide-recordings.md) · [English](../en/voip-guide-recordings.md) · [العربية](../ar/voip-guide-recordings.md) · **Türkçe** · [Русский](../ru/voip-guide-recordings.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/voip-guide-recordings.md) · [English](../en/voip-guide-recordings.md) · [العربية](../ar/voip-guide-recordings.md) · **Türkçe** · [Русский](../ru/voip-guide-recordings.md)
 
 <div>
 

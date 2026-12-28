@@ -1,6 +1,6 @@
 # VoIP: call flow design canvas
 
-[← All categories](README.md) · [فارسی](../fa/voip-flow.md) · **English** · [العربية](../ar/voip-flow.md) · [Türkçe](../tr/voip-flow.md) · [Русский](../ru/voip-flow.md)
+[← All categories](README.md) · [پارسی](../fa/voip-flow.md) · **English** · [العربية](../ar/voip-flow.md) · [Türkçe](../tr/voip-flow.md) · [Русский](../ru/voip-flow.md)
 
 <div>
 

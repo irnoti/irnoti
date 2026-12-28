@@ -1,6 +1,6 @@
 # VoIP: call notifications and dial codes
 
-[← All categories](README.md) · [فارسی](../fa/voip-notify.md) · **English** · [العربية](../ar/voip-notify.md) · [Türkçe](../tr/voip-notify.md) · [Русский](../ru/voip-notify.md)
+[← All categories](README.md) · [پارسی](../fa/voip-notify.md) · **English** · [العربية](../ar/voip-notify.md) · [Türkçe](../tr/voip-notify.md) · [Русский](../ru/voip-notify.md)
 
 <div>
 

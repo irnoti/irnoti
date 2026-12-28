@@ -1,6 +1,6 @@
 # هوش مصنوعی (سازگار با OpenAI)
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/ai.md) · [العربية](../ar/ai.md) · [Türkçe](../tr/ai.md) · [Русский](../ru/ai.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/ai.md) · [العربية](../ar/ai.md) · [Türkçe](../tr/ai.md) · [Русский](../ru/ai.md)
 
 <div dir="rtl">
 
@@ -23,14 +23,14 @@ API هوش مصنوعی آی‌آر‌نوتی با OpenAI سازگار است؛
 ```bash
 curl https://api.irnoti.com/v1/ai/chat/completions \
   -H "Authorization: Bearer $API_KEY" -H "Content-Type: application/json" \
-  -d '{"model":"gpt-fast","messages":[{"role":"user","content":"سلام!"}]}'
+  -d '{"model":"gpt-fast","messages":[{"role":"user","content":"درود!"}]}'
 ```
 
 ## ۳. Python
 ```python
 from openai import OpenAI
 client = OpenAI(base_url="https://api.irnoti.com/v1/ai", api_key="irn_...")
-r = client.chat.completions.create(model="gpt-fast", messages=[{"role": "user", "content": "سلام!"}])
+r = client.chat.completions.create(model="gpt-fast", messages=[{"role": "user", "content": "درود!"}])
 print(r.choices[0].message.content)
 ```
 
@@ -38,7 +38,7 @@ print(r.choices[0].message.content)
 ```js
 import OpenAI from "openai";
 const client = new OpenAI({ baseURL: "https://api.irnoti.com/v1/ai", apiKey: process.env.API_KEY });
-const stream = await client.chat.completions.create({ model: "gpt-fast", messages: [{ role: "user", content: "سلام!" }], stream: true });
+const stream = await client.chat.completions.create({ model: "gpt-fast", messages: [{ role: "user", content: "درود!" }], stream: true });
 for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content ?? "");
 ```
 
@@ -159,11 +159,11 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
   "messages": [
     {
       "role": "system",
-      "content": "به فارسی کوتاه پاسخ بده."
+      "content": "به پارسی کوتاه پاسخ بده."
     },
     {
       "role": "user",
-      "content": "سلام!"
+      "content": "درود!"
     }
   ],
   "max_tokens": 200
@@ -183,7 +183,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
       "index": 0,
       "message": {
         "role": "assistant",
-        "content": "سلام! چطور کمکتان کنم؟"
+        "content": "درود! چطور کمکتان کنم؟"
       },
       "finish_reason": "stop"
     }
@@ -307,7 +307,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
 ```json
 {
   "input": [
-    "سلام دنیا"
+    "درود دنیا"
   ]
 }
 ```
@@ -444,7 +444,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
 
 ```json
 {
-  "text": "سلام، این یک آزمایش است.",
+  "text": "درود، این یک آزمایش است.",
   "language": "fa",
   "duration": 4.2,
   "irnoti": {

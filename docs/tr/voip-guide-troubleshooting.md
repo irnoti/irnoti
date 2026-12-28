@@ -1,6 +1,6 @@
 # VoIP eğitimi: Arama sorunlarını giderme
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/voip-guide-troubleshooting.md) · [English](../en/voip-guide-troubleshooting.md) · [العربية](../ar/voip-guide-troubleshooting.md) · **Türkçe** · [Русский](../ru/voip-guide-troubleshooting.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/voip-guide-troubleshooting.md) · [English](../en/voip-guide-troubleshooting.md) · [العربية](../ar/voip-guide-troubleshooting.md) · **Türkçe** · [Русский](../ru/voip-guide-troubleshooting.md)
 
 <div>
 

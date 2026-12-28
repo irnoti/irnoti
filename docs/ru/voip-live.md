@@ -1,6 +1,6 @@
 # VoIP: активные звонки и конференции
 
-[← Все категории](README.md) · [فارسی](../fa/voip-live.md) · [English](../en/voip-live.md) · [العربية](../ar/voip-live.md) · [Türkçe](../tr/voip-live.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/voip-live.md) · [English](../en/voip-live.md) · [العربية](../ar/voip-live.md) · [Türkçe](../tr/voip-live.md) · **Русский**
 
 <div>
 

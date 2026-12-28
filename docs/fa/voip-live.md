@@ -1,6 +1,6 @@
 # VoIP: تماس زنده و کنفرانس
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/voip-live.md) · [العربية](../ar/voip-live.md) · [Türkçe](../tr/voip-live.md) · [Русский](../ru/voip-live.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/voip-live.md) · [العربية](../ar/voip-live.md) · [Türkçe](../tr/voip-live.md) · [Русский](../ru/voip-live.md)
 
 <div dir="rtl">
 

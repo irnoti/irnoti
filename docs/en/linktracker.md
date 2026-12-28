@@ -1,6 +1,6 @@
 # Link builder, click tracking and A/B testing
 
-[← All categories](README.md) · [فارسی](../fa/linktracker.md) · **English** · [العربية](../ar/linktracker.md) · [Türkçe](../tr/linktracker.md) · [Русский](../ru/linktracker.md)
+[← All categories](README.md) · [پارسی](../fa/linktracker.md) · **English** · [العربية](../ar/linktracker.md) · [Türkçe](../tr/linktracker.md) · [Русский](../ru/linktracker.md)
 
 <div>
 

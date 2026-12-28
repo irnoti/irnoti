@@ -176,7 +176,7 @@ Base URL: https://api.irnoti.com/v1 · Auth: `Authorization: Bearer <API_KEY>`
   "to": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 
@@ -307,7 +307,7 @@ Base URL: https://api.irnoti.com/v1 · Auth: `Authorization: Bearer <API_KEY>`
     "id": "5521",
     "kind": "normal",
     "to": "09121234567",
-    "body": "سلام",
+    "body": "درود",
     "parts": 1,
     "totalPrice": "980",
     "status": "delivered",
@@ -373,7 +373,7 @@ Base URL: https://api.irnoti.com/v1 · Auth: `Authorization: Bearer <API_KEY>`
   "id": "5521",
   "kind": "normal",
   "to": "09121234567",
-  "body": "سلام",
+  "body": "درود",
   "parts": 1,
   "totalPrice": "980",
   "status": "delivered",
@@ -982,7 +982,7 @@ A/B-тесты, победитель которых ещё не определё
     "province": "تهران"
   },
   "lineId": "1",
-  "text": "سلام، تخفیف ویژه!"
+  "text": "درود، تخفیف ویژه!"
 }
 ```
 
@@ -1049,7 +1049,7 @@ A/B-тесты, победитель которых ещё не определё
     "operator": "mci"
   },
   "lineId": "1",
-  "text": "سلام، تخفیف ویژه!"
+  "text": "درود، تخفیف ویژه!"
 }
 ```
 
@@ -1213,7 +1213,7 @@ A/B-тесты, победитель которых ещё не определё
   "to": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 
@@ -2368,7 +2368,7 @@ A/B-тесты, победитель которых ещё не определё
   "method": "sendMessage",
   "params": {
     "chat_id": 123456789,
-    "text": "سلام از ایران 👋"
+    "text": "درود از ایران 👋"
   }
 }
 ```
@@ -2385,7 +2385,7 @@ A/B-тесты, победитель которых ещё не определё
       "chat": {
         "id": 123456789
       },
-      "text": "سلام از ایران 👋"
+      "text": "درود از ایران 👋"
     }
   }
 }
@@ -2450,7 +2450,7 @@ A/B-тесты, победитель которых ещё не определё
         "update_id": 801,
         "message": {
           "message_id": 5,
-          "text": "سلام",
+          "text": "درود",
           "chat": {
             "id": 123456789
           }
@@ -3276,7 +3276,7 @@ Asterisk версии 16 и новее кэширует файл в медиак
 
 ```json
 {
-  "text": "سلام، به شرکت ما خوش آمدید",
+  "text": "درود، به شرکت ما خوش آمدید",
   "voice": "char_teacher_lady",
   "format": "wav8k"
 }
@@ -5523,7 +5523,7 @@ VoIP-проект имеет четыре режима (`hosted`, `own_pbx_numbe
 [
   {
     "code": "fa-female",
-    "nameFa": "فارسی - خانم",
+    "nameFa": "پارسی - خانم",
     "description": null,
     "isDefault": true
   }
@@ -5703,7 +5703,7 @@ VoIP-проект имеет четыре режима (`hosted`, `own_pbx_numbe
 ```json
 {
   "id": "33",
-  "transcript": "سلام، لطفاً با من تماس بگیرید."
+  "transcript": "درود، با من تماس بگیرید."
 }
 ```
 
@@ -7949,7 +7949,7 @@ Gmail и большинство сервисов не принимают осн�
     "customer@gmail.com"
   ],
   "subject": "سفارش شما ثبت شد",
-  "html": "<p>سلام! سفارش <b>۱۰۴۲</b> ثبت شد.</p>",
+  "html": "<p>درود! سفارش <b>۱۰۴۲</b> ثبت شد.</p>",
   "tags": [
     "order"
   ]
@@ -8634,7 +8634,7 @@ HTML письма очищается от скриптов и форм, а вн�
 {
   "name": "welcome",
   "subject": "خوش آمدید {{name}}",
-  "html": "<p>سلام {{name}}!</p>"
+  "html": "<p>درود {{name}}!</p>"
 }
 ```
 
@@ -8971,7 +8971,7 @@ HTML письма очищается от скриптов и форм, а вн�
   "to": [
     "ali@example.net"
   ],
-  "subject": "سلام",
+  "subject": "درود",
   "text": "متن نامه"
 }
 ```
@@ -9070,7 +9070,7 @@ HTML письма очищается от скриптов и форм, а вн�
     "customer@gmail.com"
   ],
   "subject": "پیشنهاد همکاری",
-  "html": "<p>سلام</p>"
+  "html": "<p>درود</p>"
 }
 ```
 
@@ -10439,7 +10439,7 @@ HTML письма очищается от скриптов и форм, а вн�
     "id": "8",
     "name": "welcome",
     "subject": "خوش آمدید {{name}}",
-    "html": "<p>سلام {{name}}</p>",
+    "html": "<p>درود {{name}}</p>",
     "text": null
   }
 ]
@@ -13608,11 +13608,11 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
   "messages": [
     {
       "role": "system",
-      "content": "به فارسی کوتاه پاسخ بده."
+      "content": "به پارسی کوتاه پاسخ بده."
     },
     {
       "role": "user",
-      "content": "سلام!"
+      "content": "درود!"
     }
   ],
   "max_tokens": 200
@@ -13632,7 +13632,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
       "index": 0,
       "message": {
         "role": "assistant",
-        "content": "سلام! چطور کمکتان کنم؟"
+        "content": "درود! چطور کمکتان کنم؟"
       },
       "finish_reason": "stop"
     }
@@ -13740,7 +13740,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
 ```json
 {
   "input": [
-    "سلام دنیا"
+    "درود دنیا"
   ]
 }
 ```
@@ -13861,7 +13861,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
 
 ```json
 {
-  "text": "سلام، این یک آزمایش است.",
+  "text": "درود، این یک آزمایش است.",
   "language": "fa",
   "duration": 4.2,
   "irnoti": {
@@ -14694,7 +14694,7 @@ curl -L -o out.mp4 https://api.irnoti.com/v1/video/jobs/77/file -H "Authorizatio
   "recipients": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 

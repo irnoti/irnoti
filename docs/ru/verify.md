@@ -1,6 +1,6 @@
 # Подтверждение личности и одноразовый код
 
-[← Все категории](README.md) · [فارسی](../fa/verify.md) · [English](../en/verify.md) · [العربية](../ar/verify.md) · [Türkçe](../tr/verify.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/verify.md) · [English](../en/verify.md) · [العربية](../ar/verify.md) · [Türkçe](../tr/verify.md) · **Русский**
 
 <div>
 

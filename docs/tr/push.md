@@ -1,6 +1,6 @@
 # Push SDK: uygulama, web, form ve otomasyon
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/push.md) · [English](../en/push.md) · [العربية](../ar/push.md) · **Türkçe** · [Русский](../ru/push.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/push.md) · [English](../en/push.md) · [العربية](../ar/push.md) · **Türkçe** · [Русский](../ru/push.md)
 
 <div>
 

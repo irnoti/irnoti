@@ -1,6 +1,6 @@
 # Kimlik doğrulama ve tek kullanımlık kod
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/verify.md) · [English](../en/verify.md) · [العربية](../ar/verify.md) · **Türkçe** · [Русский](../ru/verify.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/verify.md) · [English](../en/verify.md) · [العربية](../ar/verify.md) · **Türkçe** · [Русский](../ru/verify.md)
 
 <div>
 

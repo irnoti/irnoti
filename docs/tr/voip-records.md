@@ -1,6 +1,6 @@
 # VoIP: konuşma kaydı ve sesli mesaj
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/voip-records.md) · [English](../en/voip-records.md) · [العربية](../ar/voip-records.md) · **Türkçe** · [Русский](../ru/voip-records.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/voip-records.md) · [English](../en/voip-records.md) · [العربية](../ar/voip-records.md) · **Türkçe** · [Русский](../ru/voip-records.md)
 
 <div>
 
@@ -200,7 +200,7 @@ Kaydı metne dönüştürür.
 ```json
 {
   "id": "33",
-  "transcript": "سلام، لطفاً با من تماس بگیرید."
+  "transcript": "درود، با من تماس بگیرید."
 }
 ```
 

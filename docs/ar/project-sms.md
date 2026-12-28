@@ -1,6 +1,6 @@
 # الرسائل القصيرة المؤسسية (مشروع)
 
-[← جميع الفئات](README.md) · [فارسی](../fa/project-sms.md) · [English](../en/project-sms.md) · **العربية** · [Türkçe](../tr/project-sms.md) · [Русский](../ru/project-sms.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/project-sms.md) · [English](../en/project-sms.md) · **العربية** · [Türkçe](../tr/project-sms.md) · [Русский](../ru/project-sms.md)
 
 <div dir="rtl">
 
@@ -164,7 +164,7 @@
   "to": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 

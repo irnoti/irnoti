@@ -1,6 +1,6 @@
 # VoIP: gelen arama rotası, zil grubu, IVR, zaman koşulu ve dahili
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/voip-routing.md) · [English](../en/voip-routing.md) · [العربية](../ar/voip-routing.md) · **Türkçe** · [Русский](../ru/voip-routing.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/voip-routing.md) · [English](../en/voip-routing.md) · [العربية](../ar/voip-routing.md) · **Türkçe** · [Русский](../ru/voip-routing.md)
 
 <div>
 

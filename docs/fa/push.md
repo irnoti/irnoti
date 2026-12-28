@@ -1,6 +1,6 @@
 # SDK پوش: اپ، وب، فرم و اتوماسیون
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/push.md) · [العربية](../ar/push.md) · [Türkçe](../tr/push.md) · [Русский](../ru/push.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/push.md) · [العربية](../ar/push.md) · [Türkçe](../tr/push.md) · [Русский](../ru/push.md)
 
 <div dir="rtl">
 

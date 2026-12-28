@@ -1,6 +1,6 @@
 # دليل VoIP: التحكم المباشر والهاتف البرمجي
 
-[← جميع الفئات](README.md) · [فارسی](../fa/voip-guide-live.md) · [English](../en/voip-guide-live.md) · **العربية** · [Türkçe](../tr/voip-guide-live.md) · [Русский](../ru/voip-guide-live.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/voip-guide-live.md) · [English](../en/voip-guide-live.md) · **العربية** · [Türkçe](../tr/voip-guide-live.md) · [Русский](../ru/voip-guide-live.md)
 
 <div dir="rtl">
 

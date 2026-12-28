@@ -1,6 +1,6 @@
 # پیامک سازمانی (پروژه)
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/project-sms.md) · [العربية](../ar/project-sms.md) · [Türkçe](../tr/project-sms.md) · [Русский](../ru/project-sms.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/project-sms.md) · [العربية](../ar/project-sms.md) · [Türkçe](../tr/project-sms.md) · [Русский](../ru/project-sms.md)
 
 <div dir="rtl">
 
@@ -164,7 +164,7 @@
   "to": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 

@@ -1,6 +1,6 @@
 # VoIP: گزارش و فهرست مسدودی
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/voip-reports.md) · [العربية](../ar/voip-reports.md) · [Türkçe](../tr/voip-reports.md) · [Русский](../ru/voip-reports.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/voip-reports.md) · [العربية](../ar/voip-reports.md) · [Türkçe](../tr/voip-reports.md) · [Русский](../ru/voip-reports.md)
 
 <div dir="rtl">
 

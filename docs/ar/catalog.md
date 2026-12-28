@@ -1,6 +1,6 @@
 # القائمة الكاملة للخدمات والإمكانيات
 
-[← جميع الفئات](README.md) · [فارسی](../fa/catalog.md) · [English](../en/catalog.md) · **العربية** · [Türkçe](../tr/catalog.md) · [Русский](../ru/catalog.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/catalog.md) · [English](../en/catalog.md) · **العربية** · [Türkçe](../tr/catalog.md) · [Русский](../ru/catalog.md)
 
 <div dir="rtl">
 

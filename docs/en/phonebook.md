@@ -1,6 +1,6 @@
 # Phonebook
 
-[← All categories](README.md) · [فارسی](../fa/phonebook.md) · **English** · [العربية](../ar/phonebook.md) · [Türkçe](../tr/phonebook.md) · [Русский](../ru/phonebook.md)
+[← All categories](README.md) · [پارسی](../fa/phonebook.md) · **English** · [العربية](../ar/phonebook.md) · [Türkçe](../tr/phonebook.md) · [Русский](../ru/phonebook.md)
 
 <div>
 

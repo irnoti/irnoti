@@ -1,6 +1,6 @@
 # منشئ البوتات (تيليجرام و«بله»)
 
-[← جميع الفئات](README.md) · [فارسی](../fa/bot.md) · [English](../en/bot.md) · **العربية** · [Türkçe](../tr/bot.md) · [Русский](../ru/bot.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/bot.md) · [English](../en/bot.md) · **العربية** · [Türkçe](../tr/bot.md) · [Русский](../ru/bot.md)
 
 <div dir="rtl">
 

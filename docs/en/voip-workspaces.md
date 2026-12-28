@@ -1,6 +1,6 @@
 # VoIP: projects (four modes), trunk and server
 
-[← All categories](README.md) · [فارسی](../fa/voip-workspaces.md) · **English** · [العربية](../ar/voip-workspaces.md) · [Türkçe](../tr/voip-workspaces.md) · [Русский](../ru/voip-workspaces.md)
+[← All categories](README.md) · [پارسی](../fa/voip-workspaces.md) · **English** · [العربية](../ar/voip-workspaces.md) · [Türkçe](../tr/voip-workspaces.md) · [Русский](../ru/voip-workspaces.md)
 
 <div>
 

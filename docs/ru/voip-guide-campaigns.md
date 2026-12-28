@@ -1,6 +1,6 @@
 # Обучение VoIP: кампании и голосовой код подтверждения
 
-[← Все категории](README.md) · [فارسی](../fa/voip-guide-campaigns.md) · [English](../en/voip-guide-campaigns.md) · [العربية](../ar/voip-guide-campaigns.md) · [Türkçe](../tr/voip-guide-campaigns.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/voip-guide-campaigns.md) · [English](../en/voip-guide-campaigns.md) · [العربية](../ar/voip-guide-campaigns.md) · [Türkçe](../tr/voip-guide-campaigns.md) · **Русский**
 
 <div>
 

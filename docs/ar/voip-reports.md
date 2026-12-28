@@ -1,6 +1,6 @@
 # VoIP: التقارير وقائمة الحظر
 
-[← جميع الفئات](README.md) · [فارسی](../fa/voip-reports.md) · [English](../en/voip-reports.md) · **العربية** · [Türkçe](../tr/voip-reports.md) · [Русский](../ru/voip-reports.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/voip-reports.md) · [English](../en/voip-reports.md) · **العربية** · [Türkçe](../tr/voip-reports.md) · [Русский](../ru/voip-reports.md)
 
 <div dir="rtl">
 

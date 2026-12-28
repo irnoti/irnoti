@@ -1,6 +1,6 @@
 # IRNoti belgeleri
 
-[فارسی](../fa/README.md) · [English](../en/README.md) · [العربية](../ar/README.md) · **Türkçe** · [Русский](../ru/README.md)
+[پارسی](../fa/README.md) · [English](../en/README.md) · [العربية](../ar/README.md) · **Türkçe** · [Русский](../ru/README.md)
 
 <div>
 

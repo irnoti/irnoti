@@ -1,6 +1,6 @@
 # Телефонная книга
 
-[← Все категории](README.md) · [فارسی](../fa/phonebook.md) · [English](../en/phonebook.md) · [العربية](../ar/phonebook.md) · [Türkçe](../tr/phonebook.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/phonebook.md) · [English](../en/phonebook.md) · [العربية](../ar/phonebook.md) · [Türkçe](../tr/phonebook.md) · **Русский**
 
 <div>
 

@@ -1,6 +1,6 @@
 # Metinden konuşmaya (TTS)
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/tts.md) · [English](../en/tts.md) · [العربية](../ar/tts.md) · **Türkçe** · [Русский](../ru/tts.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/tts.md) · [English](../en/tts.md) · [العربية](../ar/tts.md) · **Türkçe** · [Русский](../ru/tts.md)
 
 <div>
 
@@ -99,7 +99,7 @@ Farsça metni santrale hazır tek kanallı ses dosyasına dönüştürür ve **d
 
 ```json
 {
-  "text": "سلام، به شرکت ما خوش آمدید",
+  "text": "درود، به شرکت ما خوش آمدید",
   "voice": "char_teacher_lady",
   "format": "wav8k"
 }

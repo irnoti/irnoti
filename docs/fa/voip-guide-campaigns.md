@@ -1,6 +1,6 @@
 # آموزش VoIP: کمپین و کد تأیید صوتی
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/voip-guide-campaigns.md) · [العربية](../ar/voip-guide-campaigns.md) · [Türkçe](../tr/voip-guide-campaigns.md) · [Русский](../ru/voip-guide-campaigns.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/voip-guide-campaigns.md) · [العربية](../ar/voip-guide-campaigns.md) · [Türkçe](../tr/voip-guide-campaigns.md) · [Русский](../ru/voip-guide-campaigns.md)
 
 <div dir="rtl">
 
@@ -37,7 +37,7 @@
 ```
 curl -X POST https://api.irnoti.com/api/v1/voip/campaigns \
   -H "Authorization: Bearer $API_KEY" -H "Content-Type: application/json" \
-  -d '{"name":"یادآوری قسط","kind":"broadcast","script":{"message":{"text":"سلام، قسط شما سررسید شده است."}},"numbers":["09121234567"]}'
+  -d '{"name":"یادآوری قسط","kind":"broadcast","script":{"message":{"text":"درود، قسط شما سررسید شده است."}},"numbers":["09121234567"]}'
 ```
 
 </div>

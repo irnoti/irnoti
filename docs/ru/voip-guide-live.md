@@ -1,6 +1,6 @@
 # Обучение VoIP: управление в реальном времени и софтфон
 
-[← Все категории](README.md) · [فارسی](../fa/voip-guide-live.md) · [English](../en/voip-guide-live.md) · [العربية](../ar/voip-guide-live.md) · [Türkçe](../tr/voip-guide-live.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/voip-guide-live.md) · [English](../en/voip-guide-live.md) · [العربية](../ar/voip-guide-live.md) · [Türkçe](../tr/voip-guide-live.md) · **Русский**
 
 <div>
 

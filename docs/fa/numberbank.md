@@ -1,6 +1,6 @@
 # بانک شماره (ارسال هدفمند)
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/numberbank.md) · [العربية](../ar/numberbank.md) · [Türkçe](../tr/numberbank.md) · [Русский](../ru/numberbank.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/numberbank.md) · [العربية](../ar/numberbank.md) · [Türkçe](../tr/numberbank.md) · [Русский](../ru/numberbank.md)
 
 <div dir="rtl">
 
@@ -147,7 +147,7 @@
     "province": "تهران"
   },
   "lineId": "1",
-  "text": "سلام، تخفیف ویژه!"
+  "text": "درود، تخفیف ویژه!"
 }
 ```
 
@@ -222,7 +222,7 @@
     "operator": "mci"
   },
   "lineId": "1",
-  "text": "سلام، تخفیف ویژه!"
+  "text": "درود، تخفیف ویژه!"
 }
 ```
 

@@ -1,6 +1,6 @@
 # VoIP tutorial: Reports and integration
 
-[← All categories](README.md) · [فارسی](../fa/voip-guide-reports.md) · **English** · [العربية](../ar/voip-guide-reports.md) · [Türkçe](../tr/voip-guide-reports.md) · [Русский](../ru/voip-guide-reports.md)
+[← All categories](README.md) · [پارسی](../fa/voip-guide-reports.md) · **English** · [العربية](../ar/voip-guide-reports.md) · [Türkçe](../tr/voip-guide-reports.md) · [Русский](../ru/voip-guide-reports.md)
 
 <div>
 

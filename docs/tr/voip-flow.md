@@ -1,6 +1,6 @@
 # VoIP: arama akışı tasarım tuvali
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/voip-flow.md) · [English](../en/voip-flow.md) · [العربية](../ar/voip-flow.md) · **Türkçe** · [Русский](../ru/voip-flow.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/voip-flow.md) · [English](../en/voip-flow.md) · [العربية](../ar/voip-flow.md) · **Türkçe** · [Русский](../ru/voip-flow.md)
 
 <div>
 

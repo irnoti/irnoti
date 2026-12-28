@@ -1,6 +1,6 @@
 # مستندات IRNoti
 
-**فارسی** · [English](../en/README.md) · [العربية](../ar/README.md) · [Türkçe](../tr/README.md) · [Русский](../ru/README.md)
+**پارسی** · [English](../en/README.md) · [العربية](../ar/README.md) · [Türkçe](../tr/README.md) · [Русский](../ru/README.md)
 
 <div dir="rtl">
 

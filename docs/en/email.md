@@ -1,6 +1,6 @@
 # Email
 
-[← All categories](README.md) · [فارسی](../fa/email.md) · **English** · [العربية](../ar/email.md) · [Türkçe](../tr/email.md) · [Русский](../ru/email.md)
+[← All categories](README.md) · [پارسی](../fa/email.md) · **English** · [العربية](../ar/email.md) · [Türkçe](../tr/email.md) · [Русский](../ru/email.md)
 
 <div>
 
@@ -360,7 +360,7 @@ With the `template` field you can provide a template name and variable values (`
     "customer@gmail.com"
   ],
   "subject": "سفارش شما ثبت شد",
-  "html": "<p>سلام! سفارش <b>۱۰۴۲</b> ثبت شد.</p>",
+  "html": "<p>درود! سفارش <b>۱۰۴۲</b> ثبت شد.</p>",
   "tags": [
     "order"
   ]
@@ -1149,7 +1149,7 @@ Variable values are escaped in HTML. When sending: `"template": {"name":"welcome
 {
   "name": "welcome",
   "subject": "خوش آمدید {{name}}",
-  "html": "<p>سلام {{name}}!</p>"
+  "html": "<p>درود {{name}}!</p>"
 }
 ```
 
@@ -1550,7 +1550,7 @@ It is advisory only and sends nothing. `from` is required and must be your sende
   "to": [
     "ali@example.net"
   ],
-  "subject": "سلام",
+  "subject": "درود",
   "text": "متن نامه"
 }
 ```
@@ -1665,7 +1665,7 @@ The draft is saved in the `drafts` folder of the same mailbox. To send it, pass 
     "customer@gmail.com"
   ],
   "subject": "پیشنهاد همکاری",
-  "html": "<p>سلام</p>"
+  "html": "<p>درود</p>"
 }
 ```
 
@@ -3274,7 +3274,7 @@ Used with `template: {name, variables}` in `POST /email/send`.
     "id": "8",
     "name": "welcome",
     "subject": "خوش آمدید {{name}}",
-    "html": "<p>سلام {{name}}</p>",
+    "html": "<p>درود {{name}}</p>",
     "text": null
   }
 ]

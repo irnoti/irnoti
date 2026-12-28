@@ -1,6 +1,6 @@
 # VoIP: live calls and conferences
 
-[← All categories](README.md) · [فارسی](../fa/voip-live.md) · **English** · [العربية](../ar/voip-live.md) · [Türkçe](../tr/voip-live.md) · [Русский](../ru/voip-live.md)
+[← All categories](README.md) · [پارسی](../fa/voip-live.md) · **English** · [العربية](../ar/voip-live.md) · [Türkçe](../tr/voip-live.md) · [Русский](../ru/voip-live.md)
 
 <div>
 

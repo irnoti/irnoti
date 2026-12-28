@@ -1,6 +1,6 @@
 # VoIP: حسابات SIP (الهاتف البرمجي)
 
-[← جميع الفئات](README.md) · [فارسی](../fa/voip-sip.md) · [English](../en/voip-sip.md) · **العربية** · [Türkçe](../tr/voip-sip.md) · [Русский](../ru/voip-sip.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/voip-sip.md) · [English](../en/voip-sip.md) · **العربية** · [Türkçe](../tr/voip-sip.md) · [Русский](../ru/voip-sip.md)
 
 <div dir="rtl">
 

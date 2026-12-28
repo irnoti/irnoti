@@ -1,6 +1,6 @@
 # Order services (regional, targeted, messenger, voice, international)
 
-[← All categories](README.md) · [فارسی](../fa/services.md) · **English** · [العربية](../ar/services.md) · [Türkçe](../tr/services.md) · [Русский](../ru/services.md)
+[← All categories](README.md) · [پارسی](../fa/services.md) · **English** · [العربية](../ar/services.md) · [Türkçe](../tr/services.md) · [Русский](../ru/services.md)
 
 <div>
 
@@ -338,7 +338,7 @@ Body fields depend on the product: `regional` (`province`, `city?`, `count`, `te
   "recipients": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 

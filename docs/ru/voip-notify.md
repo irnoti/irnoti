@@ -1,6 +1,6 @@
 # VoIP: уведомление о звонке и коды набора
 
-[← Все категории](README.md) · [فارسی](../fa/voip-notify.md) · [English](../en/voip-notify.md) · [العربية](../ar/voip-notify.md) · [Türkçe](../tr/voip-notify.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/voip-notify.md) · [English](../en/voip-notify.md) · [العربية](../ar/voip-notify.md) · [Türkçe](../tr/voip-notify.md) · **Русский**
 
 <div>
 

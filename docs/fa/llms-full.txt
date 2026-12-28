@@ -93,9 +93,9 @@ Base URL: https://api.irnoti.com/v1 · Auth: `Authorization: Bearer <API_KEY>`
 | پارامتر | محل | نوع | الزامی | توضیح |
 |---|---|---|---|---|
 | `lineId` | body | `string` | بله | شناسه خط فرستنده (از `GET /sms/lines`). برای کلید آزمایشی مقدار `sandbox`. |
-| `to` | body | `string \| string[]` | خیر | شماره(های) گیرنده؛ فرمت‌های `09121234567`، `+989121234567` و ارقام فارسی پذیرفته می‌شود. حداکثر ۱۰٬۰۰۰ شماره. |
+| `to` | body | `string \| string[]` | خیر | شماره(های) گیرنده؛ فرمت‌های `09121234567`، `+989121234567` و ارقام پارسی پذیرفته می‌شود. حداکثر ۱۰٬۰۰۰ شماره. |
 | `groupIds` | body | `string[]` | خیر | شناسه گروه‌های دفترچه تلفن؛ مخاطبین لغو عضویت‌شده حذف می‌شوند. حداقل یکی از `to` یا `groupIds` الزامی است. |
-| `text` | body | `string` | بله | متن پیام (حداکثر ۱۰۰۰ نویسه). فارسی: ۷۰ نویسه در پیام تک‌بخشی و ۶۷ نویسه در هر بخش پیام چندبخشی. |
+| `text` | body | `string` | بله | متن پیام (حداکثر ۱۰۰۰ نویسه). پارسی: ۷۰ نویسه در پیام تک‌بخشی و ۶۷ نویسه در هر بخش پیام چندبخشی. |
 | `scheduledAt` | body | `string (ISO 8601)` | خیر | زمان ارسال در آینده (حداقل ۱ دقیقه و حداکثر ۶۰ روز بعد). هزینه همان لحظه رزرو می‌شود و پیام در زمان مقرر ارسال می‌گردد؛ تا پیش از آن با `POST /sms/batches/{batchId}/cancel` قابل لغو است. فهرست: `GET /sms/scheduled`. |
 | `gradual` | body | `{ chunkSize, intervalMinutes }` | خیر | ارسال تدریجی: در هر `intervalMinutes` دقیقه (۱ تا ۱۴۴۰)، `chunkSize` پیام (۱ تا ۱۰٬۰۰۰) آزاد می‌شود. هزینه کل از ابتدا رزرو می‌شود؛ توقف/ادامه/لغو: `POST /sms/batches/{batchId}/pause\|resume\|cancel` (لغو، فقط باقی‌مانده را بازمی‌گرداند). با `scheduledAt` قابل ترکیب است. |
 | `sosFallback` | body | `boolean` | خیر | اگر پیام نهایتاً نرسید (پرووایدر رد کرد یا گزارش «تحویل نشد» آمد)، یک بار با ارسال تضمین‌شده (SOS) از خطوط SOS و با تعرفه SOS دوباره فرستاده شود. پیش‌فرض false. |
@@ -176,7 +176,7 @@ Base URL: https://api.irnoti.com/v1 · Auth: `Authorization: Bearer <API_KEY>`
   "to": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 
@@ -307,7 +307,7 @@ Base URL: https://api.irnoti.com/v1 · Auth: `Authorization: Bearer <API_KEY>`
     "id": "5521",
     "kind": "normal",
     "to": "09121234567",
-    "body": "سلام",
+    "body": "درود",
     "parts": 1,
     "totalPrice": "980",
     "status": "delivered",
@@ -373,7 +373,7 @@ Base URL: https://api.irnoti.com/v1 · Auth: `Authorization: Bearer <API_KEY>`
   "id": "5521",
   "kind": "normal",
   "to": "09121234567",
-  "body": "سلام",
+  "body": "درود",
   "parts": 1,
   "totalPrice": "980",
   "status": "delivered",
@@ -983,7 +983,7 @@ curl -X POST https://api.irnoti.com/v1/link-tracker/send -H "Authorization: Bear
     "province": "تهران"
   },
   "lineId": "1",
-  "text": "سلام، تخفیف ویژه!"
+  "text": "درود، تخفیف ویژه!"
 }
 ```
 
@@ -1050,7 +1050,7 @@ curl -X POST https://api.irnoti.com/v1/link-tracker/send -H "Authorization: Bear
     "operator": "mci"
   },
   "lineId": "1",
-  "text": "سلام، تخفیف ویژه!"
+  "text": "درود، تخفیف ویژه!"
 }
 ```
 
@@ -1214,7 +1214,7 @@ curl -X POST https://api.irnoti.com/v1/link-tracker/send -H "Authorization: Bear
   "to": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 
@@ -2369,7 +2369,7 @@ curl -X POST https://api.irnoti.com/v1/link-tracker/send -H "Authorization: Bear
   "method": "sendMessage",
   "params": {
     "chat_id": 123456789,
-    "text": "سلام از ایران 👋"
+    "text": "درود از ایران 👋"
   }
 }
 ```
@@ -2386,7 +2386,7 @@ curl -X POST https://api.irnoti.com/v1/link-tracker/send -H "Authorization: Bear
       "chat": {
         "id": 123456789
       },
-      "text": "سلام از ایران 👋"
+      "text": "درود از ایران 👋"
     }
   }
 }
@@ -2451,7 +2451,7 @@ curl -X POST https://api.irnoti.com/v1/link-tracker/send -H "Authorization: Bear
         "update_id": 801,
         "message": {
           "message_id": 5,
-          "text": "سلام",
+          "text": "درود",
           "chat": {
             "id": 123456789
           }
@@ -3206,7 +3206,7 @@ curl -X POST https://api.irnoti.com/v1/voip/calls -H "Authorization: Bearer $API
 https://tts.irnoti.com/say?key=KEY&text={text}
 ```
 
-به‌جای `{text}` متن فارسی (URL-encoded) قرار می‌گیرد. پاسخ یک فایل WAV تک‌کاناله ۸ کیلوهرتز است که Asterisk مستقیم پخش می‌کند.
+به‌جای `{text}` متن پارسی (URL-encoded) قرار می‌گیرد. پاسخ یک فایل WAV تک‌کاناله ۸ کیلوهرتز است که Asterisk مستقیم پخش می‌کند.
 
 ## اتصال به عامل VoIP آی‌آر‌نوتی
 
@@ -3252,9 +3252,9 @@ Asterisk نسخه ۱۶ به بعد فایل را در حافظه رسانه کش
 
 دامنهٔ کلید: `tts.say` · سندباکس: بله
 
-متن فارسی ← فایل صوتی ۸ کیلوهرتز برای IVR و VoIP؛ مناسب آدرس ttsUrl سانترال.
+متن پارسی ← فایل صوتی ۸ کیلوهرتز برای IVR و VoIP؛ مناسب آدرس ttsUrl سانترال.
 
-متن فارسی را به فایل صوتی تک‌کاناله آماده سانترال تبدیل می‌کند و **خود فایل** را برمی‌گرداند (نه JSON). روی دامنه اختصاصی همین سرویس، همین عملیات با مسیر کوتاه `https://tts.irnoti.com/say?text=...` هم در دسترس است.
+متن پارسی را به فایل صوتی تک‌کاناله آماده سانترال تبدیل می‌کند و **خود فایل** را برمی‌گرداند (نه JSON). روی دامنه اختصاصی همین سرویس، همین عملیات با مسیر کوتاه `https://tts.irnoti.com/say?text=...` هم در دسترس است.
 
 **هزینه:** به‌ازای هر حرفِ جمله تازه (با حداقل هر جمله). هر جمله تکراری (همان متن، صدا و قالب) برای شما فقط یک‌بار حساب می‌شود، حتی اگر سانترال صدها بار آن را بگیرد. متن داخل `[ ]` و `( )` و علائم مارک‌داون خوانده و حساب نمی‌شود.
 
@@ -3268,7 +3268,7 @@ Asterisk نسخه ۱۶ به بعد فایل را در حافظه رسانه کش
 
 | پارامتر | محل | نوع | الزامی | توضیح |
 |---|---|---|---|---|
-| `text` | query | `string` | بله | متن فارسی؛ حداکثر ۱۵۰۰ حرف (تنظیم سامانه؛ در آزمایش رایگان کوتاه‌تر). |
+| `text` | query | `string` | بله | متن پارسی؛ حداکثر ۱۵۰۰ حرف (تنظیم سامانه؛ در آزمایش رایگان کوتاه‌تر). |
 | `voice` | query | `string` | خیر | شناسه صدا مثل char_teacher_lady؛ فهرست در GET /public/tts/info. پیش‌فرض: صدای پیش‌فرض سامانه. |
 | `format` | query | `string` | خیر | wav8k (پیش‌فرض)، wav16k، sln، ulaw یا alaw. |
 | `key` | query | `string` | خیر | کلید API با دامنه tts.say (به‌جای هدر Authorization، برای سانترال‌ها). |
@@ -3277,7 +3277,7 @@ Asterisk نسخه ۱۶ به بعد فایل را در حافظه رسانه کش
 
 ```json
 {
-  "text": "سلام، به شرکت ما خوش آمدید",
+  "text": "درود، به شرکت ما خوش آمدید",
   "voice": "char_teacher_lady",
   "format": "wav8k"
 }
@@ -3314,13 +3314,13 @@ Asterisk نسخه ۱۶ به بعد فایل را در حافظه رسانه کش
 
 همان عملیات GET با بدنه JSON؛ برای متن‌های بلند یا وقتی نمی‌خواهید متن در آدرس بیاید.
 
-متن فارسی را به فایل صوتی تک‌کاناله آماده سانترال تبدیل می‌کند و **خود فایل** را برمی‌گرداند (نه JSON). قواعد هزینه، صداها، قالب‌ها و خطاها دقیقاً مثل `GET /tts/say` است. کلید را در هدر `Authorization: Bearer irn_…` بفرستید.
+متن پارسی را به فایل صوتی تک‌کاناله آماده سانترال تبدیل می‌کند و **خود فایل** را برمی‌گرداند (نه JSON). قواعد هزینه، صداها، قالب‌ها و خطاها دقیقاً مثل `GET /tts/say` است. کلید را در هدر `Authorization: Bearer irn_…` بفرستید.
 
 **پارامترها**
 
 | پارامتر | محل | نوع | الزامی | توضیح |
 |---|---|---|---|---|
-| `text` | body | `string` | بله | متن فارسی. |
+| `text` | body | `string` | بله | متن پارسی. |
 | `voice` | body | `string` | خیر | شناسه صدا. |
 | `format` | body | `string` | خیر | wav8k، wav16k، sln، ulaw یا alaw. |
 
@@ -5525,7 +5525,7 @@ IVR را حذف می‌کند.
 [
   {
     "code": "fa-female",
-    "nameFa": "فارسی - خانم",
+    "nameFa": "پارسی - خانم",
     "description": null,
     "isDefault": true
   }
@@ -5705,7 +5705,7 @@ IVR را حذف می‌کند.
 ```json
 {
   "id": "33",
-  "transcript": "سلام، لطفاً با من تماس بگیرید."
+  "transcript": "درود، با من تماس بگیرید."
 }
 ```
 
@@ -6500,7 +6500,7 @@ IVR را حذف می‌کند.
 
 دامنهٔ کلید: `sms.send` · سندباکس: خیر
 
-از روی توضیح فارسی یک نمودار پیشنهاد می‌دهد.
+از روی توضیح پارسی یک نمودار پیشنهاد می‌دهد.
 
 مثلاً «ساعت اداری به پشتیبانی وصل شود، بعد از آن پیام صوتی». هزینه از اعتبار هوش مصنوعی؛ سقف ساعتی دارد.
 
@@ -7693,7 +7693,7 @@ IVR را حذف می‌کند.
 curl -X POST https://api.irnoti.com/v1/email/send \
   -H "Authorization: Bearer $API_KEY" -H "Content-Type: application/json" \
   -H "Idempotency-Key: order-1042" \
-  -d '{"from":"noreply@example.ir","to":["customer@gmail.com"],"subject":"سفارش شما ثبت شد","html":"<p>سلام!</p>"}'
+  -d '{"from":"noreply@example.ir","to":["customer@gmail.com"],"subject":"سفارش شما ثبت شد","html":"<p>درود!</p>"}'
 ```
 پاسخ `202` است: نامه در صف قرار گرفته. وضعیت نهایی را با `GET /email/outbound/{id}` یا وب‌هوک بگیرید.
 
@@ -7835,7 +7835,7 @@ curl -X POST https://api.irnoti.com/v1/email/send \
 
 #### خواندن و بازارسال کد تأیید
 
-سرویس کدهای تأیید (فارسی و انگلیسی) را در نامه‌های دریافتی شناسایی می‌کند، درشت نشان می‌دهد و از API هم در اختیار شما می‌گذارد.
+سرویس کدهای تأیید (پارسی و انگلیسی) را در نامه‌های دریافتی شناسایی می‌کند، درشت نشان می‌دهد و از API هم در اختیار شما می‌گذارد.
 
 ## تست خودکار ورود
 وقتی سرویس شما برای کاربر ایمیل کد می‌فرستد، تست E2E می‌تواند کد را بخواند:
@@ -7951,7 +7951,7 @@ Gmail و بیشتر سرویس‌ها رمز اصلی حساب را برای ب�
     "customer@gmail.com"
   ],
   "subject": "سفارش شما ثبت شد",
-  "html": "<p>سلام! سفارش <b>۱۰۴۲</b> ثبت شد.</p>",
+  "html": "<p>درود! سفارش <b>۱۰۴۲</b> ثبت شد.</p>",
   "tags": [
     "order"
   ]
@@ -8158,7 +8158,7 @@ Gmail و بیشتر سرویس‌ها رمز اصلی حساب را برای ب�
 
 کدهای OTP که در نامه‌های رسیده شناسایی شده‌اند (جدیدترین اول).
 
-کدها فارسی و انگلیسی شناسایی می‌شوند و فقط برای نامه‌های ۶ ساعت اخیر. با `since` فقط کدهای رسیده پس از آن زمان (زمان رسیدن به سامانه) را بگیرید.
+کدها پارسی و انگلیسی شناسایی می‌شوند و فقط برای نامه‌های ۶ ساعت اخیر. با `since` فقط کدهای رسیده پس از آن زمان (زمان رسیدن به سامانه) را بگیرید.
 
 **پارامترها**
 
@@ -8636,7 +8636,7 @@ DNS را بررسی و در صورت کامل بودن دامنه را تأیی�
 {
   "name": "welcome",
   "subject": "خوش آمدید {{name}}",
-  "html": "<p>سلام {{name}}!</p>"
+  "html": "<p>درود {{name}}!</p>"
 }
 ```
 
@@ -8973,7 +8973,7 @@ DNS را بررسی و در صورت کامل بودن دامنه را تأیی�
   "to": [
     "ali@example.net"
   ],
-  "subject": "سلام",
+  "subject": "درود",
   "text": "متن نامه"
 }
 ```
@@ -9072,7 +9072,7 @@ DNS را بررسی و در صورت کامل بودن دامنه را تأیی�
     "customer@gmail.com"
   ],
   "subject": "پیشنهاد همکاری",
-  "html": "<p>سلام</p>"
+  "html": "<p>درود</p>"
 }
 ```
 
@@ -9970,7 +9970,7 @@ DNS را بررسی و در صورت کامل بودن دامنه را تأیی�
 
 همه مخاطبین به‌صورت فایل CSV.
 
-پاسخ `text/csv` با نام `contacts.csv` است و در اکسل فارسی (UTF-8) درست باز می‌شود.
+پاسخ `text/csv` با نام `contacts.csv` است و در اکسل پارسی (UTF-8) درست باز می‌شود.
 
 **خطاها**
 
@@ -10441,7 +10441,7 @@ DNS را بررسی و در صورت کامل بودن دامنه را تأیی�
     "id": "8",
     "name": "welcome",
     "subject": "خوش آمدید {{name}}",
-    "html": "<p>سلام {{name}}</p>",
+    "html": "<p>درود {{name}}</p>",
     "text": null
   }
 ]
@@ -13500,14 +13500,14 @@ API هوش مصنوعی آی‌آر‌نوتی با OpenAI سازگار است؛
 ```bash
 curl https://api.irnoti.com/v1/ai/chat/completions \
   -H "Authorization: Bearer $API_KEY" -H "Content-Type: application/json" \
-  -d '{"model":"gpt-fast","messages":[{"role":"user","content":"سلام!"}]}'
+  -d '{"model":"gpt-fast","messages":[{"role":"user","content":"درود!"}]}'
 ```
 
 ## ۳. Python
 ```python
 from openai import OpenAI
 client = OpenAI(base_url="https://api.irnoti.com/v1/ai", api_key="irn_...")
-r = client.chat.completions.create(model="gpt-fast", messages=[{"role": "user", "content": "سلام!"}])
+r = client.chat.completions.create(model="gpt-fast", messages=[{"role": "user", "content": "درود!"}])
 print(r.choices[0].message.content)
 ```
 
@@ -13515,7 +13515,7 @@ print(r.choices[0].message.content)
 ```js
 import OpenAI from "openai";
 const client = new OpenAI({ baseURL: "https://api.irnoti.com/v1/ai", apiKey: process.env.API_KEY });
-const stream = await client.chat.completions.create({ model: "gpt-fast", messages: [{ role: "user", content: "سلام!" }], stream: true });
+const stream = await client.chat.completions.create({ model: "gpt-fast", messages: [{ role: "user", content: "درود!" }], stream: true });
 for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content ?? "");
 ```
 
@@ -13612,11 +13612,11 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
   "messages": [
     {
       "role": "system",
-      "content": "به فارسی کوتاه پاسخ بده."
+      "content": "به پارسی کوتاه پاسخ بده."
     },
     {
       "role": "user",
-      "content": "سلام!"
+      "content": "درود!"
     }
   ],
   "max_tokens": 200
@@ -13636,7 +13636,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
       "index": 0,
       "message": {
         "role": "assistant",
-        "content": "سلام! چطور کمکتان کنم؟"
+        "content": "درود! چطور کمکتان کنم؟"
       },
       "finish_reason": "stop"
     }
@@ -13744,7 +13744,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
 ```json
 {
   "input": [
-    "سلام دنیا"
+    "درود دنیا"
   ]
 }
 ```
@@ -13865,7 +13865,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
 
 ```json
 {
-  "text": "سلام، این یک آزمایش است.",
+  "text": "درود، این یک آزمایش است.",
   "language": "fa",
   "duration": 4.2,
   "irnoti": {
@@ -14698,7 +14698,7 @@ curl -L -o out.mp4 https://api.irnoti.com/v1/video/jobs/77/file -H "Authorizatio
   "recipients": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 
@@ -15195,7 +15195,7 @@ curl -X POST https://api.irnoti.com/api/v1/voip/recordings/812/link -H "Authoriz
 ```
 curl -X POST https://api.irnoti.com/api/v1/voip/campaigns \
   -H "Authorization: Bearer $API_KEY" -H "Content-Type: application/json" \
-  -d '{"name":"یادآوری قسط","kind":"broadcast","script":{"message":{"text":"سلام، قسط شما سررسید شده است."}},"numbers":["09121234567"]}'
+  -d '{"name":"یادآوری قسط","kind":"broadcast","script":{"message":{"text":"درود، قسط شما سررسید شده است."}},"numbers":["09121234567"]}'
 ```
 
 #### کد تأیید صوتی (OTP)

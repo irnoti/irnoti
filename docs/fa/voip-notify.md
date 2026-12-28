@@ -1,6 +1,6 @@
 # VoIP: اعلان تماس و کدهای شماره‌گیری
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/voip-notify.md) · [العربية](../ar/voip-notify.md) · [Türkçe](../tr/voip-notify.md) · [Русский](../ru/voip-notify.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/voip-notify.md) · [العربية](../ar/voip-notify.md) · [Türkçe](../tr/voip-notify.md) · [Русский](../ru/voip-notify.md)
 
 <div dir="rtl">
 

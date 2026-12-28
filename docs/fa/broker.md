@@ -1,6 +1,6 @@
 # بروکر رویداد
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/broker.md) · [العربية](../ar/broker.md) · [Türkçe](../tr/broker.md) · [Русский](../ru/broker.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/broker.md) · [العربية](../ar/broker.md) · [Türkçe](../tr/broker.md) · [Русский](../ru/broker.md)
 
 <div dir="rtl">
 
@@ -394,7 +394,7 @@
   "method": "sendMessage",
   "params": {
     "chat_id": 123456789,
-    "text": "سلام از ایران 👋"
+    "text": "درود از ایران 👋"
   }
 }
 ```
@@ -411,7 +411,7 @@
       "chat": {
         "id": 123456789
       },
-      "text": "سلام از ایران 👋"
+      "text": "درود از ایران 👋"
     }
   }
 }
@@ -484,7 +484,7 @@
         "update_id": 801,
         "message": {
           "message_id": 5,
-          "text": "سلام",
+          "text": "درود",
           "chat": {
             "id": 123456789
           }

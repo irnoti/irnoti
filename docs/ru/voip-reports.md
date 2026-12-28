@@ -1,6 +1,6 @@
 # VoIP: отчёты и чёрный список
 
-[← Все категории](README.md) · [فارسی](../fa/voip-reports.md) · [English](../en/voip-reports.md) · [العربية](../ar/voip-reports.md) · [Türkçe](../tr/voip-reports.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/voip-reports.md) · [English](../en/voip-reports.md) · [العربية](../ar/voip-reports.md) · [Türkçe](../tr/voip-reports.md) · **Русский**
 
 <div>
 

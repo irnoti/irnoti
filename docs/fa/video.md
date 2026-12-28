@@ -1,6 +1,6 @@
 # ساخت ویدئو با هوش مصنوعی
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/video.md) · [العربية](../ar/video.md) · [Türkçe](../tr/video.md) · [Русский](../ru/video.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/video.md) · [العربية](../ar/video.md) · [Türkçe](../tr/video.md) · [Русский](../ru/video.md)
 
 <div dir="rtl">
 

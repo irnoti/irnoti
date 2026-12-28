@@ -1,6 +1,6 @@
 # الذكاء الاصطناعي (متوافق مع OpenAI)
 
-[← جميع الفئات](README.md) · [فارسی](../fa/ai.md) · [English](../en/ai.md) · **العربية** · [Türkçe](../tr/ai.md) · [Русский](../ru/ai.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/ai.md) · [English](../en/ai.md) · **العربية** · [Türkçe](../tr/ai.md) · [Русский](../ru/ai.md)
 
 <div dir="rtl">
 
@@ -159,11 +159,11 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
   "messages": [
     {
       "role": "system",
-      "content": "به فارسی کوتاه پاسخ بده."
+      "content": "به پارسی کوتاه پاسخ بده."
     },
     {
       "role": "user",
-      "content": "سلام!"
+      "content": "درود!"
     }
   ],
   "max_tokens": 200
@@ -183,7 +183,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
       "index": 0,
       "message": {
         "role": "assistant",
-        "content": "سلام! چطور کمکتان کنم؟"
+        "content": "درود! چطور کمکتان کنم؟"
       },
       "finish_reason": "stop"
     }
@@ -307,7 +307,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
 ```json
 {
   "input": [
-    "سلام دنیا"
+    "درود دنیا"
   ]
 }
 ```
@@ -444,7 +444,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
 
 ```json
 {
-  "text": "سلام، این یک آزمایش است.",
+  "text": "درود، این یک آزمایش است.",
   "language": "fa",
   "duration": 4.2,
   "irnoti": {
