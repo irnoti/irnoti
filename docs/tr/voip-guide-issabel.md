@@ -1,6 +1,6 @@
 # VoIP eğitimi: Issabel / FreePBX ile eksiksiz kurulum (adım adım)
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/voip-guide-issabel.md) · [English](../en/voip-guide-issabel.md) · [العربية](../ar/voip-guide-issabel.md) · **Türkçe** · [Русский](../ru/voip-guide-issabel.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/voip-guide-issabel.md) · [English](../en/voip-guide-issabel.md) · [العربية](../ar/voip-guide-issabel.md) · **Türkçe** · [Русский](../ru/voip-guide-issabel.md)
 
 <div>
 

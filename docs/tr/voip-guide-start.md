@@ -1,6 +1,6 @@
 # VoIP eğitimi: Başlangıç
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/voip-guide-start.md) · [English](../en/voip-guide-start.md) · [العربية](../ar/voip-guide-start.md) · **Türkçe** · [Русский](../ru/voip-guide-start.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/voip-guide-start.md) · [English](../en/voip-guide-start.md) · [العربية](../ar/voip-guide-start.md) · **Türkçe** · [Русский](../ru/voip-guide-start.md)
 
 <div>
 

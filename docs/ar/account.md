@@ -1,6 +1,6 @@
 # الحساب والرصيد
 
-[← جميع الفئات](README.md) · [فارسی](../fa/account.md) · [English](../en/account.md) · **العربية** · [Türkçe](../tr/account.md) · [Русский](../ru/account.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/account.md) · [English](../en/account.md) · **العربية** · [Türkçe](../tr/account.md) · [Русский](../ru/account.md)
 
 <div dir="rtl">
 

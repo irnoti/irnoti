@@ -1,6 +1,6 @@
 # Push SDK: app, web, forms and automation
 
-[← All categories](README.md) · [فارسی](../fa/push.md) · **English** · [العربية](../ar/push.md) · [Türkçe](../tr/push.md) · [Русский](../ru/push.md)
+[← All categories](README.md) · [پارسی](../fa/push.md) · **English** · [العربية](../ar/push.md) · [Türkçe](../tr/push.md) · [Русский](../ru/push.md)
 
 <div>
 

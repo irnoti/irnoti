@@ -2,7 +2,7 @@
 
 <a href="https://irnoti.com"><img src="assets/hero-fa.png" alt="IRNoti: یک API برای پیامک، کد تأیید، تماس، ایمیل، پوش، ربات و هوش مصنوعی" width="100%"></a>
 
-<a href="README.md">English</a> · <b>فارسی</b> · <a href="README.ar.md">العربية</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ru.md">Русский</a>
+<a href="README.md">English</a> · <b>پارسی</b> · <a href="README.ar.md">العربية</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ru.md">Русский</a>
 
 </div>
 

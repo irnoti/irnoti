@@ -1,6 +1,6 @@
 # Брокер событий
 
-[← Все категории](README.md) · [فارسی](../fa/broker.md) · [English](../en/broker.md) · [العربية](../ar/broker.md) · [Türkçe](../tr/broker.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/broker.md) · [English](../en/broker.md) · [العربية](../ar/broker.md) · [Türkçe](../tr/broker.md) · **Русский**
 
 <div>
 

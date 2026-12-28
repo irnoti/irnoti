@@ -1,6 +1,6 @@
 # منشئ الروابط وتتبع النقرات واختبار A/B
 
-[← جميع الفئات](README.md) · [فارسی](../fa/linktracker.md) · [English](../en/linktracker.md) · **العربية** · [Türkçe](../tr/linktracker.md) · [Русский](../ru/linktracker.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/linktracker.md) · [English](../en/linktracker.md) · **العربية** · [Türkçe](../tr/linktracker.md) · [Русский](../ru/linktracker.md)
 
 <div dir="rtl">
 

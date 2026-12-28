@@ -1,6 +1,6 @@
 # VoIP: raporlar ve engel listesi
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/voip-reports.md) · [English](../en/voip-reports.md) · [العربية](../ar/voip-reports.md) · **Türkçe** · [Русский](../ru/voip-reports.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/voip-reports.md) · [English](../en/voip-reports.md) · [العربية](../ar/voip-reports.md) · **Türkçe** · [Русский](../ru/voip-reports.md)
 
 <div>
 

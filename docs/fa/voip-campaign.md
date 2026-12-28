@@ -1,6 +1,6 @@
 # VoIP: کمپین تماس و تأیید صوتی
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/voip-campaign.md) · [العربية](../ar/voip-campaign.md) · [Türkçe](../tr/voip-campaign.md) · [Русский](../ru/voip-campaign.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/voip-campaign.md) · [العربية](../ar/voip-campaign.md) · [Türkçe](../tr/voip-campaign.md) · [Русский](../ru/voip-campaign.md)
 
 <div dir="rtl">
 
@@ -604,7 +604,7 @@
 [
   {
     "code": "fa-female",
-    "nameFa": "فارسی - خانم",
+    "nameFa": "پارسی - خانم",
     "description": null,
     "isDefault": true
   }

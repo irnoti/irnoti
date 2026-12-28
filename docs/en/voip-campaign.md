@@ -1,6 +1,6 @@
 # VoIP: call campaigns and voice verification
 
-[← All categories](README.md) · [فارسی](../fa/voip-campaign.md) · **English** · [العربية](../ar/voip-campaign.md) · [Türkçe](../tr/voip-campaign.md) · [Русский](../ru/voip-campaign.md)
+[← All categories](README.md) · [پارسی](../fa/voip-campaign.md) · **English** · [العربية](../ar/voip-campaign.md) · [Türkçe](../tr/voip-campaign.md) · [Русский](../ru/voip-campaign.md)
 
 <div>
 
@@ -604,7 +604,7 @@ Pass the `code` value in the `voice` field of `POST /voip/otp`; without it, the 
 [
   {
     "code": "fa-female",
-    "nameFa": "فارسی - خانم",
+    "nameFa": "پارسی - خانم",
     "description": null,
     "isDefault": true
   }

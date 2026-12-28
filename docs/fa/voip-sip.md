@@ -1,6 +1,6 @@
 # VoIP: حساب‌های SIP (سافت‌فون)
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/voip-sip.md) · [العربية](../ar/voip-sip.md) · [Türkçe](../tr/voip-sip.md) · [Русский](../ru/voip-sip.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/voip-sip.md) · [العربية](../ar/voip-sip.md) · [Türkçe](../tr/voip-sip.md) · [Русский](../ru/voip-sip.md)
 
 <div dir="rtl">
 

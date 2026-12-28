@@ -1,6 +1,6 @@
 # مستندات IRNoti
 
-**فارسی** · [English](../en/README.md) · [العربية](../ar/README.md) · [Türkçe](../tr/README.md) · [Русский](../ru/README.md)
+**پارسی** · [English](../en/README.md) · [العربية](../ar/README.md) · [Türkçe](../tr/README.md) · [Русский](../ru/README.md)
 
 <div dir="rtl">
 
@@ -94,7 +94,7 @@
 |---|---|---|
 | [حساب و اعتبار](account.md) | 2 | 0 |
 | [سفارش سرویس‌ها (منطقه‌ای، هدفمند، پیام‌رسان، صوتی، بین‌المللی)](services.md) | 13 | 1 |
-| [فهرست کامل خدمات و امکانات](catalog.md) | 0 | 1 |
+| [فهرست کامل خدمات و امکانات](catalog.md) | 0 | 4 |
 
 </details>
 

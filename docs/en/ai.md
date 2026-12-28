@@ -1,6 +1,6 @@
 # Artificial intelligence (OpenAI-compatible)
 
-[← All categories](README.md) · [فارسی](../fa/ai.md) · **English** · [العربية](../ar/ai.md) · [Türkçe](../tr/ai.md) · [Русский](../ru/ai.md)
+[← All categories](README.md) · [پارسی](../fa/ai.md) · **English** · [العربية](../ar/ai.md) · [Türkçe](../tr/ai.md) · [Русский](../ru/ai.md)
 
 <div>
 
@@ -159,7 +159,7 @@ Use any OpenAI-compatible SDK just by changing `base_url` to `https://api.irnoti
   "messages": [
     {
       "role": "system",
-      "content": "به فارسی کوتاه پاسخ بده."
+      "content": "به پارسی کوتاه پاسخ بده."
     },
     {
       "role": "user",

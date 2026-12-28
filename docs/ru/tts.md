@@ -1,6 +1,6 @@
 # Преобразование текста в речь (TTS)
 
-[← Все категории](README.md) · [فارسی](../fa/tts.md) · [English](../en/tts.md) · [العربية](../ar/tts.md) · [Türkçe](../tr/tts.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/tts.md) · [English](../en/tts.md) · [العربية](../ar/tts.md) · [Türkçe](../tr/tts.md) · **Русский**
 
 <div>
 

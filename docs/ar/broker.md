@@ -1,6 +1,6 @@
 # وسيط الأحداث
 
-[← جميع الفئات](README.md) · [فارسی](../fa/broker.md) · [English](../en/broker.md) · **العربية** · [Türkçe](../tr/broker.md) · [Русский](../ru/broker.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/broker.md) · [English](../en/broker.md) · **العربية** · [Türkçe](../tr/broker.md) · [Русский](../ru/broker.md)
 
 <div dir="rtl">
 

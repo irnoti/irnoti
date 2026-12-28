@@ -1,6 +1,6 @@
 # لینک‌ساز، ردیابی کلیک و آزمون A/B
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/linktracker.md) · [العربية](../ar/linktracker.md) · [Türkçe](../tr/linktracker.md) · [Русский](../ru/linktracker.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/linktracker.md) · [العربية](../ar/linktracker.md) · [Türkçe](../tr/linktracker.md) · [Русский](../ru/linktracker.md)
 
 <div dir="rtl">
 

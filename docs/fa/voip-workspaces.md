@@ -1,6 +1,6 @@
 # VoIP: پروژه‌ها (چهار حالت)، ترانک و سرور
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/voip-workspaces.md) · [العربية](../ar/voip-workspaces.md) · [Türkçe](../tr/voip-workspaces.md) · [Русский](../ru/voip-workspaces.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/voip-workspaces.md) · [العربية](../ar/voip-workspaces.md) · [Türkçe](../tr/voip-workspaces.md) · [Русский](../ru/voip-workspaces.md)
 
 <div dir="rtl">
 

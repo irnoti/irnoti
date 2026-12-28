@@ -1,6 +1,6 @@
 # دليل VoIP: الهاتف البرمجي على مقسمك الخاص (PJSIP / WebRTC)
 
-[← جميع الفئات](README.md) · [فارسی](../fa/voip-guide-webphone-pbx.md) · [English](../en/voip-guide-webphone-pbx.md) · **العربية** · [Türkçe](../tr/voip-guide-webphone-pbx.md) · [Русский](../ru/voip-guide-webphone-pbx.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/voip-guide-webphone-pbx.md) · [English](../en/voip-guide-webphone-pbx.md) · **العربية** · [Türkçe](../tr/voip-guide-webphone-pbx.md) · [Русский](../ru/voip-guide-webphone-pbx.md)
 
 <div dir="rtl">
 

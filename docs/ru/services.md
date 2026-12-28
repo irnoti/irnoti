@@ -1,6 +1,6 @@
 # Заказ услуг (региональные, целевые, мессенджеры, голосовые, международные)
 
-[← Все категории](README.md) · [فارسی](../fa/services.md) · [English](../en/services.md) · [العربية](../ar/services.md) · [Türkçe](../tr/services.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/services.md) · [English](../en/services.md) · [العربية](../ar/services.md) · [Türkçe](../tr/services.md) · **Русский**
 
 <div>
 

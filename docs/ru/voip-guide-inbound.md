@@ -1,6 +1,6 @@
 # Обучение VoIP: входящие звонки
 
-[← Все категории](README.md) · [فارسی](../fa/voip-guide-inbound.md) · [English](../en/voip-guide-inbound.md) · [العربية](../ar/voip-guide-inbound.md) · [Türkçe](../tr/voip-guide-inbound.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/voip-guide-inbound.md) · [English](../en/voip-guide-inbound.md) · [العربية](../ar/voip-guide-inbound.md) · [Türkçe](../tr/voip-guide-inbound.md) · **Русский**
 
 <div>
 

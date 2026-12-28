@@ -1,6 +1,6 @@
 # Number bank (targeted sending)
 
-[← All categories](README.md) · [فارسی](../fa/numberbank.md) · **English** · [العربية](../ar/numberbank.md) · [Türkçe](../tr/numberbank.md) · [Русский](../ru/numberbank.md)
+[← All categories](README.md) · [پارسی](../fa/numberbank.md) · **English** · [العربية](../ar/numberbank.md) · [Türkçe](../tr/numberbank.md) · [Русский](../ru/numberbank.md)
 
 <div>
 

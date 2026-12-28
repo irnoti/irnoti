@@ -1,6 +1,6 @@
 # IRNoti documentation
 
-[فارسی](../fa/README.md) · **English** · [العربية](../ar/README.md) · [Türkçe](../tr/README.md) · [Русский](../ru/README.md)
+[پارسی](../fa/README.md) · **English** · [العربية](../ar/README.md) · [Türkçe](../tr/README.md) · [Русский](../ru/README.md)
 
 <div>
 

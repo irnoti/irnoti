@@ -5524,7 +5524,7 @@ Pass the `code` value in the `voice` field of `POST /voip/otp`; without it, the 
 [
   {
     "code": "fa-female",
-    "nameFa": "فارسی - خانم",
+    "nameFa": "پارسی - خانم",
     "description": null,
     "isDefault": true
   }
@@ -13609,7 +13609,7 @@ Use any OpenAI-compatible SDK just by changing `base_url` to `https://api.irnoti
   "messages": [
     {
       "role": "system",
-      "content": "به فارسی کوتاه پاسخ بده."
+      "content": "به پارسی کوتاه پاسخ بده."
     },
     {
       "role": "user",

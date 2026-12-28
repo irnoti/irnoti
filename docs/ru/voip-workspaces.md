@@ -1,6 +1,6 @@
 # VoIP: проекты (четыре режима), транки и серверы
 
-[← Все категории](README.md) · [فارسی](../fa/voip-workspaces.md) · [English](../en/voip-workspaces.md) · [العربية](../ar/voip-workspaces.md) · [Türkçe](../tr/voip-workspaces.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/voip-workspaces.md) · [English](../en/voip-workspaces.md) · [العربية](../ar/voip-workspaces.md) · [Türkçe](../tr/voip-workspaces.md) · **Русский**
 
 <div>
 

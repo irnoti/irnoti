@@ -1,6 +1,6 @@
 # Metinden konuşmaya (TTS)
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/tts.md) · [English](../en/tts.md) · [العربية](../ar/tts.md) · **Türkçe** · [Русский](../ru/tts.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/tts.md) · [English](../en/tts.md) · [العربية](../ar/tts.md) · **Türkçe** · [Русский](../ru/tts.md)
 
 <div>
 

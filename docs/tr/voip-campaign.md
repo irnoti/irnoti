@@ -1,6 +1,6 @@
 # VoIP: arama kampanyası ve sesli doğrulama
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/voip-campaign.md) · [English](../en/voip-campaign.md) · [العربية](../ar/voip-campaign.md) · **Türkçe** · [Русский](../ru/voip-campaign.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/voip-campaign.md) · [English](../en/voip-campaign.md) · [العربية](../ar/voip-campaign.md) · **Türkçe** · [Русский](../ru/voip-campaign.md)
 
 <div>
 
@@ -604,7 +604,7 @@ Sesli OTP için hazır seslerin listesi.
 [
   {
     "code": "fa-female",
-    "nameFa": "فارسی - خانم",
+    "nameFa": "پارسی - خانم",
     "description": null,
     "isDefault": true
   }

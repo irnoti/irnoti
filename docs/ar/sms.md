@@ -1,6 +1,6 @@
 # الرسائل القصيرة (SMS)
 
-[← جميع الفئات](README.md) · [فارسی](../fa/sms.md) · [English](../en/sms.md) · **العربية** · [Türkçe](../tr/sms.md) · [Русский](../ru/sms.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/sms.md) · [English](../en/sms.md) · **العربية** · [Türkçe](../tr/sms.md) · [Русский](../ru/sms.md)
 
 <div dir="rtl">
 

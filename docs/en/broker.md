@@ -1,6 +1,6 @@
 # Event broker
 
-[← All categories](README.md) · [فارسی](../fa/broker.md) · **English** · [العربية](../ar/broker.md) · [Türkçe](../tr/broker.md) · [Русский](../ru/broker.md)
+[← All categories](README.md) · [پارسی](../fa/broker.md) · **English** · [العربية](../ar/broker.md) · [Türkçe](../tr/broker.md) · [Русский](../ru/broker.md)
 
 <div>
 

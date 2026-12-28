@@ -1,6 +1,6 @@
 # VoIP tutorial: Inbound calls
 
-[← All categories](README.md) · [فارسی](../fa/voip-guide-inbound.md) · **English** · [العربية](../ar/voip-guide-inbound.md) · [Türkçe](../tr/voip-guide-inbound.md) · [Русский](../ru/voip-guide-inbound.md)
+[← All categories](README.md) · [پارسی](../fa/voip-guide-inbound.md) · **English** · [العربية](../ar/voip-guide-inbound.md) · [Türkçe](../tr/voip-guide-inbound.md) · [Русский](../ru/voip-guide-inbound.md)
 
 <div>
 

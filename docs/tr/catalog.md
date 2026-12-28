@@ -1,6 +1,6 @@
 # Hizmet ve özelliklerin tam listesi
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/catalog.md) · [English](../en/catalog.md) · [العربية](../ar/catalog.md) · **Türkçe** · [Русский](../ru/catalog.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/catalog.md) · [English](../en/catalog.md) · [العربية](../ar/catalog.md) · **Türkçe** · [Русский](../ru/catalog.md)
 
 <div>
 

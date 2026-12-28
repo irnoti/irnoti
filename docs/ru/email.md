@@ -1,6 +1,6 @@
 # Электронная почта
 
-[← Все категории](README.md) · [فارسی](../fa/email.md) · [English](../en/email.md) · [العربية](../ar/email.md) · [Türkçe](../tr/email.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/email.md) · [English](../en/email.md) · [العربية](../ar/email.md) · [Türkçe](../tr/email.md) · **Русский**
 
 <div>
 

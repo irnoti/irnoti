@@ -1,6 +1,6 @@
 # دليل VoIP: البريد الصوتي والتسجيل
 
-[← جميع الفئات](README.md) · [فارسی](../fa/voip-guide-recordings.md) · [English](../en/voip-guide-recordings.md) · **العربية** · [Türkçe](../tr/voip-guide-recordings.md) · [Русский](../ru/voip-guide-recordings.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/voip-guide-recordings.md) · [English](../en/voip-guide-recordings.md) · **العربية** · [Türkçe](../tr/voip-guide-recordings.md) · [Русский](../ru/voip-guide-recordings.md)
 
 <div dir="rtl">
 

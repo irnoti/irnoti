@@ -1,6 +1,6 @@
 # Обучение VoIP: софтфон на вашей АТС (PJSIP / WebRTC)
 
-[← Все категории](README.md) · [فارسی](../fa/voip-guide-webphone-pbx.md) · [English](../en/voip-guide-webphone-pbx.md) · [العربية](../ar/voip-guide-webphone-pbx.md) · [Türkçe](../tr/voip-guide-webphone-pbx.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/voip-guide-webphone-pbx.md) · [English](../en/voip-guide-webphone-pbx.md) · [العربية](../ar/voip-guide-webphone-pbx.md) · [Türkçe](../tr/voip-guide-webphone-pbx.md) · **Русский**
 
 <div>
 

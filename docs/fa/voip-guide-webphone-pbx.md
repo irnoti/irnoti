@@ -1,6 +1,6 @@
 # آموزش VoIP: سافت‌فون روی سانترال خودتان (PJSIP / WebRTC)
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/voip-guide-webphone-pbx.md) · [العربية](../ar/voip-guide-webphone-pbx.md) · [Türkçe](../tr/voip-guide-webphone-pbx.md) · [Русский](../ru/voip-guide-webphone-pbx.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/voip-guide-webphone-pbx.md) · [العربية](../ar/voip-guide-webphone-pbx.md) · [Türkçe](../tr/voip-guide-webphone-pbx.md) · [Русский](../ru/voip-guide-webphone-pbx.md)
 
 <div dir="rtl">
 

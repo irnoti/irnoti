@@ -1,6 +1,6 @@
 # حساب و اعتبار
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/account.md) · [العربية](../ar/account.md) · [Türkçe](../tr/account.md) · [Русский](../ru/account.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/account.md) · [العربية](../ar/account.md) · [Türkçe](../tr/account.md) · [Русский](../ru/account.md)
 
 <div dir="rtl">
 

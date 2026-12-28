@@ -1,6 +1,6 @@
 # Конструктор ботов (Telegram и Bale)
 
-[← Все категории](README.md) · [فارسی](../fa/bot.md) · [English](../en/bot.md) · [العربية](../ar/bot.md) · [Türkçe](../tr/bot.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/bot.md) · [English](../en/bot.md) · [العربية](../ar/bot.md) · [Türkçe](../tr/bot.md) · **Русский**
 
 <div>
 

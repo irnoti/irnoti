@@ -1,6 +1,6 @@
 # VoIP tutorial: Voicemail and recording
 
-[← All categories](README.md) · [فارسی](../fa/voip-guide-recordings.md) · **English** · [العربية](../ar/voip-guide-recordings.md) · [Türkçe](../tr/voip-guide-recordings.md) · [Русский](../ru/voip-guide-recordings.md)
+[← All categories](README.md) · [پارسی](../fa/voip-guide-recordings.md) · **English** · [العربية](../ar/voip-guide-recordings.md) · [Türkçe](../tr/voip-guide-recordings.md) · [Русский](../ru/voip-guide-recordings.md)
 
 <div>
 

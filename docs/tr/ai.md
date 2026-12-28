@@ -1,6 +1,6 @@
 # Yapay zekâ (OpenAI uyumlu)
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/ai.md) · [English](../en/ai.md) · [العربية](../ar/ai.md) · **Türkçe** · [Русский](../ru/ai.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/ai.md) · [English](../en/ai.md) · [العربية](../ar/ai.md) · **Türkçe** · [Русский](../ru/ai.md)
 
 <div>
 
@@ -159,7 +159,7 @@ OpenAI uyumlu herhangi bir SDK'yı yalnızca `base_url` değerini `https://api.i
   "messages": [
     {
       "role": "system",
-      "content": "به فارسی کوتاه پاسخ بده."
+      "content": "به پارسی کوتاه پاسخ بده."
     },
     {
       "role": "user",

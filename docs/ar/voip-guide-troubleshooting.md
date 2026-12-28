@@ -1,6 +1,6 @@
 # دليل VoIP: استكشاف أخطاء المكالمات وإصلاحها
 
-[← جميع الفئات](README.md) · [فارسی](../fa/voip-guide-troubleshooting.md) · [English](../en/voip-guide-troubleshooting.md) · **العربية** · [Türkçe](../tr/voip-guide-troubleshooting.md) · [Русский](../ru/voip-guide-troubleshooting.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/voip-guide-troubleshooting.md) · [English](../en/voip-guide-troubleshooting.md) · **العربية** · [Türkçe](../tr/voip-guide-troubleshooting.md) · [Русский](../ru/voip-guide-troubleshooting.md)
 
 <div dir="rtl">
 

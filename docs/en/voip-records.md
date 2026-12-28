@@ -1,6 +1,6 @@
 # VoIP: call recording and voice messages
 
-[← All categories](README.md) · [فارسی](../fa/voip-records.md) · **English** · [العربية](../ar/voip-records.md) · [Türkçe](../tr/voip-records.md) · [Русский](../ru/voip-records.md)
+[← All categories](README.md) · [پارسی](../fa/voip-records.md) · **English** · [العربية](../ar/voip-records.md) · [Türkçe](../tr/voip-records.md) · [Русский](../ru/voip-records.md)
 
 <div>
 

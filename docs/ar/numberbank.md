@@ -1,6 +1,6 @@
 # بنك الأرقام (الإرسال الموجَّه)
 
-[← جميع الفئات](README.md) · [فارسی](../fa/numberbank.md) · [English](../en/numberbank.md) · **العربية** · [Türkçe](../tr/numberbank.md) · [Русский](../ru/numberbank.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/numberbank.md) · [English](../en/numberbank.md) · **العربية** · [Türkçe](../tr/numberbank.md) · [Русский](../ru/numberbank.md)
 
 <div dir="rtl">
 

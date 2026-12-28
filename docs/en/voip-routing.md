@@ -1,6 +1,6 @@
 # VoIP: inbound route, ring group, IVR, time condition and extension
 
-[← All categories](README.md) · [فارسی](../fa/voip-routing.md) · **English** · [العربية](../ar/voip-routing.md) · [Türkçe](../tr/voip-routing.md) · [Русский](../ru/voip-routing.md)
+[← All categories](README.md) · [پارسی](../fa/voip-routing.md) · **English** · [العربية](../ar/voip-routing.md) · [Türkçe](../tr/voip-routing.md) · [Русский](../ru/voip-routing.md)
 
 <div>
 

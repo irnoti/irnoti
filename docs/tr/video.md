@@ -1,6 +1,6 @@
 # Yapay zekâ ile video oluşturma
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/video.md) · [English](../en/video.md) · [العربية](../ar/video.md) · **Türkçe** · [Русский](../ru/video.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/video.md) · [English](../en/video.md) · [العربية](../ar/video.md) · **Türkçe** · [Русский](../ru/video.md)
 
 <div>
 

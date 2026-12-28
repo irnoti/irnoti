@@ -1,6 +1,6 @@
 # التحقق من الهوية ورمز المرة الواحدة
 
-[← جميع الفئات](README.md) · [فارسی](../fa/verify.md) · [English](../en/verify.md) · **العربية** · [Türkçe](../tr/verify.md) · [Русский](../ru/verify.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/verify.md) · [English](../en/verify.md) · **العربية** · [Türkçe](../tr/verify.md) · [Русский](../ru/verify.md)
 
 <div dir="rtl">
 

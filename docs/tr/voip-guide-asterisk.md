@@ -1,6 +1,6 @@
 # VoIP eğitimi: Kendi Asterisk santraliniz
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/voip-guide-asterisk.md) · [English](../en/voip-guide-asterisk.md) · [العربية](../ar/voip-guide-asterisk.md) · **Türkçe** · [Русский](../ru/voip-guide-asterisk.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/voip-guide-asterisk.md) · [English](../en/voip-guide-asterisk.md) · [العربية](../ar/voip-guide-asterisk.md) · **Türkçe** · [Русский](../ru/voip-guide-asterisk.md)
 
 <div>
 

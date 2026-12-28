@@ -1,6 +1,6 @@
 # هوش مصنوعی (سازگار با OpenAI)
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/ai.md) · [العربية](../ar/ai.md) · [Türkçe](../tr/ai.md) · [Русский](../ru/ai.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/ai.md) · [العربية](../ar/ai.md) · [Türkçe](../tr/ai.md) · [Русский](../ru/ai.md)
 
 <div dir="rtl">
 
@@ -159,7 +159,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
   "messages": [
     {
       "role": "system",
-      "content": "به فارسی کوتاه پاسخ بده."
+      "content": "به پارسی کوتاه پاسخ بده."
     },
     {
       "role": "user",

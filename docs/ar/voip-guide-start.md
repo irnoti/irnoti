@@ -1,6 +1,6 @@
 # دليل VoIP: البداية
 
-[← جميع الفئات](README.md) · [فارسی](../fa/voip-guide-start.md) · [English](../en/voip-guide-start.md) · **العربية** · [Türkçe](../tr/voip-guide-start.md) · [Русский](../ru/voip-guide-start.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/voip-guide-start.md) · [English](../en/voip-guide-start.md) · **العربية** · [Türkçe](../tr/voip-guide-start.md) · [Русский](../ru/voip-guide-start.md)
 
 <div dir="rtl">
 

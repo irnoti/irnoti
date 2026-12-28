@@ -1,6 +1,6 @@
 # Hesap ve bakiye
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/account.md) · [English](../en/account.md) · [العربية](../ar/account.md) · **Türkçe** · [Русский](../ru/account.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/account.md) · [English](../en/account.md) · [العربية](../ar/account.md) · **Türkçe** · [Русский](../ru/account.md)
 
 <div>
 

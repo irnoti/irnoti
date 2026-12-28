@@ -1,6 +1,6 @@
 # VoIP tutorial: Live control and softphone
 
-[← All categories](README.md) · [فارسی](../fa/voip-guide-live.md) · **English** · [العربية](../ar/voip-guide-live.md) · [Türkçe](../tr/voip-guide-live.md) · [Русский](../ru/voip-guide-live.md)
+[← All categories](README.md) · [پارسی](../fa/voip-guide-live.md) · **English** · [العربية](../ar/voip-guide-live.md) · [Türkçe](../tr/voip-guide-live.md) · [Русский](../ru/voip-guide-live.md)
 
 <div>
 

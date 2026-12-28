@@ -2,7 +2,7 @@
 
 <a href="https://irnoti.com"><img src="assets/hero-ru.png" alt="IRNoti: один API для SMS, OTP, звонков, почты, push, ботов и ИИ" width="100%"></a>
 
-<a href="README.md">English</a> · <a href="README.fa.md">فارسی</a> · <a href="README.ar.md">العربية</a> · <a href="README.tr.md">Türkçe</a> · <b>Русский</b>
+<a href="README.md">English</a> · <a href="README.fa.md">پارسی</a> · <a href="README.ar.md">العربية</a> · <a href="README.tr.md">Türkçe</a> · <b>Русский</b>
 
 </div>
 

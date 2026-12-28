@@ -1,6 +1,6 @@
 # Identity verification and one-time codes
 
-[← All categories](README.md) · [فارسی](../fa/verify.md) · **English** · [العربية](../ar/verify.md) · [Türkçe](../tr/verify.md) · [Русский](../ru/verify.md)
+[← All categories](README.md) · [پارسی](../fa/verify.md) · **English** · [العربية](../ar/verify.md) · [Türkçe](../tr/verify.md) · [Русский](../ru/verify.md)
 
 <div>
 

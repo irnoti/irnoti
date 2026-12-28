@@ -1,6 +1,6 @@
 # VoIP eğitimi: Kendi santralinizde softphone (PJSIP / WebRTC)
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/voip-guide-webphone-pbx.md) · [English](../en/voip-guide-webphone-pbx.md) · [العربية](../ar/voip-guide-webphone-pbx.md) · **Türkçe** · [Русский](../ru/voip-guide-webphone-pbx.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/voip-guide-webphone-pbx.md) · [English](../en/voip-guide-webphone-pbx.md) · [العربية](../ar/voip-guide-webphone-pbx.md) · **Türkçe** · [Русский](../ru/voip-guide-webphone-pbx.md)
 
 <div>
 

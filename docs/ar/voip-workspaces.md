@@ -1,6 +1,6 @@
 # VoIP: المشاريع (أربعة أوضاع) والـ trunk والخادم
 
-[← جميع الفئات](README.md) · [فارسی](../fa/voip-workspaces.md) · [English](../en/voip-workspaces.md) · **العربية** · [Türkçe](../tr/voip-workspaces.md) · [Русский](../ru/voip-workspaces.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/voip-workspaces.md) · [English](../en/voip-workspaces.md) · **العربية** · [Türkçe](../tr/voip-workspaces.md) · [Русский](../ru/voip-workspaces.md)
 
 <div dir="rtl">
 

@@ -1,6 +1,6 @@
 # VoIP: لوحة تصميم مسار المكالمة
 
-[← جميع الفئات](README.md) · [فارسی](../fa/voip-flow.md) · [English](../en/voip-flow.md) · **العربية** · [Türkçe](../tr/voip-flow.md) · [Русский](../ru/voip-flow.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/voip-flow.md) · [English](../en/voip-flow.md) · **العربية** · [Türkçe](../tr/voip-flow.md) · [Русский](../ru/voip-flow.md)
 
 <div dir="rtl">
 

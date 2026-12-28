@@ -1,6 +1,6 @@
 # آموزش VoIP: گزارش و یکپارچگی
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/voip-guide-reports.md) · [العربية](../ar/voip-guide-reports.md) · [Türkçe](../tr/voip-guide-reports.md) · [Русский](../ru/voip-guide-reports.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/voip-guide-reports.md) · [العربية](../ar/voip-guide-reports.md) · [Türkçe](../tr/voip-guide-reports.md) · [Русский](../ru/voip-guide-reports.md)
 
 <div dir="rtl">
 

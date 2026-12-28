@@ -5523,7 +5523,7 @@ Sesli OTP için hazır seslerin listesi.
 [
   {
     "code": "fa-female",
-    "nameFa": "فارسی - خانم",
+    "nameFa": "پارسی - خانم",
     "description": null,
     "isDefault": true
   }
@@ -13608,7 +13608,7 @@ OpenAI uyumlu herhangi bir SDK'yı yalnızca `base_url` değerini `https://api.i
   "messages": [
     {
       "role": "system",
-      "content": "به فارسی کوتاه پاسخ بده."
+      "content": "به پارسی کوتاه پاسخ بده."
     },
     {
       "role": "user",

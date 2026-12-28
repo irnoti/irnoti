@@ -1,6 +1,6 @@
 # VoIP tutorial: Complete setup with Issabel / FreePBX (step by step)
 
-[← All categories](README.md) · [فارسی](../fa/voip-guide-issabel.md) · **English** · [العربية](../ar/voip-guide-issabel.md) · [Türkçe](../tr/voip-guide-issabel.md) · [Русский](../ru/voip-guide-issabel.md)
+[← All categories](README.md) · [پارسی](../fa/voip-guide-issabel.md) · **English** · [العربية](../ar/voip-guide-issabel.md) · [Türkçe](../tr/voip-guide-issabel.md) · [Русский](../ru/voip-guide-issabel.md)
 
 <div>
 

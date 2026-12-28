@@ -1,6 +1,6 @@
 # الذكاء الاصطناعي (متوافق مع OpenAI)
 
-[← جميع الفئات](README.md) · [فارسی](../fa/ai.md) · [English](../en/ai.md) · **العربية** · [Türkçe](../tr/ai.md) · [Русский](../ru/ai.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/ai.md) · [English](../en/ai.md) · **العربية** · [Türkçe](../tr/ai.md) · [Русский](../ru/ai.md)
 
 <div dir="rtl">
 
@@ -159,7 +159,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
   "messages": [
     {
       "role": "system",
-      "content": "به فارسی کوتاه پاسخ بده."
+      "content": "به پارسی کوتاه پاسخ بده."
     },
     {
       "role": "user",

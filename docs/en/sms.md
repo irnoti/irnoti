@@ -1,6 +1,6 @@
 # SMS
 
-[← All categories](README.md) · [فارسی](../fa/sms.md) · **English** · [العربية](../ar/sms.md) · [Türkçe](../tr/sms.md) · [Русский](../ru/sms.md)
+[← All categories](README.md) · [پارسی](../fa/sms.md) · **English** · [العربية](../ar/sms.md) · [Türkçe](../tr/sms.md) · [Русский](../ru/sms.md)
 
 <div>
 

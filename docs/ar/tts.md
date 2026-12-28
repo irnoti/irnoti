@@ -1,6 +1,6 @@
 # تحويل النص إلى كلام (TTS)
 
-[← جميع الفئات](README.md) · [فارسی](../fa/tts.md) · [English](../en/tts.md) · **العربية** · [Türkçe](../tr/tts.md) · [Русский](../ru/tts.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/tts.md) · [English](../en/tts.md) · **العربية** · [Türkçe](../tr/tts.md) · [Русский](../ru/tts.md)
 
 <div dir="rtl">
 

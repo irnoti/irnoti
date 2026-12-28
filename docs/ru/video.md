@@ -1,6 +1,6 @@
 # Создание видео с помощью ИИ
 
-[← Все категории](README.md) · [فارسی](../fa/video.md) · [English](../en/video.md) · [العربية](../ar/video.md) · [Türkçe](../tr/video.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/video.md) · [English](../en/video.md) · [العربية](../ar/video.md) · [Türkçe](../tr/video.md) · **Русский**
 
 <div>
 

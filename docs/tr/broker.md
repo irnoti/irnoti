@@ -1,6 +1,6 @@
 # Olay aracısı (broker)
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/broker.md) · [English](../en/broker.md) · [العربية](../ar/broker.md) · **Türkçe** · [Русский](../ru/broker.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/broker.md) · [English](../en/broker.md) · [العربية](../ar/broker.md) · **Türkçe** · [Русский](../ru/broker.md)
 
 <div>
 

@@ -2,7 +2,7 @@
 
 <a href="https://irnoti.com"><img src="assets/hero-ar.png" alt="IRNoti: واجهة API واحدة للرسائل ورموز التحقق والمكالمات والبريد والإشعارات والروبوتات والذكاء الاصطناعي" width="100%"></a>
 
-<a href="README.md">English</a> · <a href="README.fa.md">فارسی</a> · <b>العربية</b> · <a href="README.tr.md">Türkçe</a> · <a href="README.ru.md">Русский</a>
+<a href="README.md">English</a> · <a href="README.fa.md">پارسی</a> · <b>العربية</b> · <a href="README.tr.md">Türkçe</a> · <a href="README.ru.md">Русский</a>
 
 </div>
 

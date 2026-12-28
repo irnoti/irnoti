@@ -1,6 +1,6 @@
 # Корпоративные SMS (проект)
 
-[← Все категории](README.md) · [فارسی](../fa/project-sms.md) · [English](../en/project-sms.md) · [العربية](../ar/project-sms.md) · [Türkçe](../tr/project-sms.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/project-sms.md) · [English](../en/project-sms.md) · [العربية](../ar/project-sms.md) · [Türkçe](../tr/project-sms.md) · **Русский**
 
 <div>
 

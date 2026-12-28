@@ -1,6 +1,6 @@
 # База номеров (целевая рассылка)
 
-[← Все категории](README.md) · [فارسی](../fa/numberbank.md) · [English](../en/numberbank.md) · [العربية](../ar/numberbank.md) · [Türkçe](../tr/numberbank.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/numberbank.md) · [English](../en/numberbank.md) · [العربية](../ar/numberbank.md) · [Türkçe](../tr/numberbank.md) · **Русский**
 
 <div>
 

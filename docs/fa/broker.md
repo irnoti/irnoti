@@ -1,6 +1,6 @@
 # بروکر رویداد
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/broker.md) · [العربية](../ar/broker.md) · [Türkçe](../tr/broker.md) · [Русский](../ru/broker.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/broker.md) · [العربية](../ar/broker.md) · [Türkçe](../tr/broker.md) · [Русский](../ru/broker.md)
 
 <div dir="rtl">
 

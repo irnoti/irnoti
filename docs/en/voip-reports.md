@@ -1,6 +1,6 @@
 # VoIP: reports and blocklist
 
-[← All categories](README.md) · [فارسی](../fa/voip-reports.md) · **English** · [العربية](../ar/voip-reports.md) · [Türkçe](../tr/voip-reports.md) · [Русский](../ru/voip-reports.md)
+[← All categories](README.md) · [پارسی](../fa/voip-reports.md) · **English** · [العربية](../ar/voip-reports.md) · [Türkçe](../tr/voip-reports.md) · [Русский](../ru/voip-reports.md)
 
 <div>
 

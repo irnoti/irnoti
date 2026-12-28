@@ -1,6 +1,6 @@
 # VoIP: المكالمات المباشرة والمؤتمرات
 
-[← جميع الفئات](README.md) · [فارسی](../fa/voip-live.md) · [English](../en/voip-live.md) · **العربية** · [Türkçe](../tr/voip-live.md) · [Русский](../ru/voip-live.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/voip-live.md) · [English](../en/voip-live.md) · **العربية** · [Türkçe](../tr/voip-live.md) · [Русский](../ru/voip-live.md)
 
 <div dir="rtl">
 

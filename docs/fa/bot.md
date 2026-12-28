@@ -1,6 +1,6 @@
 # ربات‌ساز (تلگرام و بله)
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/bot.md) · [العربية](../ar/bot.md) · [Türkçe](../tr/bot.md) · [Русский](../ru/bot.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/bot.md) · [العربية](../ar/bot.md) · [Türkçe](../tr/bot.md) · [Русский](../ru/bot.md)
 
 <div dir="rtl">
 

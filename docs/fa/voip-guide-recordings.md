@@ -1,6 +1,6 @@
 # آموزش VoIP: پیام‌گیر و ضبط
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/voip-guide-recordings.md) · [العربية](../ar/voip-guide-recordings.md) · [Türkçe](../tr/voip-guide-recordings.md) · [Русский](../ru/voip-guide-recordings.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/voip-guide-recordings.md) · [العربية](../ar/voip-guide-recordings.md) · [Türkçe](../tr/voip-guide-recordings.md) · [Русский](../ru/voip-guide-recordings.md)
 
 <div dir="rtl">
 

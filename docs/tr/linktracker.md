@@ -1,6 +1,6 @@
 # Bağlantı oluşturucu, tıklama takibi ve A/B testi
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/linktracker.md) · [English](../en/linktracker.md) · [العربية](../ar/linktracker.md) · **Türkçe** · [Русский](../ru/linktracker.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/linktracker.md) · [English](../en/linktracker.md) · [العربية](../ar/linktracker.md) · **Türkçe** · [Русский](../ru/linktracker.md)
 
 <div>
 

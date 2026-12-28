@@ -1,6 +1,6 @@
 # VoIP eğitimi: Gelen arama
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/voip-guide-inbound.md) · [English](../en/voip-guide-inbound.md) · [العربية](../ar/voip-guide-inbound.md) · **Türkçe** · [Русский](../ru/voip-guide-inbound.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/voip-guide-inbound.md) · [English](../en/voip-guide-inbound.md) · [العربية](../ar/voip-guide-inbound.md) · **Türkçe** · [Русский](../ru/voip-guide-inbound.md)
 
 <div>
 

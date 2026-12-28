@@ -1,6 +1,6 @@
 # VoIP tutorial: Softphone on your own PBX (PJSIP / WebRTC)
 
-[← All categories](README.md) · [فارسی](../fa/voip-guide-webphone-pbx.md) · **English** · [العربية](../ar/voip-guide-webphone-pbx.md) · [Türkçe](../tr/voip-guide-webphone-pbx.md) · [Русский](../ru/voip-guide-webphone-pbx.md)
+[← All categories](README.md) · [پارسی](../fa/voip-guide-webphone-pbx.md) · **English** · [العربية](../ar/voip-guide-webphone-pbx.md) · [Türkçe](../tr/voip-guide-webphone-pbx.md) · [Русский](../ru/voip-guide-webphone-pbx.md)
 
 <div>
 

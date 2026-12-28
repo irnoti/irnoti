@@ -1,6 +1,6 @@
 # Обучение VoIP: отчёты и интеграция
 
-[← Все категории](README.md) · [فارسی](../fa/voip-guide-reports.md) · [English](../en/voip-guide-reports.md) · [العربية](../ar/voip-guide-reports.md) · [Türkçe](../tr/voip-guide-reports.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/voip-guide-reports.md) · [English](../en/voip-guide-reports.md) · [العربية](../ar/voip-guide-reports.md) · [Türkçe](../tr/voip-guide-reports.md) · **Русский**
 
 <div>
 

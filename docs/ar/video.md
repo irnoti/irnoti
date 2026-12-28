@@ -1,6 +1,6 @@
 # إنشاء الفيديو بالذكاء الاصطناعي
 
-[← جميع الفئات](README.md) · [فارسی](../fa/video.md) · [English](../en/video.md) · **العربية** · [Türkçe](../tr/video.md) · [Русский](../ru/video.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/video.md) · [English](../en/video.md) · **العربية** · [Türkçe](../tr/video.md) · [Русский](../ru/video.md)
 
 <div dir="rtl">
 

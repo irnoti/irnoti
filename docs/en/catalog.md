@@ -1,6 +1,6 @@
 # Full list of services and features
 
-[← All categories](README.md) · [فارسی](../fa/catalog.md) · **English** · [العربية](../ar/catalog.md) · [Türkçe](../tr/catalog.md) · [Русский](../ru/catalog.md)
+[← All categories](README.md) · [پارسی](../fa/catalog.md) · **English** · [العربية](../ar/catalog.md) · [Türkçe](../tr/catalog.md) · [Русский](../ru/catalog.md)
 
 <div>
 

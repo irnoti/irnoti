@@ -1,6 +1,6 @@
 # دليل VoIP: التقارير والتكامل
 
-[← جميع الفئات](README.md) · [فارسی](../fa/voip-guide-reports.md) · [English](../en/voip-guide-reports.md) · **العربية** · [Türkçe](../tr/voip-guide-reports.md) · [Русский](../ru/voip-guide-reports.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/voip-guide-reports.md) · [English](../en/voip-guide-reports.md) · **العربية** · [Türkçe](../tr/voip-guide-reports.md) · [Русский](../ru/voip-guide-reports.md)
 
 <div dir="rtl">
 

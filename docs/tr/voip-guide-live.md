@@ -1,6 +1,6 @@
 # VoIP eğitimi: Canlı kontrol ve softphone
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/voip-guide-live.md) · [English](../en/voip-guide-live.md) · [العربية](../ar/voip-guide-live.md) · **Türkçe** · [Русский](../ru/voip-guide-live.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/voip-guide-live.md) · [English](../en/voip-guide-live.md) · [العربية](../ar/voip-guide-live.md) · **Türkçe** · [Русский](../ru/voip-guide-live.md)
 
 <div>
 

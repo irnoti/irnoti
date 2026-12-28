@@ -1,6 +1,6 @@
 # آموزش VoIP: کمپین و کد تأیید صوتی
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/voip-guide-campaigns.md) · [العربية](../ar/voip-guide-campaigns.md) · [Türkçe](../tr/voip-guide-campaigns.md) · [Русский](../ru/voip-guide-campaigns.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/voip-guide-campaigns.md) · [العربية](../ar/voip-guide-campaigns.md) · [Türkçe](../tr/voip-guide-campaigns.md) · [Русский](../ru/voip-guide-campaigns.md)
 
 <div dir="rtl">
 

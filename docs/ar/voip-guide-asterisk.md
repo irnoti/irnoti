@@ -1,6 +1,6 @@
 # دليل VoIP: مقسم Asterisk الخاص بك
 
-[← جميع الفئات](README.md) · [فارسی](../fa/voip-guide-asterisk.md) · [English](../en/voip-guide-asterisk.md) · **العربية** · [Türkçe](../tr/voip-guide-asterisk.md) · [Русский](../ru/voip-guide-asterisk.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/voip-guide-asterisk.md) · [English](../en/voip-guide-asterisk.md) · **العربية** · [Türkçe](../tr/voip-guide-asterisk.md) · [Русский](../ru/voip-guide-asterisk.md)
 
 <div dir="rtl">
 

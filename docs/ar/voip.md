@@ -1,6 +1,6 @@
 # المكالمات وVoIP
 
-[← جميع الفئات](README.md) · [فارسی](../fa/voip.md) · [English](../en/voip.md) · **العربية** · [Türkçe](../tr/voip.md) · [Русский](../ru/voip.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/voip.md) · [English](../en/voip.md) · **العربية** · [Türkçe](../tr/voip.md) · [Русский](../ru/voip.md)
 
 <div dir="rtl">
 

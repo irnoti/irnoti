@@ -1,6 +1,6 @@
 # VoIP: SIP hesapları (softphone)
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/voip-sip.md) · [English](../en/voip-sip.md) · [العربية](../ar/voip-sip.md) · **Türkçe** · [Русский](../ru/voip-sip.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/voip-sip.md) · [English](../en/voip-sip.md) · [العربية](../ar/voip-sip.md) · **Türkçe** · [Русский](../ru/voip-sip.md)
 
 <div>
 

@@ -1,6 +1,6 @@
 # Искусственный интеллект (совместимый с OpenAI)
 
-[← Все категории](README.md) · [فارسی](../fa/ai.md) · [English](../en/ai.md) · [العربية](../ar/ai.md) · [Türkçe](../tr/ai.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/ai.md) · [English](../en/ai.md) · [العربية](../ar/ai.md) · [Türkçe](../tr/ai.md) · **Русский**
 
 <div>
 
@@ -159,7 +159,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
   "messages": [
     {
       "role": "system",
-      "content": "به فارسی کوتاه پاسخ بده."
+      "content": "به پارسی کوتاه پاسخ بده."
     },
     {
       "role": "user",

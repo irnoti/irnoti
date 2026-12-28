@@ -1,6 +1,6 @@
 # Arama ve VoIP
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/voip.md) · [English](../en/voip.md) · [العربية](../ar/voip.md) · **Türkçe** · [Русский](../ru/voip.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/voip.md) · [English](../en/voip.md) · [العربية](../ar/voip.md) · **Türkçe** · [Русский](../ru/voip.md)
 
 <div>
 

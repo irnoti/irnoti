@@ -1,6 +1,6 @@
 # آموزش VoIP: تماس ورودی
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/voip-guide-inbound.md) · [العربية](../ar/voip-guide-inbound.md) · [Türkçe](../tr/voip-guide-inbound.md) · [Русский](../ru/voip-guide-inbound.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/voip-guide-inbound.md) · [العربية](../ar/voip-guide-inbound.md) · [Türkçe](../tr/voip-guide-inbound.md) · [Русский](../ru/voip-guide-inbound.md)
 
 <div dir="rtl">
 

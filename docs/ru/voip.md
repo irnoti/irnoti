@@ -1,6 +1,6 @@
 # Звонки и VoIP
 
-[← Все категории](README.md) · [فارسی](../fa/voip.md) · [English](../en/voip.md) · [العربية](../ar/voip.md) · [Türkçe](../tr/voip.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/voip.md) · [English](../en/voip.md) · [العربية](../ar/voip.md) · [Türkçe](../tr/voip.md) · **Русский**
 
 <div>
 

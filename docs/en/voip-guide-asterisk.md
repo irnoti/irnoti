@@ -1,6 +1,6 @@
 # VoIP tutorial: Your own Asterisk PBX
 
-[← All categories](README.md) · [فارسی](../fa/voip-guide-asterisk.md) · **English** · [العربية](../ar/voip-guide-asterisk.md) · [Türkçe](../tr/voip-guide-asterisk.md) · [Русский](../ru/voip-guide-asterisk.md)
+[← All categories](README.md) · [پارسی](../fa/voip-guide-asterisk.md) · **English** · [العربية](../ar/voip-guide-asterisk.md) · [Türkçe](../tr/voip-guide-asterisk.md) · [Русский](../ru/voip-guide-asterisk.md)
 
 <div>
 

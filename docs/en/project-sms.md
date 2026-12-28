@@ -1,6 +1,6 @@
 # Business SMS (project)
 
-[← All categories](README.md) · [فارسی](../fa/project-sms.md) · **English** · [العربية](../ar/project-sms.md) · [Türkçe](../tr/project-sms.md) · [Русский](../ru/project-sms.md)
+[← All categories](README.md) · [پارسی](../fa/project-sms.md) · **English** · [العربية](../ar/project-sms.md) · [Türkçe](../tr/project-sms.md) · [Русский](../ru/project-sms.md)
 
 <div>
 

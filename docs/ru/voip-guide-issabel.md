@@ -1,6 +1,6 @@
 # Обучение VoIP: полная настройка с Issabel / FreePBX (пошагово)
 
-[← Все категории](README.md) · [فارسی](../fa/voip-guide-issabel.md) · [English](../en/voip-guide-issabel.md) · [العربية](../ar/voip-guide-issabel.md) · [Türkçe](../tr/voip-guide-issabel.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/voip-guide-issabel.md) · [English](../en/voip-guide-issabel.md) · [العربية](../ar/voip-guide-issabel.md) · [Türkçe](../tr/voip-guide-issabel.md) · **Русский**
 
 <div>
 

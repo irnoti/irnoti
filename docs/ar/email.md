@@ -1,6 +1,6 @@
 # البريد الإلكتروني
 
-[← جميع الفئات](README.md) · [فارسی](../fa/email.md) · [English](../en/email.md) · **العربية** · [Türkçe](../tr/email.md) · [Русский](../ru/email.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/email.md) · [English](../en/email.md) · **العربية** · [Türkçe](../tr/email.md) · [Русский](../ru/email.md)
 
 <div dir="rtl">
 

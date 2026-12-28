@@ -1,6 +1,6 @@
 # Account and credit
 
-[← All categories](README.md) · [فارسی](../fa/account.md) · **English** · [العربية](../ar/account.md) · [Türkçe](../tr/account.md) · [Русский](../ru/account.md)
+[← All categories](README.md) · [پارسی](../fa/account.md) · **English** · [العربية](../ar/account.md) · [Türkçe](../tr/account.md) · [Русский](../ru/account.md)
 
 <div>
 

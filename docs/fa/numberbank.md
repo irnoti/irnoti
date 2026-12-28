@@ -1,6 +1,6 @@
 # بانک شماره (ارسال هدفمند)
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/numberbank.md) · [العربية](../ar/numberbank.md) · [Türkçe](../tr/numberbank.md) · [Русский](../ru/numberbank.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/numberbank.md) · [العربية](../ar/numberbank.md) · [Türkçe](../tr/numberbank.md) · [Русский](../ru/numberbank.md)
 
 <div dir="rtl">
 

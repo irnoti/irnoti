@@ -1,6 +1,6 @@
 # E-posta
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/email.md) · [English](../en/email.md) · [العربية](../ar/email.md) · **Türkçe** · [Русский](../ru/email.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/email.md) · [English](../en/email.md) · [العربية](../ar/email.md) · **Türkçe** · [Русский](../ru/email.md)
 
 <div>
 

@@ -1,6 +1,6 @@
 # دليل VoIP: المكالمات الواردة
 
-[← جميع الفئات](README.md) · [فارسی](../fa/voip-guide-inbound.md) · [English](../en/voip-guide-inbound.md) · **العربية** · [Türkçe](../tr/voip-guide-inbound.md) · [Русский](../ru/voip-guide-inbound.md)
+[← جميع الفئات](README.md) · [پارسی](../fa/voip-guide-inbound.md) · [English](../en/voip-guide-inbound.md) · **العربية** · [Türkçe](../tr/voip-guide-inbound.md) · [Русский](../ru/voip-guide-inbound.md)
 
 <div dir="rtl">
 

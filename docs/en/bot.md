@@ -1,6 +1,6 @@
 # Bot builder (Telegram and Bale)
 
-[← All categories](README.md) · [فارسی](../fa/bot.md) · **English** · [العربية](../ar/bot.md) · [Türkçe](../tr/bot.md) · [Русский](../ru/bot.md)
+[← All categories](README.md) · [پارسی](../fa/bot.md) · **English** · [العربية](../ar/bot.md) · [Türkçe](../tr/bot.md) · [Русский](../ru/bot.md)
 
 <div>
 

@@ -1,6 +1,6 @@
 # IRNoti documentation
 
-- [فارسی](fa/README.md) — مستندات IRNoti
+- [پارسی](fa/README.md) — مستندات IRNoti
 - [English](en/README.md) — IRNoti documentation
 - [العربية](ar/README.md) — مستندات IRNoti
 - [Türkçe](tr/README.md) — IRNoti belgeleri

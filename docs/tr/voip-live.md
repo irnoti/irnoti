@@ -1,6 +1,6 @@
 # VoIP: canlı arama ve konferans
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/voip-live.md) · [English](../en/voip-live.md) · [العربية](../ar/voip-live.md) · **Türkçe** · [Русский](../ru/voip-live.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/voip-live.md) · [English](../en/voip-live.md) · [العربية](../ar/voip-live.md) · **Türkçe** · [Русский](../ru/voip-live.md)
 
 <div>
 

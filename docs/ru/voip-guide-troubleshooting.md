@@ -1,6 +1,6 @@
 # Обучение VoIP: диагностика звонков
 
-[← Все категории](README.md) · [فارسی](../fa/voip-guide-troubleshooting.md) · [English](../en/voip-guide-troubleshooting.md) · [العربية](../ar/voip-guide-troubleshooting.md) · [Türkçe](../tr/voip-guide-troubleshooting.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/voip-guide-troubleshooting.md) · [English](../en/voip-guide-troubleshooting.md) · [العربية](../ar/voip-guide-troubleshooting.md) · [Türkçe](../tr/voip-guide-troubleshooting.md) · **Русский**
 
 <div>
 

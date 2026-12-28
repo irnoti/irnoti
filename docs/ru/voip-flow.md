@@ -1,6 +1,6 @@
 # VoIP: визуальный конструктор маршрута звонка
 
-[← Все категории](README.md) · [فارسی](../fa/voip-flow.md) · [English](../en/voip-flow.md) · [العربية](../ar/voip-flow.md) · [Türkçe](../tr/voip-flow.md) · **Русский**
+[← Все категории](README.md) · [پارسی](../fa/voip-flow.md) · [English](../en/voip-flow.md) · [العربية](../ar/voip-flow.md) · [Türkçe](../tr/voip-flow.md) · **Русский**
 
 <div>
 

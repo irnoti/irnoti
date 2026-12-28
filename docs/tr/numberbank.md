@@ -1,6 +1,6 @@
 # Numara bankası (hedefli gönderim)
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/numberbank.md) · [English](../en/numberbank.md) · [العربية](../ar/numberbank.md) · **Türkçe** · [Русский](../ru/numberbank.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/numberbank.md) · [English](../en/numberbank.md) · [العربية](../ar/numberbank.md) · **Türkçe** · [Русский](../ru/numberbank.md)
 
 <div>
 

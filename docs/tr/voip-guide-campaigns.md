@@ -1,6 +1,6 @@
 # VoIP eğitimi: Kampanya ve sesli doğrulama kodu
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/voip-guide-campaigns.md) · [English](../en/voip-guide-campaigns.md) · [العربية](../ar/voip-guide-campaigns.md) · **Türkçe** · [Русский](../ru/voip-guide-campaigns.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/voip-guide-campaigns.md) · [English](../en/voip-guide-campaigns.md) · [العربية](../ar/voip-guide-campaigns.md) · **Türkçe** · [Русский](../ru/voip-guide-campaigns.md)
 
 <div>
 

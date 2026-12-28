@@ -1,6 +1,6 @@
 # آموزش VoIP: عیب‌یابی تماس
 
-[← همهٔ دسته‌ها](README.md) · **فارسی** · [English](../en/voip-guide-troubleshooting.md) · [العربية](../ar/voip-guide-troubleshooting.md) · [Türkçe](../tr/voip-guide-troubleshooting.md) · [Русский](../ru/voip-guide-troubleshooting.md)
+[← همهٔ دسته‌ها](README.md) · **پارسی** · [English](../en/voip-guide-troubleshooting.md) · [العربية](../ar/voip-guide-troubleshooting.md) · [Türkçe](../tr/voip-guide-troubleshooting.md) · [Русский](../ru/voip-guide-troubleshooting.md)
 
 <div dir="rtl">
 

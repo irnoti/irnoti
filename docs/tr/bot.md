@@ -1,6 +1,6 @@
 # Bot oluşturucu (Telegram ve Bale)
 
-[← Tüm kategoriler](README.md) · [فارسی](../fa/bot.md) · [English](../en/bot.md) · [العربية](../ar/bot.md) · **Türkçe** · [Русский](../ru/bot.md)
+[← Tüm kategoriler](README.md) · [پارسی](../fa/bot.md) · [English](../en/bot.md) · [العربية](../ar/bot.md) · **Türkçe** · [Русский](../ru/bot.md)
 
 <div>
 

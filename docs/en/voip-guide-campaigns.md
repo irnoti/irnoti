@@ -1,6 +1,6 @@
 # VoIP tutorial: Campaigns and voice verification codes
 
-[← All categories](README.md) · [فارسی](../fa/voip-guide-campaigns.md) · **English** · [العربية](../ar/voip-guide-campaigns.md) · [Türkçe](../tr/voip-guide-campaigns.md) · [Русский](../ru/voip-guide-campaigns.md)
+[← All categories](README.md) · [پارسی](../fa/voip-guide-campaigns.md) · **English** · [العربية](../ar/voip-guide-campaigns.md) · [Türkçe](../tr/voip-guide-campaigns.md) · [Русский](../ru/voip-guide-campaigns.md)
 
 <div>
 
