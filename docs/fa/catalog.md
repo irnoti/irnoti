@@ -66,3 +66,60 @@
 
 </div>
 </details>
+
+
+<a id="site-uptime-monitoring"></a>
+<details>
+<summary>📘 <b>مانیتورینگ قطعی سایت</b></summary>
+
+<div dir="rtl">
+
+مسیر: استودیو ایجنت → مانیتورینگ قطعی، برای سایت با مالکیت تأییدشده.
+
+انواع پایش: سایت، عبارت، API، پورت، کار زمان‌بندی‌شده (Cron).
+
+| پلن | تعداد پایش | کوتاه‌ترین بازه | تاریخچه | هشدار ایمیل | پیامک در ماه |
+|---|---|---|---|---|---|
+| مالک رایگان | ۱ (صفحه اصلی) | ۳۰ دقیقه | ۷ روز | دارد | — |
+| پلن حرفه‌ای رتبه | ۱۰ | ۵ دقیقه | ۹۰ روز | دارد | ۳۰ |
+| VIP | ۵۰ | ۱ دقیقه | ۳۶۵ روز | دارد | ۱۵۰ |
+
+کانال‌های حرفه‌ای و VIP: ایمیل، تلگرام، بله، پیامک، وب‌هوک امضاشده؛ و صفحه وضعیت عمومی `/rank/status/<نشانی>`.
+
+مدیر می‌تواند این عددها را تغییر دهد.
+
+</div>
+</details>
+
+
+<a id="services-compare"></a>
+<details>
+<summary>📘 <b>معرفی همه خدمات و مقایسه با نمونه‌های خارجی</b></summary>
+
+<div dir="rtl">
+
+صفحه معرفی همه خدمات و مقایسه با نمونه‌های خارجی: [irnoti.com/compare](https://irnoti.com/compare)
+
+برای هر محصول: `/compare/<نام>`، مثلاً [/compare/gtmetrix](https://irnoti.com/compare/gtmetrix) و [/compare/uptimerobot](https://irnoti.com/compare/uptimerobot).
+
+</div>
+</details>
+
+
+<a id="ssl-check"></a>
+<details>
+<summary>📘 <b>آزمون رایگان SSL/TLS</b></summary>
+
+<div dir="rtl">
+
+نشانی: [irnoti.com/tools/ssl-check](https://irnoti.com/tools/ssl-check)
+
+- نسخه‌های TLS 1.0 تا 1.3
+- رمزنگاری‌های پذیرفته‌شده TLS 1.2
+- گواهی و HSTS
+- نمره A+ تا F با راه‌حل
+
+آسیب‌پذیری‌های خاص TLS و شبیه‌سازی مرورگرها را ندارد.
+
+</div>
+</details>
