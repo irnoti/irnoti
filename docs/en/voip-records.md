@@ -200,7 +200,7 @@ The cost is deducted from AI credit. Limit: 20 per minute.
 ```json
 {
   "id": "33",
-  "transcript": "سلام، لطفاً با من تماس بگیرید."
+  "transcript": "درود، با من تماس بگیرید."
 }
 ```
 

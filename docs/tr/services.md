@@ -338,7 +338,7 @@ Gövde alanları ürüne bağlıdır: `regional` (`province`, `city?`, `count`, 
   "recipients": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 

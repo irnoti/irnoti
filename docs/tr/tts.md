@@ -99,7 +99,7 @@ Farsça metni santrale hazır tek kanallı ses dosyasına dönüştürür ve **d
 
 ```json
 {
-  "text": "سلام، به شرکت ما خوش آمدید",
+  "text": "درود، به شرکت ما خوش آمدید",
   "voice": "char_teacher_lady",
   "format": "wav8k"
 }

@@ -360,7 +360,7 @@ curl "https://api.irnoti.com/v1/email/otp/wait?mailboxId=12&timeout=30&sender=gi
     "customer@gmail.com"
   ],
   "subject": "سفارش شما ثبت شد",
-  "html": "<p>سلام! سفارش <b>۱۰۴۲</b> ثبت شد.</p>",
+  "html": "<p>درود! سفارش <b>۱۰۴۲</b> ثبت شد.</p>",
   "tags": [
     "order"
   ]
@@ -1149,7 +1149,7 @@ curl "https://api.irnoti.com/v1/email/otp/wait?mailboxId=12&timeout=30&sender=gi
 {
   "name": "welcome",
   "subject": "خوش آمدید {{name}}",
-  "html": "<p>سلام {{name}}!</p>"
+  "html": "<p>درود {{name}}!</p>"
 }
 ```
 
@@ -1550,7 +1550,7 @@ curl "https://api.irnoti.com/v1/email/otp/wait?mailboxId=12&timeout=30&sender=gi
   "to": [
     "ali@example.net"
   ],
-  "subject": "سلام",
+  "subject": "درود",
   "text": "متن نامه"
 }
 ```
@@ -1665,7 +1665,7 @@ curl "https://api.irnoti.com/v1/email/otp/wait?mailboxId=12&timeout=30&sender=gi
     "customer@gmail.com"
   ],
   "subject": "پیشنهاد همکاری",
-  "html": "<p>سلام</p>"
+  "html": "<p>درود</p>"
 }
 ```
 
@@ -3274,7 +3274,7 @@ curl "https://api.irnoti.com/v1/email/otp/wait?mailboxId=12&timeout=30&sender=gi
     "id": "8",
     "name": "welcome",
     "subject": "خوش آمدید {{name}}",
-    "html": "<p>سلام {{name}}</p>",
+    "html": "<p>درود {{name}}</p>",
     "text": null
   }
 ]

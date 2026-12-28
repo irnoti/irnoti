@@ -37,7 +37,7 @@
 ```
 curl -X POST https://api.irnoti.com/api/v1/voip/campaigns \
   -H "Authorization: Bearer $API_KEY" -H "Content-Type: application/json" \
-  -d '{"name":"یادآوری قسط","kind":"broadcast","script":{"message":{"text":"سلام، قسط شما سررسید شده است."}},"numbers":["09121234567"]}'
+  -d '{"name":"یادآوری قسط","kind":"broadcast","script":{"message":{"text":"درود، قسط شما سررسید شده است."}},"numbers":["09121234567"]}'
 ```
 
 </div>

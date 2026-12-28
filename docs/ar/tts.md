@@ -99,7 +99,7 @@ POST /channels/{id}/play?media=sound:https://tts.irnoti.com/say?key=KEY%26text=%
 
 ```json
 {
-  "text": "سلام، به شرکت ما خوش آمدید",
+  "text": "درود، به شرکت ما خوش آمدید",
   "voice": "char_teacher_lady",
   "format": "wav8k"
 }

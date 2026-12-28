@@ -163,7 +163,7 @@ OpenAI uyumlu herhangi bir SDK'yı yalnızca `base_url` değerini `https://api.i
     },
     {
       "role": "user",
-      "content": "سلام!"
+      "content": "درود!"
     }
   ],
   "max_tokens": 200
@@ -183,7 +183,7 @@ OpenAI uyumlu herhangi bir SDK'yı yalnızca `base_url` değerini `https://api.i
       "index": 0,
       "message": {
         "role": "assistant",
-        "content": "سلام! چطور کمکتان کنم؟"
+        "content": "درود! چطور کمکتان کنم؟"
       },
       "finish_reason": "stop"
     }
@@ -307,7 +307,7 @@ Metni vektöre dönüştürme, OpenAI uyumlu.
 ```json
 {
   "input": [
-    "سلام دنیا"
+    "درود دنیا"
   ]
 }
 ```
@@ -444,7 +444,7 @@ Ses dosyasının yazıya dökülmesi, OpenAI uyumlu.
 
 ```json
 {
-  "text": "سلام، این یک آزمایش است.",
+  "text": "درود، این یک آزمایش است.",
   "language": "fa",
   "duration": 4.2,
   "irnoti": {

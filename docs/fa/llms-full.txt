@@ -176,7 +176,7 @@ Base URL: https://api.irnoti.com/v1 · Auth: `Authorization: Bearer <API_KEY>`
   "to": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 
@@ -307,7 +307,7 @@ Base URL: https://api.irnoti.com/v1 · Auth: `Authorization: Bearer <API_KEY>`
     "id": "5521",
     "kind": "normal",
     "to": "09121234567",
-    "body": "سلام",
+    "body": "درود",
     "parts": 1,
     "totalPrice": "980",
     "status": "delivered",
@@ -373,7 +373,7 @@ Base URL: https://api.irnoti.com/v1 · Auth: `Authorization: Bearer <API_KEY>`
   "id": "5521",
   "kind": "normal",
   "to": "09121234567",
-  "body": "سلام",
+  "body": "درود",
   "parts": 1,
   "totalPrice": "980",
   "status": "delivered",
@@ -983,7 +983,7 @@ curl -X POST https://api.irnoti.com/v1/link-tracker/send -H "Authorization: Bear
     "province": "تهران"
   },
   "lineId": "1",
-  "text": "سلام، تخفیف ویژه!"
+  "text": "درود، تخفیف ویژه!"
 }
 ```
 
@@ -1050,7 +1050,7 @@ curl -X POST https://api.irnoti.com/v1/link-tracker/send -H "Authorization: Bear
     "operator": "mci"
   },
   "lineId": "1",
-  "text": "سلام، تخفیف ویژه!"
+  "text": "درود، تخفیف ویژه!"
 }
 ```
 
@@ -1214,7 +1214,7 @@ curl -X POST https://api.irnoti.com/v1/link-tracker/send -H "Authorization: Bear
   "to": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 
@@ -2369,7 +2369,7 @@ curl -X POST https://api.irnoti.com/v1/link-tracker/send -H "Authorization: Bear
   "method": "sendMessage",
   "params": {
     "chat_id": 123456789,
-    "text": "سلام از ایران 👋"
+    "text": "درود از ایران 👋"
   }
 }
 ```
@@ -2386,7 +2386,7 @@ curl -X POST https://api.irnoti.com/v1/link-tracker/send -H "Authorization: Bear
       "chat": {
         "id": 123456789
       },
-      "text": "سلام از ایران 👋"
+      "text": "درود از ایران 👋"
     }
   }
 }
@@ -2451,7 +2451,7 @@ curl -X POST https://api.irnoti.com/v1/link-tracker/send -H "Authorization: Bear
         "update_id": 801,
         "message": {
           "message_id": 5,
-          "text": "سلام",
+          "text": "درود",
           "chat": {
             "id": 123456789
           }
@@ -3277,7 +3277,7 @@ Asterisk نسخه ۱۶ به بعد فایل را در حافظه رسانه کش
 
 ```json
 {
-  "text": "سلام، به شرکت ما خوش آمدید",
+  "text": "درود، به شرکت ما خوش آمدید",
   "voice": "char_teacher_lady",
   "format": "wav8k"
 }
@@ -5705,7 +5705,7 @@ IVR را حذف می‌کند.
 ```json
 {
   "id": "33",
-  "transcript": "سلام، لطفاً با من تماس بگیرید."
+  "transcript": "درود، با من تماس بگیرید."
 }
 ```
 
@@ -7693,7 +7693,7 @@ IVR را حذف می‌کند.
 curl -X POST https://api.irnoti.com/v1/email/send \
   -H "Authorization: Bearer $API_KEY" -H "Content-Type: application/json" \
   -H "Idempotency-Key: order-1042" \
-  -d '{"from":"noreply@example.ir","to":["customer@gmail.com"],"subject":"سفارش شما ثبت شد","html":"<p>سلام!</p>"}'
+  -d '{"from":"noreply@example.ir","to":["customer@gmail.com"],"subject":"سفارش شما ثبت شد","html":"<p>درود!</p>"}'
 ```
 پاسخ `202` است: نامه در صف قرار گرفته. وضعیت نهایی را با `GET /email/outbound/{id}` یا وب‌هوک بگیرید.
 
@@ -7951,7 +7951,7 @@ Gmail و بیشتر سرویس‌ها رمز اصلی حساب را برای ب�
     "customer@gmail.com"
   ],
   "subject": "سفارش شما ثبت شد",
-  "html": "<p>سلام! سفارش <b>۱۰۴۲</b> ثبت شد.</p>",
+  "html": "<p>درود! سفارش <b>۱۰۴۲</b> ثبت شد.</p>",
   "tags": [
     "order"
   ]
@@ -8636,7 +8636,7 @@ DNS را بررسی و در صورت کامل بودن دامنه را تأیی�
 {
   "name": "welcome",
   "subject": "خوش آمدید {{name}}",
-  "html": "<p>سلام {{name}}!</p>"
+  "html": "<p>درود {{name}}!</p>"
 }
 ```
 
@@ -8973,7 +8973,7 @@ DNS را بررسی و در صورت کامل بودن دامنه را تأیی�
   "to": [
     "ali@example.net"
   ],
-  "subject": "سلام",
+  "subject": "درود",
   "text": "متن نامه"
 }
 ```
@@ -9072,7 +9072,7 @@ DNS را بررسی و در صورت کامل بودن دامنه را تأیی�
     "customer@gmail.com"
   ],
   "subject": "پیشنهاد همکاری",
-  "html": "<p>سلام</p>"
+  "html": "<p>درود</p>"
 }
 ```
 
@@ -10441,7 +10441,7 @@ DNS را بررسی و در صورت کامل بودن دامنه را تأیی�
     "id": "8",
     "name": "welcome",
     "subject": "خوش آمدید {{name}}",
-    "html": "<p>سلام {{name}}</p>",
+    "html": "<p>درود {{name}}</p>",
     "text": null
   }
 ]
@@ -13500,14 +13500,14 @@ API هوش مصنوعی آی‌آر‌نوتی با OpenAI سازگار است؛
 ```bash
 curl https://api.irnoti.com/v1/ai/chat/completions \
   -H "Authorization: Bearer $API_KEY" -H "Content-Type: application/json" \
-  -d '{"model":"gpt-fast","messages":[{"role":"user","content":"سلام!"}]}'
+  -d '{"model":"gpt-fast","messages":[{"role":"user","content":"درود!"}]}'
 ```
 
 ## ۳. Python
 ```python
 from openai import OpenAI
 client = OpenAI(base_url="https://api.irnoti.com/v1/ai", api_key="irn_...")
-r = client.chat.completions.create(model="gpt-fast", messages=[{"role": "user", "content": "سلام!"}])
+r = client.chat.completions.create(model="gpt-fast", messages=[{"role": "user", "content": "درود!"}])
 print(r.choices[0].message.content)
 ```
 
@@ -13515,7 +13515,7 @@ print(r.choices[0].message.content)
 ```js
 import OpenAI from "openai";
 const client = new OpenAI({ baseURL: "https://api.irnoti.com/v1/ai", apiKey: process.env.API_KEY });
-const stream = await client.chat.completions.create({ model: "gpt-fast", messages: [{ role: "user", content: "سلام!" }], stream: true });
+const stream = await client.chat.completions.create({ model: "gpt-fast", messages: [{ role: "user", content: "درود!" }], stream: true });
 for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content ?? "");
 ```
 
@@ -13616,7 +13616,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
     },
     {
       "role": "user",
-      "content": "سلام!"
+      "content": "درود!"
     }
   ],
   "max_tokens": 200
@@ -13636,7 +13636,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
       "index": 0,
       "message": {
         "role": "assistant",
-        "content": "سلام! چطور کمکتان کنم؟"
+        "content": "درود! چطور کمکتان کنم؟"
       },
       "finish_reason": "stop"
     }
@@ -13744,7 +13744,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
 ```json
 {
   "input": [
-    "سلام دنیا"
+    "درود دنیا"
   ]
 }
 ```
@@ -13865,7 +13865,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
 
 ```json
 {
-  "text": "سلام، این یک آزمایش است.",
+  "text": "درود، این یک آزمایش است.",
   "language": "fa",
   "duration": 4.2,
   "irnoti": {
@@ -14698,7 +14698,7 @@ curl -L -o out.mp4 https://api.irnoti.com/v1/video/jobs/77/file -H "Authorizatio
   "recipients": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 
@@ -15162,7 +15162,7 @@ curl -X POST https://api.irnoti.com/api/v1/voip/recordings/812/link -H "Authoriz
 ```
 curl -X POST https://api.irnoti.com/api/v1/voip/campaigns \
   -H "Authorization: Bearer $API_KEY" -H "Content-Type: application/json" \
-  -d '{"name":"یادآوری قسط","kind":"broadcast","script":{"message":{"text":"سلام، قسط شما سررسید شده است."}},"numbers":["09121234567"]}'
+  -d '{"name":"یادآوری قسط","kind":"broadcast","script":{"message":{"text":"درود، قسط شما سررسید شده است."}},"numbers":["09121234567"]}'
 ```
 
 #### کد تأیید صوتی (OTP)

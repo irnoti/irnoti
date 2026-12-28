@@ -30,7 +30,7 @@
 curl -X POST https://api.irnoti.com/v1/email/send \
   -H "Authorization: Bearer $API_KEY" -H "Content-Type: application/json" \
   -H "Idempotency-Key: order-1042" \
-  -d '{"from":"noreply@example.ir","to":["customer@gmail.com"],"subject":"سفارش شما ثبت شد","html":"<p>سلام!</p>"}'
+  -d '{"from":"noreply@example.ir","to":["customer@gmail.com"],"subject":"سفارش شما ثبت شد","html":"<p>درود!</p>"}'
 ```
 پاسخ `202` است: نامه در صف قرار گرفته. وضعیت نهایی را با `GET /email/outbound/{id}` یا وب‌هوک بگیرید.
 
@@ -360,7 +360,7 @@ Gmail و بیشتر سرویس‌ها رمز اصلی حساب را برای ب�
     "customer@gmail.com"
   ],
   "subject": "سفارش شما ثبت شد",
-  "html": "<p>سلام! سفارش <b>۱۰۴۲</b> ثبت شد.</p>",
+  "html": "<p>درود! سفارش <b>۱۰۴۲</b> ثبت شد.</p>",
   "tags": [
     "order"
   ]
@@ -1149,7 +1149,7 @@ DNS را بررسی و در صورت کامل بودن دامنه را تأیی�
 {
   "name": "welcome",
   "subject": "خوش آمدید {{name}}",
-  "html": "<p>سلام {{name}}!</p>"
+  "html": "<p>درود {{name}}!</p>"
 }
 ```
 
@@ -1550,7 +1550,7 @@ DNS را بررسی و در صورت کامل بودن دامنه را تأیی�
   "to": [
     "ali@example.net"
   ],
-  "subject": "سلام",
+  "subject": "درود",
   "text": "متن نامه"
 }
 ```
@@ -1665,7 +1665,7 @@ DNS را بررسی و در صورت کامل بودن دامنه را تأیی�
     "customer@gmail.com"
   ],
   "subject": "پیشنهاد همکاری",
-  "html": "<p>سلام</p>"
+  "html": "<p>درود</p>"
 }
 ```
 
@@ -3274,7 +3274,7 @@ DNS را بررسی و در صورت کامل بودن دامنه را تأیی�
     "id": "8",
     "name": "welcome",
     "subject": "خوش آمدید {{name}}",
-    "html": "<p>سلام {{name}}</p>",
+    "html": "<p>درود {{name}}</p>",
     "text": null
   }
 ]

@@ -176,7 +176,7 @@ Base URL: https://api.irnoti.com/v1 · Auth: `Authorization: Bearer <API_KEY>`
   "to": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 
@@ -307,7 +307,7 @@ Base URL: https://api.irnoti.com/v1 · Auth: `Authorization: Bearer <API_KEY>`
     "id": "5521",
     "kind": "normal",
     "to": "09121234567",
-    "body": "سلام",
+    "body": "درود",
     "parts": 1,
     "totalPrice": "980",
     "status": "delivered",
@@ -373,7 +373,7 @@ Base URL: https://api.irnoti.com/v1 · Auth: `Authorization: Bearer <API_KEY>`
   "id": "5521",
   "kind": "normal",
   "to": "09121234567",
-  "body": "سلام",
+  "body": "درود",
   "parts": 1,
   "totalPrice": "980",
   "status": "delivered",
@@ -982,7 +982,7 @@ curl -X POST https://api.irnoti.com/v1/link-tracker/send -H "Authorization: Bear
     "province": "تهران"
   },
   "lineId": "1",
-  "text": "سلام، تخفیف ویژه!"
+  "text": "درود، تخفیف ویژه!"
 }
 ```
 
@@ -1049,7 +1049,7 @@ curl -X POST https://api.irnoti.com/v1/link-tracker/send -H "Authorization: Bear
     "operator": "mci"
   },
   "lineId": "1",
-  "text": "سلام، تخفیف ویژه!"
+  "text": "درود، تخفیف ویژه!"
 }
 ```
 
@@ -1213,7 +1213,7 @@ curl -X POST https://api.irnoti.com/v1/link-tracker/send -H "Authorization: Bear
   "to": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 
@@ -2368,7 +2368,7 @@ curl -X POST https://api.irnoti.com/v1/link-tracker/send -H "Authorization: Bear
   "method": "sendMessage",
   "params": {
     "chat_id": 123456789,
-    "text": "سلام از ایران 👋"
+    "text": "درود از ایران 👋"
   }
 }
 ```
@@ -2385,7 +2385,7 @@ curl -X POST https://api.irnoti.com/v1/link-tracker/send -H "Authorization: Bear
       "chat": {
         "id": 123456789
       },
-      "text": "سلام از ایران 👋"
+      "text": "درود از ایران 👋"
     }
   }
 }
@@ -2450,7 +2450,7 @@ curl -X POST https://api.irnoti.com/v1/link-tracker/send -H "Authorization: Bear
         "update_id": 801,
         "message": {
           "message_id": 5,
-          "text": "سلام",
+          "text": "درود",
           "chat": {
             "id": 123456789
           }
@@ -3276,7 +3276,7 @@ POST /channels/{id}/play?media=sound:https://tts.irnoti.com/say?key=KEY%26text=%
 
 ```json
 {
-  "text": "سلام، به شرکت ما خوش آمدید",
+  "text": "درود، به شرکت ما خوش آمدید",
   "voice": "char_teacher_lady",
   "format": "wav8k"
 }
@@ -5703,7 +5703,7 @@ POST /channels/{id}/play?media=sound:https://tts.irnoti.com/say?key=KEY%26text=%
 ```json
 {
   "id": "33",
-  "transcript": "سلام، لطفاً با من تماس بگیرید."
+  "transcript": "درود، با من تماس بگیرید."
 }
 ```
 
@@ -7949,7 +7949,7 @@ curl "https://api.irnoti.com/v1/email/otp/wait?mailboxId=12&timeout=30&sender=gi
     "customer@gmail.com"
   ],
   "subject": "سفارش شما ثبت شد",
-  "html": "<p>سلام! سفارش <b>۱۰۴۲</b> ثبت شد.</p>",
+  "html": "<p>درود! سفارش <b>۱۰۴۲</b> ثبت شد.</p>",
   "tags": [
     "order"
   ]
@@ -8634,7 +8634,7 @@ curl "https://api.irnoti.com/v1/email/otp/wait?mailboxId=12&timeout=30&sender=gi
 {
   "name": "welcome",
   "subject": "خوش آمدید {{name}}",
-  "html": "<p>سلام {{name}}!</p>"
+  "html": "<p>درود {{name}}!</p>"
 }
 ```
 
@@ -8971,7 +8971,7 @@ curl "https://api.irnoti.com/v1/email/otp/wait?mailboxId=12&timeout=30&sender=gi
   "to": [
     "ali@example.net"
   ],
-  "subject": "سلام",
+  "subject": "درود",
   "text": "متن نامه"
 }
 ```
@@ -9070,7 +9070,7 @@ curl "https://api.irnoti.com/v1/email/otp/wait?mailboxId=12&timeout=30&sender=gi
     "customer@gmail.com"
   ],
   "subject": "پیشنهاد همکاری",
-  "html": "<p>سلام</p>"
+  "html": "<p>درود</p>"
 }
 ```
 
@@ -10439,7 +10439,7 @@ curl "https://api.irnoti.com/v1/email/otp/wait?mailboxId=12&timeout=30&sender=gi
     "id": "8",
     "name": "welcome",
     "subject": "خوش آمدید {{name}}",
-    "html": "<p>سلام {{name}}</p>",
+    "html": "<p>درود {{name}}</p>",
     "text": null
   }
 ]
@@ -13612,7 +13612,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
     },
     {
       "role": "user",
-      "content": "سلام!"
+      "content": "درود!"
     }
   ],
   "max_tokens": 200
@@ -13632,7 +13632,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
       "index": 0,
       "message": {
         "role": "assistant",
-        "content": "سلام! چطور کمکتان کنم؟"
+        "content": "درود! چطور کمکتان کنم؟"
       },
       "finish_reason": "stop"
     }
@@ -13740,7 +13740,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
 ```json
 {
   "input": [
-    "سلام دنیا"
+    "درود دنیا"
   ]
 }
 ```
@@ -13861,7 +13861,7 @@ for await (const c of stream) process.stdout.write(c.choices[0]?.delta?.content 
 
 ```json
 {
-  "text": "سلام، این یک آزمایش است.",
+  "text": "درود، این یک آزمایش است.",
   "language": "fa",
   "duration": 4.2,
   "irnoti": {
@@ -14694,7 +14694,7 @@ curl -L -o out.mp4 https://api.irnoti.com/v1/video/jobs/77/file -H "Authorizatio
   "recipients": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 

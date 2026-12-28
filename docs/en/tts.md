@@ -100,7 +100,7 @@ Converts Persian text into a mono audio file ready for a PBX and returns **the f
 
 ```json
 {
-  "text": "سلام، به شرکت ما خوش آمدید",
+  "text": "درود، به شرکت ما خوش آمدید",
   "voice": "char_teacher_lady",
   "format": "wav8k"
 }

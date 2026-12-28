@@ -338,7 +338,7 @@ Body fields depend on the product: `regional` (`province`, `city?`, `count`, `te
   "recipients": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 

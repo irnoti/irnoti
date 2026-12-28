@@ -147,7 +147,7 @@ Filtrelenmiş `count` numaraya gönderim ücretini, gönderim yapmadan hesaplar.
     "province": "تهران"
   },
   "lineId": "1",
-  "text": "سلام، تخفیف ویژه!"
+  "text": "درود، تخفیف ویژه!"
 }
 ```
 
@@ -222,7 +222,7 @@ Mesajı bankadan filtrelenen `count` numaraya gönderir; banka ücreti ve SMS ü
     "operator": "mci"
   },
   "lineId": "1",
-  "text": "سلام، تخفیف ویژه!"
+  "text": "درود، تخفیف ویژه!"
 }
 ```
 

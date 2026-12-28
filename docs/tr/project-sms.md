@@ -164,7 +164,7 @@ Girdi `POST /project-sms/send` ile aynıdır.
   "to": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 

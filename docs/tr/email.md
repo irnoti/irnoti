@@ -360,7 +360,7 @@ E-posta kuyruğa girer ve `202` yanıtı hemen döner; nihai durumu (gönderim, 
     "customer@gmail.com"
   ],
   "subject": "سفارش شما ثبت شد",
-  "html": "<p>سلام! سفارش <b>۱۰۴۲</b> ثبت شد.</p>",
+  "html": "<p>درود! سفارش <b>۱۰۴۲</b> ثبت شد.</p>",
   "tags": [
     "order"
   ]
@@ -1149,7 +1149,7 @@ Değişken değerleri HTML içinde güvenli hale getirilir. Gönderimde: `"templ
 {
   "name": "welcome",
   "subject": "خوش آمدید {{name}}",
-  "html": "<p>سلام {{name}}!</p>"
+  "html": "<p>درود {{name}}!</p>"
 }
 ```
 
@@ -1550,7 +1550,7 @@ Yalnızca tavsiye niteliğindedir ve hiçbir şey göndermez. `from` zorunludur 
   "to": [
     "ali@example.net"
   ],
-  "subject": "سلام",
+  "subject": "درود",
   "text": "متن نامه"
 }
 ```
@@ -1665,7 +1665,7 @@ Taslak aynı posta kutusunun `drafts` klasörüne kaydedilir. Göndermek için `
     "customer@gmail.com"
   ],
   "subject": "پیشنهاد همکاری",
-  "html": "<p>سلام</p>"
+  "html": "<p>درود</p>"
 }
 ```
 
@@ -3274,7 +3274,7 @@ Kayıtlı gönderim şablonları.
     "id": "8",
     "name": "welcome",
     "subject": "خوش آمدید {{name}}",
-    "html": "<p>سلام {{name}}</p>",
+    "html": "<p>درود {{name}}</p>",
     "text": null
   }
 ]

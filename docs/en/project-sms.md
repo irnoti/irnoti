@@ -164,7 +164,7 @@ Input is the same as `POST /project-sms/send`.
   "to": [
     "09121234567"
   ],
-  "text": "سلام"
+  "text": "درود"
 }
 ```
 

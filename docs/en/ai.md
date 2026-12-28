@@ -163,7 +163,7 @@ Use any OpenAI-compatible SDK just by changing `base_url` to `https://api.irnoti
     },
     {
       "role": "user",
-      "content": "سلام!"
+      "content": "درود!"
     }
   ],
   "max_tokens": 200
@@ -183,7 +183,7 @@ Use any OpenAI-compatible SDK just by changing `base_url` to `https://api.irnoti
       "index": 0,
       "message": {
         "role": "assistant",
-        "content": "سلام! چطور کمکتان کنم؟"
+        "content": "درود! چطور کمکتان کنم؟"
       },
       "finish_reason": "stop"
     }
@@ -307,7 +307,7 @@ Convert text to vectors, OpenAI-compatible.
 ```json
 {
   "input": [
-    "سلام دنیا"
+    "درود دنیا"
   ]
 }
 ```
@@ -444,7 +444,7 @@ A `multipart/form-data` request with a `file` field (mp3, mp4, m4a, mpeg, mpga, 
 
 ```json
 {
-  "text": "سلام، این یک آزمایش است.",
+  "text": "درود، این یک آزمایش است.",
   "language": "fa",
   "duration": 4.2,
   "irnoti": {
