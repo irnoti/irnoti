@@ -16,9 +16,22 @@ Click an item to open it.
 
 A summary of how IRNoti keeps and protects data. The full, authoritative text is in the [Trust Center](https://irnoti.com/trust-center) (Persian).
 
-- Call recordings: 90 days
-- Studio conversations and files: usually 30 to 90 days
-- Message, financial and audit records: not deleted automatically
+These are the system defaults. Some can be changed by the system administrator, a reseller or the user.
+
+- VoIP call recordings and voicemail: 90 days
+- Site assistant chats (signed-in user): 30 days, configurable up to 365
+- AI operator chat transcripts: 30 days; the owner sets 0 to 365 days
+- Widget visitor statistics: 90 days; the owner sets 30 days to one year
+- Studio video and editing files, AI images, text-to-speech audio: 30 days
+- Dubbing and market studio analyses: 90 days
+- IVR audio: until you delete it
+- Site uptime monitoring: check details 35 days, alerts 90 days, daily summaries and closed incidents 730 days
+- App notification list: 14 days
+- Technical error reports: 14 days if not reviewed, 7 days after closing
+
+Studio files can be kept longer with purchased extra storage.
+
+Message and recipient history, contacts, wallet and ledger transactions, invoices, identity documents and the audit log are not deleted automatically. They are kept while the account is active and afterwards as long as tax and communications law requires.
 
 [Full text](https://irnoti.com/trust-center#data-retention)
 
@@ -31,7 +44,17 @@ A summary of how IRNoti keeps and protects data. The full, authoritative text is
 
 <div>
 
-Data about a customer's recipients is processed only to provide the service and is not sold. Data is sent to operators, payment services and the services the user turns on or connects.
+Data about the user's recipients and customers is processed to provide the requested service; obtaining recipient consent and informing visitors is the user's responsibility. Data is not sold and is sent only as far as needed to:
+
+- Operators and communication providers: to send messages, calls and email
+- Telegram and Bale: when their bot or notifications are turned on
+- Payment gateway: when paying
+- AI model provider (may be outside Iran): when AI features are used
+- Google, Bing, Yandex, Cloudflare and social networks: only when you connect your own account
+- Reseller: if you signed up through their domain
+- Judicial and legal authorities: when legally required
+
+Requests to some foreign services may pass through an intermediate server.
 
 [Full text](https://irnoti.com/trust-center#data-processing)
 
@@ -44,10 +67,11 @@ Data about a customer's recipients is processed only to provide the service and 
 
 <div>
 
-- In transit: HTTPS
-- Identity documents, files and secrets: AES-256-GCM
+- Website, panel and API: HTTPS. Not all telephony paths are encrypted.
+- Identity documents, uploaded files, call recordings, email attachments, national ID number, TOTP and service secrets: AES-256-GCM
 - API keys: only a hash is stored
-- Message text and contacts have no field-level encryption
+- Message text, contacts and records have no field-level encryption
+- End-to-end encryption is not claimed
 
 [Full text](https://irnoti.com/trust-center#encryption)
 
@@ -60,7 +84,7 @@ Data about a customer's recipients is processed only to provide the service and 
 
 <div>
 
-Data is on the platform's own servers. Backups may be in S3 storage. Some external recipients are outside Iran.
+Main data is on the platform's own servers. Backups may be in S3-compatible cloud storage. Data goes only to the external recipients listed under "Data processing", and some of them are outside Iran.
 
 [Full text](https://irnoti.com/trust-center#data-location)
 
@@ -73,7 +97,7 @@ Data is on the platform's own servers. Backups may be in S3 storage. Some extern
 
 <div>
 
-Users delete contacts, recordings and files themselves. Full account deletion is done on request to support.
+Users delete contacts, recordings and studio files themselves. There is no automatic button for full account deletion; request it from support using the account's mobile number or email. Data the law requires to be kept (such as financial records) is not deleted, and deleted data remains in backups until they expire.
 
 [Full text](https://irnoti.com/trust-center#deletion)
 
@@ -86,9 +110,11 @@ Users delete contacts, recordings and files themselves. Full account deletion is
 
 <div>
 
-- Role-based access
-- Audit log
-- "View as user" is read-only and lasts 30 minutes
+- Administrative access is role-based
+- Staff with the required access can view customer account data, including message records, for support, abuse handling and legal requirements
+- Server administrators have technical access to the infrastructure and database
+- "View as user" is for senior administrators only, read-only, lasts 30 minutes and is logged
+- Viewing identity documents and sensitive administrative actions are written to the audit log
 
 [Full text](https://irnoti.com/trust-center#staff-access)
 
@@ -102,7 +128,8 @@ Users delete contacts, recordings and files themselves. Full account deletion is
 <div>
 
 - Local: daily, kept for 14 days
-- S3: 30 days by default, with Object Lock available
+- Off-server (S3): configurable schedule, 30 days by default and at least the last 3 copies
+- Backup locking is possible (S3 Object Lock)
 
 [Full text](https://irnoti.com/trust-center#backup)
 
@@ -118,8 +145,8 @@ Users delete contacts, recordings and files themselves. Full account deletion is
 1. Detection
 2. Assessment
 3. Containment
-4. Remediation
-5. Customer notification
+4. Remediation and recovery
+5. Notification: if customer data is involved, the customer is told without unnecessary delay
 6. Lessons learned
 
 [Full text](https://irnoti.com/trust-center#incident-response)
