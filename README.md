@@ -14,7 +14,7 @@
 
 <div align="center">
 
-<b><a href="docs/en/README.md">📚 Full documentation in this repository, by category</a></b>
+<b><a href="docs/en/README.md">📚 Full documentation in this repository, by category</a></b> &nbsp;|&nbsp; <b><a href="docs/en/trust.md">🔒 Trust and data security</a></b>
 
 </div>
 

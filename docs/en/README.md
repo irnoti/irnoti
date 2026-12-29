@@ -95,6 +95,7 @@ API reference and guides for IRNoti: SMS, OTP verification, voice and VoIP, emai
 | [Account and credit](account.md) | 2 | 0 |
 | [Order services (regional, targeted, messenger, voice, international)](services.md) | 13 | 1 |
 | [Full list of services and features](catalog.md) | 0 | 1 |
+| [Trust and data security](trust.md) | 0 | 9 |
 
 </details>
 

@@ -14,7 +14,7 @@
 
 <div align="center">
 
-<b><a href="docs/tr/README.md">📚 Bu depoda kategorilere ayrılmış tüm belgeler</a></b>
+<b><a href="docs/tr/README.md">📚 Bu depoda kategorilere ayrılmış tüm belgeler</a></b> &nbsp;|&nbsp; <b><a href="docs/tr/trust.md">🔒 Güven ve veri güvenliği</a></b>
 
 </div>
 

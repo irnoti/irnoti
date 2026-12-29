@@ -14,7 +14,7 @@
 
 <div align="center">
 
-<b><a href="docs/ru/README.md">📚 Полная документация в этом репозитории по категориям</a></b>
+<b><a href="docs/ru/README.md">📚 Полная документация в этом репозитории по категориям</a></b> &nbsp;|&nbsp; <b><a href="docs/ru/trust.md">🔒 Доверие и безопасность данных</a></b>
 
 </div>
 

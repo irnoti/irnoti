@@ -14941,6 +14941,77 @@ Electronic business card, shop and marketplace, AI studio (image/audio/dubbing/e
 - Sends are asynchronous and safely repeatable with `Idempotency-Key`.
 - A project key has access only to project services (`broker.*`, `bot.*`, `project.sms.*`).
 
+### Trust and data security
+
+#### Data retention
+
+A summary of how IRNoti keeps and protects data. The full, authoritative text is in the [Trust Center](https://irnoti.com/trust-center) (Persian).
+
+- Call recordings: 90 days
+- Studio conversations and files: usually 30 to 90 days
+- Message, financial and audit records: not deleted automatically
+
+[Full text](https://irnoti.com/trust-center#data-retention)
+
+#### Data processing
+
+Data about a customer's recipients is processed only to provide the service and is not sold. Data is sent to operators, payment services and the services the user turns on or connects.
+
+[Full text](https://irnoti.com/trust-center#data-processing)
+
+#### Encryption
+
+- In transit: HTTPS
+- Identity documents, files and secrets: AES-256-GCM
+- API keys: only a hash is stored
+- Message text and contacts have no field-level encryption
+
+[Full text](https://irnoti.com/trust-center#encryption)
+
+#### Data location
+
+Data is on the platform's own servers. Backups may be in S3 storage. Some external recipients are outside Iran.
+
+[Full text](https://irnoti.com/trust-center#data-location)
+
+#### Deleting data
+
+Users delete contacts, recordings and files themselves. Full account deletion is done on request to support.
+
+[Full text](https://irnoti.com/trust-center#deletion)
+
+#### Staff access
+
+- Role-based access
+- Audit log
+- "View as user" is read-only and lasts 30 minutes
+
+[Full text](https://irnoti.com/trust-center#staff-access)
+
+#### Backups
+
+- Local: daily, kept for 14 days
+- S3: 30 days by default, with Object Lock available
+
+[Full text](https://irnoti.com/trust-center#backup)
+
+#### Incident response
+
+1. Detection
+2. Assessment
+3. Containment
+4. Remediation
+5. Customer notification
+6. Lessons learned
+
+[Full text](https://irnoti.com/trust-center#incident-response)
+
+#### Privacy, terms and contact
+
+- [Privacy policy](https://irnoti.com/privacy)
+- [Terms of service](https://irnoti.com/terms)
+- [Contact us](https://irnoti.com/contact)
+
 ## VoIP tutorials
 
 ### VoIP tutorial: Getting started
