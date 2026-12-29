@@ -14,7 +14,7 @@
 
 <div align="center">
 
-<b><a href="docs/fa/README.md">📚 مستندات کامل در همین مخزن، دسته‌بندی‌شده</a></b>
+<b><a href="docs/fa/README.md">📚 مستندات کامل در همین مخزن، دسته‌بندی‌شده</a></b> &nbsp;|&nbsp; <b><a href="docs/fa/trust.md">🔒 اعتماد و امنیت داده</a></b>
 
 </div>
 

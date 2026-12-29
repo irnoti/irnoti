@@ -95,6 +95,7 @@ IRNoti API başvurusu ve rehberleri: SMS, OTP doğrulama, sesli arama ve VoIP, e
 | [Hesap ve bakiye](account.md) | 2 | 0 |
 | [Hizmet siparişi (bölgesel, hedefli, mesajlaşma uygulaması, sesli, uluslararası)](services.md) | 13 | 1 |
 | [Hizmet ve özelliklerin tam listesi](catalog.md) | 0 | 1 |
+| [Güven ve veri güvenliği](trust.md) | 0 | 9 |
 
 </details>
 

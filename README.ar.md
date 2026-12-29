@@ -14,7 +14,7 @@
 
 <div align="center">
 
-<b><a href="docs/ar/README.md">📚 المستندات الكاملة في هذا المستودع حسب الفئة</a></b>
+<b><a href="docs/ar/README.md">📚 المستندات الكاملة في هذا المستودع حسب الفئة</a></b> &nbsp;|&nbsp; <b><a href="docs/ar/trust.md">🔒 الثقة وأمن البيانات</a></b>
 
 </div>
 

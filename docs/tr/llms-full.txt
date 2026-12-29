@@ -14940,6 +14940,77 @@ Elektronik kartvizit, mağaza ve pazaryeri, yapay zekâ stüdyosu (görsel/ses/d
 - Gönderimler eşzamansızdır ve `Idempotency-Key` ile güvenle tekrarlanabilir.
 - Proje anahtarı yalnızca proje hizmetlerine (`broker.*`, `bot.*`, `project.sms.*`) erişebilir.
 
+### Güven ve veri güvenliği
+
+#### Veri saklama süresi
+
+IRNoti verileri nasıl sakladığının ve koruduğunun özeti. Tam ve esas metin [Güven Merkezi](https://irnoti.com/trust-center) sayfasındadır (Farsça).
+
+- Çağrı kayıtları: 90 gün
+- Stüdyo sohbetleri ve dosyaları: genellikle 30 ila 90 gün
+- Mesaj, mali ve denetim kayıtları: otomatik olarak silinmez
+
+[Tam metin](https://irnoti.com/trust-center#data-retention)
+
+#### Veri işleme
+
+Müşterinin alıcılarına ait veriler yalnızca hizmeti sunmak için işlenir ve satılmaz. Veriler operatörlere, ödeme hizmetlerine ve kullanıcının açtığı veya bağladığı hizmetlere gönderilir.
+
+[Tam metin](https://irnoti.com/trust-center#data-processing)
+
+#### Şifreleme
+
+- İletişim: HTTPS
+- Belgeler, dosyalar ve gizli bilgiler: AES-256-GCM
+- API anahtarları: yalnızca özeti (hash) saklanır
+- Mesaj metinlerinde ve kişilerde alan düzeyinde şifreleme yoktur
+
+[Tam metin](https://irnoti.com/trust-center#encryption)
+
+#### Verilerin saklandığı yer
+
+Veriler platformun kendi sunucularındadır. Yedekler S3 depolamasında olabilir. Bazı dış alıcılar İran dışındadır.
+
+[Tam metin](https://irnoti.com/trust-center#data-location)
+
+#### Veri silme
+
+Kişileri, kayıtları ve dosyaları kullanıcı kendisi siler. Hesabın tamamen silinmesi destekten talep edilerek yapılır.
+
+[Tam metin](https://irnoti.com/trust-center#deletion)
+
+#### Çalışan erişimi
+
+- Role dayalı erişim
+- Denetim günlüğü
+- «Kullanıcı olarak görüntüleme» salt okunurdur ve 30 dakika sürer
+
+[Tam metin](https://irnoti.com/trust-center#staff-access)
+
+#### Yedekleme
+
+- Yerel: günlük, 14 gün saklanır
+- S3: varsayılan 30 gün, Object Lock seçeneğiyle
+
+[Tam metin](https://irnoti.com/trust-center#backup)
+
+#### Olay müdahalesi
+
+1. Tespit
+2. Değerlendirme
+3. Sınırlama
+4. Giderme
+5. Müşteriyi bilgilendirme
+6. Ders çıkarma
+
+[Tam metin](https://irnoti.com/trust-center#incident-response)
+
+#### Gizlilik, koşullar ve iletişim
+
+- [Gizlilik politikası](https://irnoti.com/privacy)
+- [Kullanım koşulları](https://irnoti.com/terms)
+- [Bize ulaşın](https://irnoti.com/contact)
+
 ## VoIP eğitimleri
 
 ### VoIP eğitimi: Başlangıç
