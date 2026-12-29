@@ -14936,6 +14936,7 @@ Electronic business card, shop and marketplace, AI studio (image/audio/dubbing/e
 
 ## Common notes
 - Authentication: `Authorization: Bearer irn_…`; a test (sandbox) key incurs no cost.
+- On a live API key, the `sms.send`, `project.sms.send` and `verify.send` scopes are only for an active, identity-verified account; otherwise creating or using the key returns a 403 error with code `kyc_required`. Test (sandbox) keys and all other scopes do not require identity verification.
 - Money is everywhere in rial as a numeric string; dates are UTC in ISO 8601 format.
 - Sends are asynchronous and safely repeatable with `Idempotency-Key`.
 - A project key has access only to project services (`broker.*`, `bot.*`, `project.sms.*`).

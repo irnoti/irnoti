@@ -14935,6 +14935,7 @@ Elektronik kartvizit, mağaza ve pazaryeri, yapay zekâ stüdyosu (görsel/ses/d
 
 ## Ortak notlar
 - Kimlik doğrulama: `Authorization: Bearer irn_…`; test (sandbox) anahtarının maliyeti yoktur.
+- Canlı API anahtarında `sms.send`, `project.sms.send` ve `verify.send` kapsamları yalnızca kimliği doğrulanmış aktif hesaplar içindir; aksi halde anahtarı oluşturmak veya kullanmak `kyc_required` koduyla 403 hatası verir. Test (Sandbox) anahtarı ve diğer kapsamlar kimlik doğrulaması gerektirmez.
 - Para her yerde riyaldir ve sayısal dize olarak verilir; tarihler UTC ve ISO 8601 biçimindedir.
 - Gönderimler eşzamansızdır ve `Idempotency-Key` ile güvenle tekrarlanabilir.
 - Proje anahtarı yalnızca proje hizmetlerine (`broker.*`, `bot.*`, `project.sms.*`) erişebilir.

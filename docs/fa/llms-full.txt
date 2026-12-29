@@ -14939,6 +14939,7 @@ curl -L -o out.mp4 https://api.irnoti.com/v1/video/jobs/77/file -H "Authorizatio
 
 ## نکات مشترک
 - احراز هویت: `Authorization: Bearer irn_…`؛ کلید آزمایشی (sandbox) هزینه‌ای ندارد.
+- دسترسی‌های `sms.send`، `project.sms.send` و `verify.send` روی کلید API واقعی فقط برای حساب فعالِ احراز هویت‌شده است؛ در غیر این صورت ساخت یا استفاده از کلید خطای ۴۰۳ با کد `kyc_required` می‌دهد. کلید آزمایشی (Sandbox) و سایر دسترسی‌ها احراز هویت نمی‌خواهند.
 - پول همه‌جا ریال و رشته عددی است؛ تاریخ‌ها UTC با قالب ISO 8601.
 - ارسال‌ها ناهم‌زمان‌اند و با `Idempotency-Key` تکرارپذیر.
 - کلید پروژه فقط به سرویس‌های پروژه‌ای (`broker.*`، `bot.*`، `project.sms.*`) دسترسی دارد.
